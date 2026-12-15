@@ -56,6 +56,9 @@ jobs:
       - name: Replicate historical workload research
         if: always()
         run: python fantasy_intelligence/replicate_workload.py
+      - name: Pool workload replication results
+        if: always()
+        run: python fantasy_intelligence/pool_workload.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
