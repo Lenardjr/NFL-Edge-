@@ -32,6 +32,9 @@ jobs:
         env:
           SEASON: ${{ inputs.season || '2026' }}
         run: python fantasy_intelligence/normalize_sources.py --season "$SEASON"
+      - name: Run baseline replay
+        if: always()
+        run: python fantasy_intelligence/baseline_replay.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
