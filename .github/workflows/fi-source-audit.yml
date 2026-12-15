@@ -44,6 +44,9 @@ jobs:
       - name: Run breakout research
         if: always()
         run: python fantasy_intelligence/breakout_replay.py
+      - name: Inspect snap identity schema
+        if: always()
+        run: python fantasy_intelligence/snap_schema.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
