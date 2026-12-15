@@ -22,14 +22,21 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install pandas==2.2.3
+      - run: pip install pandas==2.2.3 pyarrow==19.0.1
       - name: Audit sources
         env:
           SEASON: ${{ inputs.season || '2026' }}
         run: python fantasy_intelligence/audit_sources.py --season "$SEASON"
+      - name: Normalize and compare scoring
+        if: always()
+        env:
+          SEASON: ${{ inputs.season || '2026' }}
+        run: python fantasy_intelligence/normalize_sources.py --season "$SEASON"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: fi-source-audit
-          path: fi_audit/report.json
+          path: |
+            fi_audit/report.json
+            fi_audit/normalized/
           if-no-files-found: error
