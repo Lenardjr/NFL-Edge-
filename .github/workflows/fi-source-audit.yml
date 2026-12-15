@@ -62,6 +62,9 @@ jobs:
       - name: Replicate historical snap signals
         if: always()
         run: python fantasy_intelligence/replicate_snap.py
+      - name: Inspect pregame context schema
+        if: always()
+        run: python fantasy_intelligence/context_schema.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
