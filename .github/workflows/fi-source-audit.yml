@@ -41,6 +41,9 @@ jobs:
       - name: Run opportunity research
         if: always()
         run: python fantasy_intelligence/opportunity_replay.py
+      - name: Run breakout research
+        if: always()
+        run: python fantasy_intelligence/breakout_replay.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
