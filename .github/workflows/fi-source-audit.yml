@@ -47,6 +47,9 @@ jobs:
       - name: Inspect snap identity schema
         if: always()
         run: python fantasy_intelligence/snap_schema.py
+      - name: Audit identity crosswalk and absolute opportunity
+        if: always()
+        run: python fantasy_intelligence/identity_opportunity.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
