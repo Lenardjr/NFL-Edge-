@@ -1,0 +1,35 @@
+name: Fantasy Intelligence source audit
+on:
+  workflow_dispatch:
+    inputs:
+      season:
+        description: NFL season
+        default: '2026'
+        required: true
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'fantasy_intelligence/**'
+      - '.github/workflows/fi-source-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3
+      - name: Audit sources
+        env:
+          SEASON: ${{ inputs.season || '2026' }}
+        run: python fantasy_intelligence/audit_sources.py --season "$SEASON"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-source-audit
+          path: fi_audit/report.json
+          if-no-files-found: error
