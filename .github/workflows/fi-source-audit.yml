@@ -74,6 +74,9 @@ jobs:
       - name: Run adjusted matchup research
         if: always()
         run: python fantasy_intelligence/adjusted_matchup.py
+      - name: Run quarterback component research
+        if: always()
+        run: python fantasy_intelligence/qb_replay.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
