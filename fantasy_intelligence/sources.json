@@ -1,0 +1,85 @@
+[
+  {
+    "id": "players_week",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_{season}.csv",
+    "required": [
+      "season",
+      "week",
+      "player_id"
+    ],
+    "availability": "unverified",
+    "predictive_use": "blocked_until_timestamp_audit"
+  },
+  {
+    "id": "teams_week",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_{season}.csv",
+    "required": [
+      "season",
+      "week"
+    ],
+    "availability": "unverified",
+    "predictive_use": "blocked_until_timestamp_audit"
+  },
+  {
+    "id": "pbp",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_{season}.csv",
+    "required": [
+      "season",
+      "week",
+      "game_id",
+      "play_id"
+    ],
+    "availability": "unverified",
+    "predictive_use": "blocked_until_timestamp_audit"
+  },
+  {
+    "id": "rosters",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/weekly_rosters/roster_weekly_{season}.csv",
+    "required": [
+      "season",
+      "week"
+    ],
+    "availability": "unverified",
+    "predictive_use": "blocked_until_timestamp_audit"
+  },
+  {
+    "id": "injuries",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_{season}.csv",
+    "required": [
+      "season",
+      "week"
+    ],
+    "availability": "unverified",
+    "predictive_use": "blocked_until_timestamp_audit"
+  },
+  {
+    "id": "depth",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_{season}.csv",
+    "required": [
+      "season"
+    ],
+    "availability": "unverified",
+    "predictive_use": "blocked_until_timestamp_audit"
+  },
+  {
+    "id": "snaps",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_{season}.csv",
+    "required": [
+      "season",
+      "week"
+    ],
+    "availability": "unverified",
+    "predictive_use": "blocked_until_timestamp_audit"
+  },
+  {
+    "id": "schedule",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+    "required": [
+      "season",
+      "week",
+      "game_id"
+    ],
+    "availability": "unverified",
+    "predictive_use": "blocked_until_timestamp_audit"
+  }
+]
