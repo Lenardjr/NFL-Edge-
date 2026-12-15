@@ -71,6 +71,9 @@ jobs:
       - name: Run defensive matchup research
         if: always()
         run: python fantasy_intelligence/matchup_replay.py
+      - name: Run adjusted matchup research
+        if: always()
+        run: python fantasy_intelligence/adjusted_matchup.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
