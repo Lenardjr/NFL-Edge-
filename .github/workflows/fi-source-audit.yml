@@ -86,6 +86,9 @@ jobs:
       - name: Run starter probability simulation
         if: always()
         run: python fantasy_intelligence/pair_probability.py
+      - name: Run synthetic lineup win probability replay
+        if: always()
+        run: python fantasy_intelligence/lineup_replay.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
