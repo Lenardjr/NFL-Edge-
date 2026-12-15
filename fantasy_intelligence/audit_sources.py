@@ -49,7 +49,7 @@ def main():
     rows = [audit(s,args.season,cache) for s in sources]
     (args.output / "report.json").write_text(json.dumps(rows, indent=2))
     for r in rows:
-        print(r["source"], r["status"], r.get("rows",""), r.get("error",""))
+        print(json.dumps({k: r.get(k) for k in ("source","status","rows","weeks","missing_columns","duplicate_key_rows","null_key_rows","exact_duplicate_rows","timestamp_candidates","error")}))
     return int(any(r["status"] != "STRUCTURE_OK" for r in rows))
 
 if __name__ == "__main__":
