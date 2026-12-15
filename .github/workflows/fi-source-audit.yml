@@ -77,6 +77,9 @@ jobs:
       - name: Run quarterback component research
         if: always()
         run: python fantasy_intelligence/qb_replay.py
+      - name: Run skill position component research
+        if: always()
+        run: python fantasy_intelligence/skill_replay.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
