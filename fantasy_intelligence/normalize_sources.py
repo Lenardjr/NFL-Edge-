@@ -30,6 +30,9 @@ def normalize(root, season):
     skill["legacy_delta"] = skill.legacy_ppr - skill.fi_ppr
     skill["source_delta"] = skill.fi_ppr - skill.fantasy_points_ppr
     skill.to_parquet(out / "players.parquet", index=False)
+    disagreements = skill.loc[skill.source_delta.abs().gt(.001), ["player_id","player_display_name","position","week","fi_ppr","fantasy_points_ppr","source_delta"] + list(scoring) + ["special_teams_tds","fumble_recovery_tds"]]
+    disagreements.to_csv(out / "scoring_disagreements.csv", index=False)
+    print("SCORING_DISAGREEMENTS", disagreements.to_json(orient="records"))
     d = pd.read_csv(raw / f"depth_{season}.csv", low_memory=False)
     d["snapshot_utc"] = pd.to_datetime(d["dt"], utc=True, errors="coerce")
     invalid = d.snapshot_utc.isna()
