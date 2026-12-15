@@ -38,6 +38,9 @@ jobs:
       - name: Run decision replay
         if: always()
         run: python fantasy_intelligence/decision_replay.py
+      - name: Run opportunity research
+        if: always()
+        run: python fantasy_intelligence/opportunity_replay.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
