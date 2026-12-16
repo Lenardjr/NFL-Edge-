@@ -22,8 +22,8 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install pandas==2.2.3 numpy==2.2.6
-      - name: Freeze 2026 Week 16 ownership and playoff-horizon rankings
-        run: python research/fi_waiver_capture.py --season 2026 --week 16 --end-week 17
+      - name: Freeze 2026 Week 15 ownership and playoff-horizon rankings
+        run: python research/fi_waiver_capture.py --season 2026 --week 15 --end-week 17
       - uses: actions/upload-artifact@v4
         if: always()
         with:
