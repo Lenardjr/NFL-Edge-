@@ -1,0 +1,50 @@
+name: FI waiver breakout research
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_waiver_breakouts.py'
+      - '.github/workflows/fi-waiver-breakouts.yml'
+permissions:
+  contents: write
+concurrency:
+  group: fi-waiver-breakouts
+  cancel-in-progress: false
+jobs:
+  research:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - name: Verify and run historical waiver ranking
+        run: python research/fi_waiver_breakouts.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-waiver-breakouts
+          path: |
+            fi_waiver_research/summary.json
+            fi_waiver_research/candidate_rows.csv
+            fi_waiver_research/ranked_picks.csv
+          retention-days: 90
+          if-no-files-found: warn
+      - name: Archive aggregate evidence
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/fantasy-intelligence-v2
+          mkdir -p data/fi_waiver_research
+          path="data/fi_waiver_research/breakouts-run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          test ! -e "$path"
+          cp fi_waiver_research/summary.json "$path"
+          git config user.name "FI research archive"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$path"
+          test "$(git diff --cached --name-only)" = "$path"
+          git commit -m "Archive retrospective waiver breakout research ${GITHUB_RUN_ID}"
+          git push origin HEAD:refs/heads/fantasy-intelligence-v2
