@@ -1,0 +1,43 @@
+name: FI draft target selection audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_draft_selection_audit.py'
+      - '.github/workflows/fi-draft-selection-audit.yml'
+permissions:
+  contents: write
+  actions: read
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - uses: actions/download-artifact@v4
+        with:
+          name: fi-draft-research
+          path: fi_draft_research
+          run-id: 49807230055
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Audit pre-outcome target selection
+        run: python research/fi_draft_selection_audit.py
+      - name: Archive selection audit summary
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = "refs/heads/fantasy-intelligence-v2"
+          path="data/fi_draft_research/selection-run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          test ! -e "$path"
+          cp fi_draft_research/selection_summary.json "$path"
+          git config user.name "FI research archive"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$path"
+          test "$(git diff --cached --name-only)" = "$path"
+          git commit -m "Archive draft target selection audit ${GITHUB_RUN_ID}"
+          git push origin HEAD:refs/heads/fantasy-intelligence-v2
