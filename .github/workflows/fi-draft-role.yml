@@ -1,0 +1,76 @@
+name: FI draft offseason role and rookie capital research
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_draft_role.py'
+      - '.github/workflows/fi-draft-role.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: fi-draft-role
+  cancel-in-progress: false
+jobs:
+  research:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17003184561
+          path: fi_draft_research
+          run-id: 49807230055
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027615967
+          path: fi_draft_expanded
+          run-id: 49856068945
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Check trade date cutoff and ambiguous movement
+        env:
+          PYTHONPATH: research
+        run: |
+          python - <<'PY'
+          import pandas as pd
+          import fi_draft_role as d
+          h=pd.DataFrame([{"pid":"p","team":"DET","position":"RB","team_opp":100,"all_opp":100},{"pid":"q","team":"DET","position":"RB","team_opp":60,"all_opp":60}])
+          t={("DET","RB"):160,("CHI","RB"):200}
+          e=pd.DataFrame([{"pid":"p","gave":"DET","received":"CHI","date":pd.Timestamp("2024-05-01"),"usable":True},
+                          {"pid":"q","gave":"DET","received":"CHI","date":pd.Timestamp("2024-08-30"),"usable":True}])
+          picks=pd.DataFrame(columns=["team","position","weight"])
+          ctx,diag=d.role_context(h,t,e,picks,pd.Timestamp("2024-08-30"),pd.Timestamp("2024-01-07"))
+          assert diag["consistent_net_moves"]==1 and ctx.set_index("pid").loc["q","peer_departed_share"]==100/160
+          assert ctx.set_index("pid").loc["q","own_trade"]==0
+          print("Strict trade cutoff test passed")
+          PY
+      - name: Validate archived data and run walk-forward role tests
+        run: python research/fi_draft_role.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-draft-role
+          path: fi_draft_role/
+          retention-days: 90
+          if-no-files-found: warn
+      - name: Archive aggregate study
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/fantasy-intelligence-v2
+          path="data/fi_draft_research/role-run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          test ! -e "$path"
+          cp fi_draft_role/summary.json "$path"
+          git config user.name "FI research archive"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$path"
+          test "$(git diff --cached --name-only)" = "$path"
+          git commit -m "Archive offseason role and rookie capital replay ${GITHUB_RUN_ID}"
+          git push origin HEAD:refs/heads/fantasy-intelligence-v2
