@@ -1,0 +1,47 @@
+name: FI waiver ownership forward capture
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - '.github/workflows/fi-waiver-capture.yml'
+      - 'research/fi_waiver_capture.py'
+permissions:
+  contents: write
+concurrency:
+  group: fi-waiver-capture
+  cancel-in-progress: false
+jobs:
+  market-forward:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - name: Freeze 2026 Week 16 ownership and playoff-horizon rankings
+        run: python research/fi_waiver_capture.py --season 2026 --week 16 --end-week 17
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-waiver-forward
+          path: fi_waiver_forward/
+          retention-days: 90
+          if-no-files-found: warn
+      - name: Archive immutable preseason-free market snapshot
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/fantasy-intelligence-v2
+          mkdir -p data/fi_waiver_forward
+          path="data/fi_waiver_forward/run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          test ! -e "$path"
+          cp fi_waiver_forward/frozen.json "$path"
+          git config user.name "FI research archive"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$path"
+          test "$(git diff --cached --name-only)" = "$path"
+          git commit -m "Archive pregame waiver ownership snapshot ${GITHUB_RUN_ID}"
+          git push origin HEAD:refs/heads/fantasy-intelligence-v2
