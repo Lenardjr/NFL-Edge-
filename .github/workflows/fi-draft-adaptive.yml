@@ -1,0 +1,75 @@
+name: FI adaptive draft decision research
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_draft_adaptive.py'
+      - '.github/workflows/fi-draft-adaptive.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: fi-draft-adaptive
+  cancel-in-progress: false
+jobs:
+  simulated:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17003184561
+          merge-multiple: true
+          path: fi_draft_research
+          run-id: 49807230055
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027615967
+          merge-multiple: true
+          path: fi_draft_expanded
+          run-id: 49856068945
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027799441
+          merge-multiple: true
+          path: fi_draft_role
+          run-id: 49859236730
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17030197567
+          merge-multiple: true
+          path: fi_draft_decisions
+          run-id: 49861829163
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Test and compare locked adaptive policies
+        run: python research/fi_draft_adaptive.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-draft-adaptive
+          path: fi_draft_adaptive/
+          retention-days: 90
+          if-no-files-found: warn
+      - name: Archive aggregate simulation evidence
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/fantasy-intelligence-v2
+          path="data/fi_draft_research/adaptive-run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          test ! -e "$path"
+          cp fi_draft_adaptive/summary.json "$path"
+          git config user.name "FI research archive"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$path"
+          test "$(git diff --cached --name-only)" = "$path"
+          git commit -m "Archive adaptive draft decision research ${GITHUB_RUN_ID}"
+          git push origin HEAD:refs/heads/fantasy-intelligence-v2
