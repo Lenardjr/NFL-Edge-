@@ -1,0 +1,50 @@
+name: FI acquisition decision research
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_acquisition.py'
+      - '.github/workflows/fi-acquisition.yml'
+permissions:
+  contents: write
+concurrency:
+  group: fi-acquisition
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - name: Run acquisition comparison and safety tests
+        run: python research/fi_acquisition.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-acquisition
+          path: |
+            fi_acquisition/summary.json
+            fi_acquisition/decisions.csv
+            fi_acquisition/scenarios.csv
+          retention-days: 90
+          if-no-files-found: warn
+      - name: Archive acquisition research
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/fantasy-intelligence-v2
+          mkdir -p data/fi_acquisition_research
+          path="data/fi_acquisition_research/run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          test ! -e "$path"
+          cp fi_acquisition/summary.json "$path"
+          git config user.name "FI research archive"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$path"
+          test "$(git diff --cached --name-only)" = "$path"
+          git commit -m "Archive acquisition decision research ${GITHUB_RUN_ID}"
+          git push origin HEAD:refs/heads/fantasy-intelligence-v2
