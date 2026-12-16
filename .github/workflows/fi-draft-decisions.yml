@@ -1,0 +1,92 @@
+name: FI paired draft decision simulation
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_draft_decisions.py'
+      - '.github/workflows/fi-draft-decisions.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: fi-draft-decisions
+  cancel-in-progress: false
+jobs:
+  simulated:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17003184561
+          merge-multiple: true
+          path: fi_draft_research
+          run-id: 49807230055
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027615967
+          merge-multiple: true
+          path: fi_draft_expanded
+          run-id: 49856068945
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027799441
+          merge-multiple: true
+          path: fi_draft_role
+          run-id: 49859236730
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Test roster scarcity and outcome-independent draft board
+        env:
+          PYTHONPATH: research
+        run: |
+          python - <<'PY'
+          import numpy as np
+          import pandas as pd
+          import fi_draft_decisions as d
+          fmt={"teams":2,"required":{"QB":1,"RB":1,"REC":1},"flex":1,"bench":1}
+          assert d.deficit(np.array([1,1,1]),d.required(fmt),1)==1
+          assert d.deficit(np.array([1,2,1]),d.required(fmt),1)==0
+          z=pd.DataFrame(dict(player_id=range(18),position=["QB","RB","WR"]*6,adp=range(1,19),draft_std=[1.]*18,
+            market=np.linspace(200,100,18),blend=np.linspace(180,90,18),ridge_history=np.linspace(180,90,18),actual=np.arange(18.)))
+          a,_,_=d.make_board(z,fmt)
+          b,_,_=d.make_board(z.assign(actual=9999.),fmt)
+          assert not hasattr(a,"actual")
+          ra={m:d.replacement(a,fmt,m) for m in d.FIELDS}
+          rb={m:d.replacement(b,fmt,m) for m in d.FIELDS}
+          for s in d.STRATEGIES:
+              r1,p1=d.draft(a,fmt,0,a.adp,s,ra)
+              r2,p2=d.draft(b,fmt,0,b.adp,s,rb)
+              assert r1==r2 and p1==p2 and len(d.starters(r1,a,fmt))==4
+          print("Roster and outcome-invariance tests passed")
+          PY
+      - name: Run paired historical draft scenarios
+        run: python research/fi_draft_decisions.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-draft-decisions
+          path: fi_draft_decisions/
+          retention-days: 90
+          if-no-files-found: warn
+      - name: Archive aggregate simulation evidence
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/fantasy-intelligence-v2
+          path="data/fi_draft_research/decisions-run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          test ! -e "$path"
+          cp fi_draft_decisions/summary.json "$path"
+          git config user.name "FI research archive"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$path"
+          test "$(git diff --cached --name-only)" = "$path"
+          git commit -m "Archive paired synthetic draft decision research ${GITHUB_RUN_ID}"
+          git push origin HEAD:refs/heads/fantasy-intelligence-v2
