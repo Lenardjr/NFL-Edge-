@@ -1,0 +1,33 @@
+name: FI pregame availability replication
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_pregame_replication.py'
+      - '.github/workflows/fi-pregame-replication.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - name: Run FI-PREGAME-002
+        env:
+          PYTHONPATH: fantasy_intelligence
+        run: python research/fi_pregame_replication.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-pregame-replication
+          path: |
+            fi_pregame_replication/report.json
+            fi_pregame_replication/candidates.csv
+            fi_pregame_replication/decisions.csv
+          if-no-files-found: error
