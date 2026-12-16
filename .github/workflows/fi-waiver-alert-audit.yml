@@ -1,0 +1,75 @@
+name: FI waiver alert and preseason market audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_waiver_alert_audit.py'
+      - '.github/workflows/fi-waiver-alert-audit.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: fi-waiver-alert-audit
+  cancel-in-progress: false
+jobs:
+  alert-audit:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17028279695
+          merge-multiple: true
+          path: fi_waiver_research
+          run-id: 49864045490
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17003184561
+          merge-multiple: true
+          path: fi_draft_research
+          run-id: 49807230055
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027615967
+          merge-multiple: true
+          path: fi_draft_expanded
+          run-id: 49856068945
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027799441
+          merge-multiple: true
+          path: fi_draft_role
+          run-id: 49859236730
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Run exact alert replay and market audit
+        run: python research/fi_waiver_alert_audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-waiver-alert-audit
+          path: fi_waiver_alert_audit/
+          retention-days: 90
+          if-no-files-found: warn
+      - name: Archive aggregate audit
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/fantasy-intelligence-v2
+          path="data/fi_waiver_research/alerts-run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          test ! -e "$path"
+          cp fi_waiver_alert_audit/summary.json "$path"
+          git config user.name "FI research archive"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$path"
+          test "$(git diff --cached --name-only)" = "$path"
+          git commit -m "Archive first-alert and preseason market audit ${GITHUB_RUN_ID}"
+          git push origin HEAD:refs/heads/fantasy-intelligence-v2
