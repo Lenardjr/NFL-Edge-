@@ -1,0 +1,705 @@
+{
+  "experiment": "FI-DRAFT-001",
+  "status": "EXPLORATORY_REPLAY",
+  "training_first": 2022,
+  "test_seasons": [
+    2023,
+    2024,
+    2025
+  ],
+  "source_attribution": "Fantasy Football Calculator \u2014 https://fantasyfootballcalculator.com",
+  "receipts": {
+    "schedule.csv": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "resolved_url": "https://release-assets.githubusercontent.com/github-production-release-asset/452908115/16a5a739-42a5-4b8a-8f08-271d7728dc9d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-16T14%3A12%3A44Z&rscd=attachment%3B+filename%3Dgames.csv&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-16T13%3A11%3A53Z&ske=2026-12-16T14%3A12%3A44Z&sks=b&skv=2018-11-09&sig=iD%2F8xFCo74qzJahgki7IHIOUe90sK6bF76%2FEGF0oVjw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzQyNzgwMiwibmJmIjoxNzk3NDI3NTAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GRWJ29xNjF8L70NbfFFjJCWZFI0RnIUqsMnICnrUbHM&response-content-disposition=attachment%3B%20filename%3Dgames.csv&response-content-type=application%2Foctet-stream",
+      "started_at": "2026-12-16T13:25:26.665813+00:00",
+      "received_at": "2026-12-16T13:25:27.018814+00:00",
+      "sha256": "5792c28915b213ae0fd402dd07d2dba6ea430a844a37f99dddbc5b0d1a103e1a",
+      "bytes": 2195702
+    },
+    "master.csv": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
+      "resolved_url": "https://release-assets.githubusercontent.com/github-production-release-asset/452908115/f1b0fda5-958d-4543-ad7e-85b8e977de55?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-16T14%3A05%3A16Z&rscd=attachment%3B+filename%3Dplayers.csv&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-16T13%3A04%3A51Z&ske=2026-12-16T14%3A05%3A16Z&sks=b&skv=2018-11-09&sig=gtM6x7MQhX6vEaaZTSfE2zd7ugPLBoHTRf0A2u6kiSY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzQyNzc2MiwibmJmIjoxNzk3NDI3NDYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.9tN4jzpTyLKbfu3au_aeVlkrSFPE6pRRYS0KpF2b6PI&response-content-disposition=attachment%3B%20filename%3Dplayers.csv&response-content-type=application%2Foctet-stream",
+      "started_at": "2026-12-16T13:25:27.058895+00:00",
+      "received_at": "2026-12-16T13:25:27.431813+00:00",
+      "sha256": "00e85500723eed7ba9fe241d434be348945ca876a70256219fab71d1cb86b49b",
+      "bytes": 7699086
+    },
+    "weekly_2021.csv": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2021.csv",
+      "resolved_url": "https://release-assets.githubusercontent.com/github-production-release-asset/452908115/b65d340f-eb56-4ffe-8b35-4889a756f8df?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-16T14%3A05%3A34Z&rscd=attachment%3B+filename%3Dstats_player_week_2021.csv&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-16T13%3A04%3A52Z&ske=2026-12-16T14%3A05%3A34Z&sks=b&skv=2018-11-09&sig=o9GoIPNv7wjvNxcWxRZ3PGgTgHtBRBEuKj2afvHqiDk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzQyNzgyOSwibmJmIjoxNzk3NDI3NTI5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PwirE0HftOHEMoNiH_HOSnPzkYLJhLPeXwbYXlhXeYw&response-content-disposition=attachment%3B%20filename%3Dstats_player_week_2021.csv&response-content-type=application%2Foctet-stream",
+      "started_at": "2026-12-16T13:25:27.994798+00:00",
+      "received_at": "2026-12-16T13:25:29.932893+00:00",
+      "sha256": "cdd5cb7f9f46b7fab689f366024d425d7e4379f13f35f154b88f67657961142e",
+      "bytes": 8478138
+    },
+    "weekly_2022.csv": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2022.csv",
+      "resolved_url": "https://release-assets.githubusercontent.com/github-production-release-asset/452908115/371675bc-0a78-469f-97f1-387e72886d8a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-16T14%3A23%3A22Z&rscd=attachment%3B+filename%3Dstats_player_week_2022.csv&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-16T13%3A23%3A21Z&ske=2026-12-16T14%3A23%3A22Z&sks=b&skv=2018-11-09&sig=i6SunmCFn7EG7CTLREjsLYPwqLRr3bmbkCGRbt2c3Jg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzQyNzgzMiwibmJmIjoxNzk3NDI3NTMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O1zVtrEq4Hfwti-CrlQ9qBLiB9o-h5aTdtf1t-Wl7FI&response-content-disposition=attachment%3B%20filename%3Dstats_player_week_2022.csv&response-content-type=application%2Foctet-stream",
+      "started_at": "2026-12-16T13:25:30.120891+00:00",
+      "received_at": "2026-12-16T13:25:32.737974+00:00",
+      "sha256": "4068dff8d58e2ec31e051165c8c97d5a434029eac9dc96944f17817a4d8c1b8f",
+      "bytes": 8409193
+    },
+    "weekly_2023.csv": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2023.csv",
+      "resolved_url": "https://release-assets.githubusercontent.com/github-production-release-asset/452908115/313da048-f5aa-4dbe-b5fb-127ed28a958c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-16T14%3A02%3A28Z&rscd=attachment%3B+filename%3Dstats_player_week_2023.csv&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-16T13%3A01%3A29Z&ske=2026-12-16T14%3A02%3A28Z&sks=b&skv=2018-11-09&sig=tKjNcPed36wlA0rkXmy2oOp7Ckh2Nv%2FNK4UQT6aUkN0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzQyNzgzNCwibmJmIjoxNzk3NDI3NTM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.WWjTI0A5Eb1r_ta3Msv2Hee-sK-gqg3SP5d8ZKB29V8&response-content-disposition=attachment%3B%20filename%3Dstats_player_week_2023.csv&response-content-type=application%2Foctet-stream",
+      "started_at": "2026-12-16T13:25:32.924478+00:00",
+      "received_at": "2026-12-16T13:25:34.906737+00:00",
+      "sha256": "10b5a3be2c6c42baf43246b5ddfd65773b8015af6445dd11c68dde6e3142b0e6",
+      "bytes": 8333349
+    },
+    "weekly_2024.csv": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2024.csv",
+      "resolved_url": "https://release-assets.githubusercontent.com/github-production-release-asset/452908115/f4c3b43a-5026-4dbd-8f5e-66e62d12b002?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-16T14%3A01%3A39Z&rscd=attachment%3B+filename%3Dstats_player_week_2024.csv&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-16T13%3A00%3A59Z&ske=2026-12-16T14%3A01%3A39Z&sks=b&skv=2018-11-09&sig=HmAa4uM4BZYvNQTdPrSswWg%2FXybtaGyQeHRb4lM%2FZug%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzQyNzgzNiwibmJmIjoxNzk3NDI3NTM2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mRGt_LNYVWTg44AtX2xr6_9gixNcnDegnHTKLtXUJZA&response-content-disposition=attachment%3B%20filename%3Dstats_player_week_2024.csv&response-content-type=application%2Foctet-stream",
+      "started_at": "2026-12-16T13:25:35.093089+00:00",
+      "received_at": "2026-12-16T13:25:36.978910+00:00",
+      "sha256": "6c31b380a3bce9adada93cad353d92a0aa7b6e49d7b59d6fe5409f00abfef68f",
+      "bytes": 8470645
+    },
+    "weekly_2025.csv": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2025.csv",
+      "resolved_url": "https://release-assets.githubusercontent.com/github-production-release-asset/452908115/d5825b81-47ed-4fdd-a44b-5b31e72f97a3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-16T14%3A07%3A24Z&rscd=attachment%3B+filename%3Dstats_player_week_2025.csv&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-16T13%3A06%3A40Z&ske=2026-12-16T14%3A07%3A24Z&sks=b&skv=2018-11-09&sig=0x6UirtOVwbifLN2TgQjd0Mv0Hss7lWu83Z54AjTTyM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzQyNzgzOSwibmJmIjoxNzk3NDI3NTM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.F06WgYO6dWqlOLvOPSWqwIBg4O0V9q_jf4RXTDK1OYE&response-content-disposition=attachment%3B%20filename%3Dstats_player_week_2025.csv&response-content-type=application%2Foctet-stream",
+      "started_at": "2026-12-16T13:25:37.169282+00:00",
+      "received_at": "2026-12-16T13:25:39.625314+00:00",
+      "sha256": "f7b117394e1435efd368e31ed8a83fe14188c4f96d886b0e8930d986bb75bc1b",
+      "bytes": 8657057
+    },
+    "adp_2022.json": {
+      "url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2022",
+      "resolved_url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2022",
+      "started_at": "2026-12-16T13:25:39.822161+00:00",
+      "received_at": "2026-12-16T13:25:40.115744+00:00",
+      "sha256": "2a4552fb4ceaaf396442802959414450ada4765fe88dad869774b77ce72adc6f",
+      "bytes": 29668
+    },
+    "adp_2023.json": {
+      "url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2023",
+      "resolved_url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2023",
+      "started_at": "2026-12-16T13:25:40.130809+00:00",
+      "received_at": "2026-12-16T13:25:40.448317+00:00",
+      "sha256": "d7babd63ace944470c6865f7ac9a79d44cd4735fc877061bdbe26ce359724e56",
+      "bytes": 38290
+    },
+    "adp_2024.json": {
+      "url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2024",
+      "resolved_url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2024",
+      "started_at": "2026-12-16T13:25:40.464399+00:00",
+      "received_at": "2026-12-16T13:25:40.758016+00:00",
+      "sha256": "4eb3f16eb9e397f80990793dbed3b365641a0af632027d1e40074ca0b0cb9431",
+      "bytes": 38727
+    },
+    "adp_2025.json": {
+      "url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2025",
+      "resolved_url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2025",
+      "started_at": "2026-12-16T13:25:40.772297+00:00",
+      "received_at": "2026-12-16T13:25:41.059795+00:00",
+      "sha256": "0f63b5c505d001ef437995cb2e6d144322c631827d0a3ac2c3dcd21e5e0a5fd6",
+      "bytes": 47276
+    }
+  },
+  "coverage": [
+    {
+      "season": 2022,
+      "first_game": "2022-09-08",
+      "start_date": "2022-09-03",
+      "end_date": "2022-09-04",
+      "total_drafts": 1633,
+      "all_source_players": 157,
+      "skill_players": 146,
+      "identity_counts": {
+        "matched": 141,
+        "ambiguous": 4,
+        "unmatched": 1
+      },
+      "metadata": {
+        "type": "PPR",
+        "teams": 12,
+        "rounds": 15,
+        "total_drafts": 1633,
+        "start_date": "2022-09-03",
+        "end_date": "2022-09-04"
+      },
+      "recorded_outcomes": 141,
+      "missing_outcomes": 0,
+      "prior_and_target_recorded": 124,
+      "by_position": [
+        {
+          "position": "QB",
+          "rows": 20,
+          "matched": 20,
+          "recorded": 20
+        },
+        {
+          "position": "RB",
+          "rows": 53,
+          "matched": 53,
+          "recorded": 53
+        },
+        {
+          "position": "TE",
+          "rows": 15,
+          "matched": 14,
+          "recorded": 14
+        },
+        {
+          "position": "WR",
+          "rows": 58,
+          "matched": 54,
+          "recorded": 54
+        }
+      ]
+    },
+    {
+      "season": 2023,
+      "first_game": "2023-09-07",
+      "start_date": "2023-08-30",
+      "end_date": "2023-09-01",
+      "total_drafts": 3146,
+      "all_source_players": 202,
+      "skill_players": 177,
+      "identity_counts": {
+        "matched": 174,
+        "ambiguous": 2,
+        "unmatched": 1
+      },
+      "metadata": {
+        "type": "PPR",
+        "teams": 12,
+        "rounds": 15,
+        "total_drafts": 3146,
+        "start_date": "2023-08-30",
+        "end_date": "2023-09-01"
+      },
+      "recorded_outcomes": 174,
+      "missing_outcomes": 0,
+      "prior_and_target_recorded": 154,
+      "by_position": [
+        {
+          "position": "QB",
+          "rows": 24,
+          "matched": 24,
+          "recorded": 24
+        },
+        {
+          "position": "RB",
+          "rows": 59,
+          "matched": 59,
+          "recorded": 59
+        },
+        {
+          "position": "TE",
+          "rows": 20,
+          "matched": 20,
+          "recorded": 20
+        },
+        {
+          "position": "WR",
+          "rows": 74,
+          "matched": 71,
+          "recorded": 71
+        }
+      ]
+    },
+    {
+      "season": 2024,
+      "first_game": "2024-09-05",
+      "start_date": "2024-08-31",
+      "end_date": "2024-09-01",
+      "total_drafts": 1371,
+      "all_source_players": 205,
+      "skill_players": 178,
+      "identity_counts": {
+        "matched": 174,
+        "ambiguous": 3,
+        "unmatched": 1
+      },
+      "metadata": {
+        "type": "PPR",
+        "teams": 12,
+        "rounds": 15,
+        "total_drafts": 1371,
+        "start_date": "2024-08-31",
+        "end_date": "2024-09-01"
+      },
+      "recorded_outcomes": 173,
+      "missing_outcomes": 1,
+      "prior_and_target_recorded": 150,
+      "by_position": [
+        {
+          "position": "QB",
+          "rows": 26,
+          "matched": 26,
+          "recorded": 26
+        },
+        {
+          "position": "RB",
+          "rows": 60,
+          "matched": 60,
+          "recorded": 59
+        },
+        {
+          "position": "TE",
+          "rows": 20,
+          "matched": 20,
+          "recorded": 20
+        },
+        {
+          "position": "WR",
+          "rows": 72,
+          "matched": 68,
+          "recorded": 68
+        }
+      ]
+    },
+    {
+      "season": 2025,
+      "first_game": "2025-09-04",
+      "start_date": "2025-08-25",
+      "end_date": "2025-09-01",
+      "total_drafts": 8470,
+      "all_source_players": 249,
+      "skill_players": 206,
+      "identity_counts": {
+        "matched": 200,
+        "ambiguous": 4,
+        "unmatched": 2
+      },
+      "metadata": {
+        "type": "PPR",
+        "teams": 12,
+        "rounds": 15,
+        "total_drafts": 8470,
+        "start_date": "2025-08-25",
+        "end_date": "2025-09-01"
+      },
+      "recorded_outcomes": 197,
+      "missing_outcomes": 3,
+      "prior_and_target_recorded": 164,
+      "by_position": [
+        {
+          "position": "QB",
+          "rows": 29,
+          "matched": 29,
+          "recorded": 29
+        },
+        {
+          "position": "RB",
+          "rows": 64,
+          "matched": 64,
+          "recorded": 63
+        },
+        {
+          "position": "TE",
+          "rows": 26,
+          "matched": 26,
+          "recorded": 26
+        },
+        {
+          "position": "WR",
+          "rows": 87,
+          "matched": 81,
+          "recorded": 79
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "n": 544,
+    "market_mae": 58.60259581761272,
+    "blend_mae": 57.90789413628743,
+    "mae_reduction_pct": 1.1854452377628335,
+    "prior_available": 468,
+    "prior_market_mae": 59.42120095497654,
+    "prior_blend_mae": 58.61368447070099
+  },
+  "metrics": [
+    {
+      "season": 2023,
+      "position": "ALL",
+      "cohort": "recorded",
+      "n": 174,
+      "market_mae": 58.42686260246221,
+      "blend_mae": 57.3764511999947,
+      "mae_reduction_pct": 1.7978227063372119,
+      "market_rank_corr": 0.5735108967430705,
+      "blend_rank_corr": 0.5802113166544502
+    },
+    {
+      "season": 2023,
+      "position": "ALL",
+      "cohort": "prior_available",
+      "n": 154,
+      "market_mae": 59.56489144319835,
+      "blend_mae": 58.378062975475316,
+      "mae_reduction_pct": 1.9924966519158405,
+      "market_rank_corr": 0.566452008672712,
+      "blend_rank_corr": 0.5763882214666002
+    },
+    {
+      "season": 2023,
+      "position": "QB",
+      "cohort": "recorded",
+      "n": 24,
+      "market_mae": 77.66764455597819,
+      "blend_mae": 81.15441107416684,
+      "mae_reduction_pct": -4.4893424258226435,
+      "market_rank_corr": 0.38213598316040986,
+      "blend_rank_corr": 0.2965217391304348
+    },
+    {
+      "season": 2023,
+      "position": "QB",
+      "cohort": "prior_available",
+      "n": 23,
+      "market_mae": 75.01089939551264,
+      "blend_mae": 78.64926445797036,
+      "mae_reduction_pct": -4.850448523851962,
+      "market_rank_corr": 0.36899568327071935,
+      "blend_rank_corr": 0.26877470355731226
+    },
+    {
+      "season": 2023,
+      "position": "RB",
+      "cohort": "recorded",
+      "n": 59,
+      "market_mae": 65.01815846476845,
+      "blend_mae": 65.26289565019647,
+      "mae_reduction_pct": -0.3764135915363373,
+      "market_rank_corr": 0.3388914100691726,
+      "blend_rank_corr": 0.3853886616014027
+    },
+    {
+      "season": 2023,
+      "position": "RB",
+      "cohort": "prior_available",
+      "n": 52,
+      "market_mae": 67.80493171402851,
+      "blend_mae": 68.0826142898026,
+      "mae_reduction_pct": -0.4095315322272385,
+      "market_rank_corr": 0.28812366030062414,
+      "blend_rank_corr": 0.33834201314778445
+    },
+    {
+      "season": 2023,
+      "position": "TE",
+      "cohort": "recorded",
+      "n": 20,
+      "market_mae": 48.09854185320323,
+      "blend_mae": 44.00065932283859,
+      "mae_reduction_pct": 8.519764575964448,
+      "market_rank_corr": 0.1385543739957411,
+      "blend_rank_corr": 0.35187969924812035
+    },
+    {
+      "season": 2023,
+      "position": "TE",
+      "cohort": "prior_available",
+      "n": 18,
+      "market_mae": 47.25437998125237,
+      "blend_mae": 42.701177169736106,
+      "mae_reduction_pct": 9.635514873589909,
+      "market_rank_corr": 0.3025297253961514,
+      "blend_rank_corr": 0.4447884416924664
+    },
+    {
+      "season": 2023,
+      "position": "WR",
+      "cohort": "recorded",
+      "n": 71,
+      "market_mae": 49.35504840844429,
+      "blend_mae": 46.553135397193074,
+      "mae_reduction_pct": 5.677054529586539,
+      "market_rank_corr": 0.7223224956490153,
+      "blend_rank_corr": 0.7462020863379788
+    },
+    {
+      "season": 2023,
+      "position": "WR",
+      "cohort": "prior_available",
+      "n": 61,
+      "market_mae": 50.34930012071689,
+      "blend_mae": 47.08805710762121,
+      "mae_reduction_pct": 6.477236039580613,
+      "market_rank_corr": 0.698830537494913,
+      "blend_rank_corr": 0.7347435219460602
+    },
+    {
+      "season": 2023,
+      "cohort": "top10",
+      "n": 10,
+      "mean_projected_value": 25.894381539359927,
+      "mean_realized_value": 6.607526157439703,
+      "positive_realized": 5
+    },
+    {
+      "season": 2023,
+      "cohort": "bottom10",
+      "n": 10,
+      "mean_projected_value": -28.160593380751465,
+      "mean_realized_value": 6.681626476994142,
+      "positive_realized": 6
+    },
+    {
+      "season": 2024,
+      "position": "ALL",
+      "cohort": "recorded",
+      "n": 173,
+      "market_mae": 62.33067563150025,
+      "blend_mae": 62.44217743964262,
+      "mae_reduction_pct": -0.17888753332559948,
+      "market_rank_corr": 0.5273284472082129,
+      "blend_rank_corr": 0.5359922866667924
+    },
+    {
+      "season": 2024,
+      "position": "ALL",
+      "cohort": "prior_available",
+      "n": 150,
+      "market_mae": 60.33738695756942,
+      "blend_mae": 60.46598570962697,
+      "mae_reduction_pct": -0.21313278307524713,
+      "market_rank_corr": 0.5096302485901324,
+      "blend_rank_corr": 0.524534933647628
+    },
+    {
+      "season": 2024,
+      "position": "QB",
+      "cohort": "recorded",
+      "n": 26,
+      "market_mae": 78.68507874980564,
+      "blend_mae": 74.9881674718809,
+      "mae_reduction_pct": 4.69836382788633,
+      "market_rank_corr": 0.13299145299145299,
+      "blend_rank_corr": 0.3606837606837607
+    },
+    {
+      "season": 2024,
+      "position": "QB",
+      "cohort": "prior_available",
+      "n": 23,
+      "market_mae": 75.11133277093815,
+      "blend_mae": 70.93221567415368,
+      "mae_reduction_pct": 5.563896874961907,
+      "market_rank_corr": 0.26877470355731226,
+      "blend_rank_corr": 0.48122529644268774
+    },
+    {
+      "season": 2024,
+      "position": "RB",
+      "cohort": "recorded",
+      "n": 59,
+      "market_mae": 69.2841694155505,
+      "blend_mae": 69.93350035572784,
+      "mae_reduction_pct": -0.9371995733726888,
+      "market_rank_corr": 0.5255559776732225,
+      "blend_rank_corr": 0.5154663277336881
+    },
+    {
+      "season": 2024,
+      "position": "RB",
+      "cohort": "prior_available",
+      "n": 50,
+      "market_mae": 65.9272453600197,
+      "blend_mae": 66.69345586942896,
+      "mae_reduction_pct": -1.1622061641209052,
+      "market_rank_corr": 0.5057145601229351,
+      "blend_rank_corr": 0.5108886169207727
+    },
+    {
+      "season": 2024,
+      "position": "TE",
+      "cohort": "recorded",
+      "n": 20,
+      "market_mae": 47.84374157283111,
+      "blend_mae": 48.153488658737,
+      "mae_reduction_pct": -0.6474140101153489,
+      "market_rank_corr": 0.33383458646616543,
+      "blend_rank_corr": 0.3533834586466165
+    },
+    {
+      "season": 2024,
+      "position": "TE",
+      "cohort": "prior_available",
+      "n": 19,
+      "market_mae": 43.7338021495256,
+      "blend_mae": 44.059851713637066,
+      "mae_reduction_pct": -0.7455321698230193,
+      "market_rank_corr": 0.5263157894736842,
+      "blend_rank_corr": 0.487719298245614
+    },
+    {
+      "season": 2024,
+      "position": "WR",
+      "cohort": "recorded",
+      "n": 68,
+      "market_mae": 54.305206026183725,
+      "blend_mae": 55.34791247980275,
+      "mae_reduction_pct": -1.9200856233125714,
+      "market_rank_corr": 0.48048861957620587,
+      "blend_rank_corr": 0.4674243942686626
+    },
+    {
+      "season": 2024,
+      "position": "WR",
+      "cohort": "prior_available",
+      "n": 58,
+      "market_mae": 55.09901519072181,
+      "blend_mae": 56.32149861910275,
+      "mae_reduction_pct": -2.218702864560083,
+      "market_rank_corr": 0.45178953202200034,
+      "blend_rank_corr": 0.44919868344150854
+    },
+    {
+      "season": 2024,
+      "cohort": "top10",
+      "n": 10,
+      "mean_projected_value": 28.69780320602059,
+      "mean_realized_value": -5.992787175917653,
+      "positive_realized": 5
+    },
+    {
+      "season": 2024,
+      "cohort": "bottom10",
+      "n": 10,
+      "mean_projected_value": -30.48936499507463,
+      "mean_realized_value": -25.71145998029852,
+      "positive_realized": 4
+    },
+    {
+      "season": 2025,
+      "position": "ALL",
+      "cohort": "recorded",
+      "n": 197,
+      "market_mae": 55.48391445534698,
+      "blend_mae": 54.39540712834068,
+      "mae_reduction_pct": 1.9618430633302193,
+      "market_rank_corr": 0.6278450844788692,
+      "blend_rank_corr": 0.6327631428183215
+    },
+    {
+      "season": 2025,
+      "position": "ALL",
+      "cohort": "prior_available",
+      "n": 164,
+      "market_mae": 58.44829707951866,
+      "blend_mae": 57.140760839151326,
+      "mae_reduction_pct": 2.237081841047373,
+      "market_rank_corr": 0.6099329421562166,
+      "blend_rank_corr": 0.613276037267496
+    },
+    {
+      "season": 2025,
+      "position": "QB",
+      "cohort": "recorded",
+      "n": 29,
+      "market_mae": 68.92037444709862,
+      "blend_mae": 67.37356801279064,
+      "mae_reduction_pct": 2.2443384074984496,
+      "market_rank_corr": 0.09953190743056026,
+      "blend_rank_corr": 0.044827586206896544
+    },
+    {
+      "season": 2025,
+      "position": "QB",
+      "cohort": "prior_available",
+      "n": 26,
+      "market_mae": 71.24431883795212,
+      "blend_mae": 69.51903473814708,
+      "mae_reduction_pct": 2.421644459440002,
+      "market_rank_corr": 0.06532148124825043,
+      "blend_rank_corr": 0.008547008547008546
+    },
+    {
+      "season": 2025,
+      "position": "RB",
+      "cohort": "recorded",
+      "n": 63,
+      "market_mae": 60.91884846850157,
+      "blend_mae": 57.04577426135482,
+      "mae_reduction_pct": 6.3577600439203055,
+      "market_rank_corr": 0.6826850397947589,
+      "blend_rank_corr": 0.6866839477726575
+    },
+    {
+      "season": 2025,
+      "position": "RB",
+      "cohort": "prior_available",
+      "n": 49,
+      "market_mae": 65.638677605019,
+      "blend_mae": 60.65901076725886,
+      "mae_reduction_pct": 7.586482573164103,
+      "market_rank_corr": 0.721914639126304,
+      "blend_rank_corr": 0.7255102040816326
+    },
+    {
+      "season": 2025,
+      "position": "TE",
+      "cohort": "recorded",
+      "n": 26,
+      "market_mae": 38.768671461560196,
+      "blend_mae": 39.71593628628302,
+      "mae_reduction_pct": -2.4433770593920183,
+      "market_rank_corr": 0.41439725615724443,
+      "blend_rank_corr": 0.2622222222222222
+    },
+    {
+      "season": 2025,
+      "position": "TE",
+      "cohort": "prior_available",
+      "n": 22,
+      "market_mae": 38.69337658434027,
+      "blend_mae": 39.8128713771945,
+      "mae_reduction_pct": -2.8932465751962853,
+      "market_rank_corr": 0.33936700439711864,
+      "blend_rank_corr": 0.21626199887069456
+    },
+    {
+      "season": 2025,
+      "position": "WR",
+      "cohort": "recorded",
+      "n": 79,
+      "market_mae": 51.718574395206716,
+      "blend_mae": 52.34890645574015,
+      "mae_reduction_pct": -1.2187730769931135,
+      "market_rank_corr": 0.5545070887329206,
+      "blend_rank_corr": 0.5490661457389027
+    },
+    {
+      "season": 2025,
+      "position": "WR",
+      "cohort": "prior_available",
+      "n": 67,
+      "market_mae": 54.710730503774464,
+      "blend_mae": 55.4539578587318,
+      "mae_reduction_pct": -1.3584672478574544,
+      "market_rank_corr": 0.5126536950480804,
+      "blend_rank_corr": 0.5074626865671643
+    },
+    {
+      "season": 2025,
+      "cohort": "top10",
+      "n": 10,
+      "mean_projected_value": 28.108682571153416,
+      "mean_realized_value": 41.07473028461372,
+      "positive_realized": 7
+    },
+    {
+      "season": 2025,
+      "cohort": "bottom10",
+      "n": 10,
+      "mean_projected_value": -29.20243586657481,
+      "mean_realized_value": -12.153743466299208,
+      "positive_realized": 3
+    }
+  ],
+  "limits": [
+    "Snapshot dates validated against opening day; archive retrieved retrospectively, not immutable contemporary capture.",
+    "Current master metadata used solely for normalized name/position identity; no team, age, roster or target-season values as model features.",
+    "Mock-draft ADP is not ESPN ADP; historical source only supports 12-team PPR.",
+    "No missing outcome zero imputation; results conditional on recorded season points and may omit injured/nonplaying players.",
+    "Prior total is prior regular-season published nflverse PPR; fixed 25% blend, not tuned, no rookie-history assumption.",
+    "Market curve fitted only on earlier matched seasons; first training season 2022. No replacement-level or league lineup simulation yet.",
+    "No timestamp-qualified preseason expert projection data obtained; comparison is against ADP-derived market baseline."
+  ]
+}
