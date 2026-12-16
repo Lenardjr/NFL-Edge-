@@ -1,0 +1,6018 @@
+{
+  "experiment": "FI-DRAFT-003",
+  "status": "EXPLORATORY_DEVELOPMENT_REPLAY",
+  "original_run": 49807230055,
+  "source_attribution": "Fantasy Football Calculator \u2014 https://fantasyfootballcalculator.com",
+  "previous_sources_verified": 11,
+  "new_receipts": {
+    "weekly_2015.csv": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2015.csv",
+      "resolved_url": "https://release-assets.githubusercontent.com/github-production-release-asset/452908115/a2fab9bd-bacf-43c9-9a90-f31316832cfe?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-16T18%3A01%3A23Z&rscd=attachment%3B+filename%3Dstats_player_week_2015.csv&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-16T17%3A00%3A40Z&ske=2026-12-16T18%3A01%3A23Z&sks=b&skv=2018-11-09&sig=%2F01ftWXDO3Z1gKGkbNPqBHizZEFIGJIjc79F0iTbgKo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzQ0MTYwMCwibmJmIjoxNzk3NDQxMzAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nRXnEIcyRSbyxbkkMlyT0k4VZjuTmiRM3P6qmQp0C5Q&response-content-disposition=attachment%3B%20filename%3Dstats_player_week_2015.csv&response-content-type=application%2Foctet-stream",
+      "started_at": "2026-12-16T17:14:59.873611+00:00",
+      "received_at": "2026-12-16T17:15:00.329337+00:00",
+      "sha256": "35c803f467f8c7a779625e238e9b84e09c734d010dbe61c975d2a5b1a5b39465",
+      "bytes": 7881247
+    },
+    "weekly_2016.csv": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2016.csv",
+      "resolved_url": "https://release-assets.githubusercontent.com/github-production-release-asset/452908115/1bd6df25-f983-4c5d-8327-5dd7b34715ca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-16T18%3A11%3A43Z&rscd=attachment%3B+filename%3Dstats_player_week_2016.csv&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-16T17%3A10%3A44Z&ske=2026-12-16T18%3A11%3A43Z&sks=b&skv=2018-11-09&sig=FIxscQudqRh%2FbyrzHOdyUhpgNz1HSF9Dg6TnUgOooQM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzQ0MTYwMiwibmJmIjoxNzk3NDQxMzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ppta4qcAYfTMIMYxf7KlJpLa6Ck5ECfuOD8EbZv1chA&response-content-disposition=attachment%3B%20filename%3Dstats_player_week_2016.csv&response-content-type=application%2Foctet-stream",
+      "started_at": "2026-12-16T17:15:02.339784+00:00",
+      "received_at": "2026-12-16T17:15:02.714002+00:00",
+      "sha256": "de28f5c5a1fb2e1fb114f57ff1a6ad52bcd7037f9bc6cca01c687eac99c90105",
+      "bytes": 7852647
+    },
+    "weekly_2017.csv": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2017.csv",
+      "resolved_url": "https://release-assets.githubusercontent.com/github-production-release-asset/452908115/654d3344-3cd0-4c02-abdd-f5a5e69ceabc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-16T17%3A58%3A44Z&rscd=attachment%3B+filename%3Dstats_player_week_2017.csv&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-16T16%3A57%3A53Z&ske=2026-12-16T17%3A58%3A44Z&sks=b&skv=2018-11-09&sig=h3Wpzxg%2FhOeLOy901oghqesKr10drd0W%2FWIOst0%2FHhM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzQ0MTYwNSwibmJmIjoxNzk3NDQxMzA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7hcYFqdjdL2oIY3YZeJbChFMeQn6cgB-wNkyGlxKjLI&response-content-disposition=attachment%3B%20filename%3Dstats_player_week_2017.csv&response-content-type=application%2Foctet-stream",
+      "started_at": "2026-12-16T17:15:04.726132+00:00",
+      "received_at": "2026-12-16T17:15:05.361356+00:00",
+      "sha256": "a836f41ec8afd5255a3b6029bb00e7b39219976509c56356c669bde44ab61df5",
+      "bytes": 7821820
+    },
+    "weekly_2018.csv": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2018.csv",
+      "resolved_url": "https://release-assets.githubusercontent.com/github-production-release-asset/452908115/c1e4ba75-3333-42bf-9897-2f566ec198bb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-16T17%3A57%3A51Z&rscd=attachment%3B+filename%3Dstats_player_week_2018.csv&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-16T16%3A57%3A15Z&ske=2026-12-16T17%3A57%3A51Z&sks=b&skv=2018-11-09&sig=SId6IOWmZTF40TSQnr%2BjnOcc0RL3Ju9qk5AJOYLTOsY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzQ0MTYwNywibmJmIjoxNzk3NDQxMzA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5WIFxSbHJ2y5DIHj9WtK3jv1n1YXcb7s4hJCwCbhE2A&response-content-disposition=attachment%3B%20filename%3Dstats_player_week_2018.csv&response-content-type=application%2Foctet-stream",
+      "started_at": "2026-12-16T17:15:07.372074+00:00",
+      "received_at": "2026-12-16T17:15:07.835221+00:00",
+      "sha256": "8793f1e497a475e13df15a615cad8225c3c87eb0b568b49318c7bd12f6895cb8",
+      "bytes": 7793064
+    },
+    "weekly_2019.csv": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2019.csv",
+      "resolved_url": "https://release-assets.githubusercontent.com/github-production-release-asset/452908115/29c15ca4-a44b-4e13-96af-33fa13e04799?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-16T17%3A58%3A16Z&rscd=attachment%3B+filename%3Dstats_player_week_2019.csv&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-16T16%3A57%3A31Z&ske=2026-12-16T17%3A58%3A16Z&sks=b&skv=2018-11-09&sig=uGjRx7fnbpN9AjYG1yiBk4nLgB%2FeAFBeGzl9J3SsQhA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzQ0MTYxMCwibmJmIjoxNzk3NDQxMzEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6-0SB867_b1KcycHYILzpFyVSHXhZtLQ8q9dsE3YAig&response-content-disposition=attachment%3B%20filename%3Dstats_player_week_2019.csv&response-content-type=application%2Foctet-stream",
+      "started_at": "2026-12-16T17:15:09.883418+00:00",
+      "received_at": "2026-12-16T17:15:10.862956+00:00",
+      "sha256": "8270011443ba945e6eb3f5cd19e06cb73228f8b089c7318e36b352752578117f",
+      "bytes": 7767524
+    },
+    "weekly_2020.csv": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2020.csv",
+      "resolved_url": "https://release-assets.githubusercontent.com/github-production-release-asset/452908115/16cbb40d-bcd4-43ee-bd79-08b437a1d86d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-16T17%3A58%3A32Z&rscd=attachment%3B+filename%3Dstats_player_week_2020.csv&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-16T16%3A57%3A53Z&ske=2026-12-16T17%3A58%3A32Z&sks=b&skv=2018-11-09&sig=z%2F5Rw%2F70jyZIK0yAw1n9Xqo6ZNXy81A2GbNWsjANyEI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzQ0MTYxMywibmJmIjoxNzk3NDQxMzEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PclBzLpucQERLFkU9MVUI9sJ05wQRIDGLpYCg29oqKs&response-content-disposition=attachment%3B%20filename%3Dstats_player_week_2020.csv&response-content-type=application%2Foctet-stream",
+      "started_at": "2026-12-16T17:15:12.885473+00:00",
+      "received_at": "2026-12-16T17:15:13.498770+00:00",
+      "sha256": "25e5d262e2d8bbbcbc8fae9a3a5d875b01ad473d4e95802eeb38dca19c043141",
+      "bytes": 7883564
+    },
+    "adp_2016.json": {
+      "url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2016",
+      "resolved_url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2016",
+      "started_at": "2026-12-16T17:15:24.367474+00:00",
+      "received_at": "2026-12-16T17:15:24.716729+00:00",
+      "sha256": "af7b4b3b707dee33d4bdc05a9366adab3bda1225933089490bc10462dfc4667c",
+      "bytes": 35549
+    },
+    "adp_2017.json": {
+      "url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2017",
+      "resolved_url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2017",
+      "started_at": "2026-12-16T17:15:24.727897+00:00",
+      "received_at": "2026-12-16T17:15:25.039078+00:00",
+      "sha256": "1e292e45df150ce40ecb9728921633968e43d4d1a8c07cb8459cd3cd05445328",
+      "bytes": 34754
+    },
+    "adp_2018.json": {
+      "url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2018",
+      "resolved_url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2018",
+      "started_at": "2026-12-16T17:15:25.049826+00:00",
+      "received_at": "2026-12-16T17:15:25.372733+00:00",
+      "sha256": "88fc642143e406522f41bdba067df30bac9ded66e1da74715950f104c1346a07",
+      "bytes": 37285
+    },
+    "adp_2019.json": {
+      "url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2019",
+      "resolved_url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2019",
+      "started_at": "2026-12-16T17:15:25.383733+00:00",
+      "received_at": "2026-12-16T17:15:25.872554+00:00",
+      "sha256": "9a76ca0b6498a4fb6c18d18c8204a273468844eacd298773fb40a59b0f0bab9a",
+      "bytes": 37859
+    },
+    "adp_2020.json": {
+      "url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2020",
+      "resolved_url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2020",
+      "started_at": "2026-12-16T17:15:25.883483+00:00",
+      "received_at": "2026-12-16T17:15:26.289782+00:00",
+      "sha256": "344bfeaf8ad0372c76b47396c14592fe752191f60a783256e2c1813553f67101",
+      "bytes": 38450
+    },
+    "adp_2021.json": {
+      "url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2021",
+      "resolved_url": "https://fantasyfootballcalculator.com/api/v1/adp/ppr?position=all&teams=12&year=2021",
+      "started_at": "2026-12-16T17:15:26.300680+00:00",
+      "received_at": "2026-12-16T17:15:26.659150+00:00",
+      "sha256": "6a3c3003572dbe0291a5a6917e435a0e67f2a7cd496d7168e65c33f6080202a3",
+      "bytes": 40049
+    }
+  },
+  "coverage": [
+    {
+      "season": 2016,
+      "first_game": "2016-09-08",
+      "start_date": "2016-09-01",
+      "end_date": "2016-09-02",
+      "total_drafts": 956,
+      "all_source_players": 188,
+      "skill_players": 163,
+      "identity_counts": {
+        "matched": 156,
+        "ambiguous": 6,
+        "unmatched": 1
+      },
+      "metadata": {
+        "type": "PPR",
+        "teams": 12,
+        "rounds": 15,
+        "total_drafts": 956,
+        "start_date": "2016-09-01",
+        "end_date": "2016-09-02"
+      },
+      "recorded_outcomes": 155,
+      "missing_outcomes": 1,
+      "prior_and_target_recorded": 141,
+      "target_games": 16,
+      "season_scale": 1.0625
+    },
+    {
+      "season": 2017,
+      "first_game": "2017-09-07",
+      "start_date": "2017-09-03",
+      "end_date": "2017-09-04",
+      "total_drafts": 685,
+      "all_source_players": 184,
+      "skill_players": 163,
+      "identity_counts": {
+        "matched": 156,
+        "ambiguous": 5,
+        "unmatched": 2
+      },
+      "metadata": {
+        "type": "PPR",
+        "teams": 12,
+        "rounds": 15,
+        "total_drafts": 685,
+        "start_date": "2017-09-03",
+        "end_date": "2017-09-04"
+      },
+      "recorded_outcomes": 155,
+      "missing_outcomes": 1,
+      "prior_and_target_recorded": 137,
+      "target_games": 16,
+      "season_scale": 1.0625
+    },
+    {
+      "season": 2018,
+      "first_game": "2018-09-06",
+      "start_date": "2018-09-01",
+      "end_date": "2018-09-04",
+      "total_drafts": 2494,
+      "all_source_players": 197,
+      "skill_players": 168,
+      "identity_counts": {
+        "matched": 161,
+        "ambiguous": 6,
+        "unmatched": 1
+      },
+      "metadata": {
+        "type": "PPR",
+        "teams": 12,
+        "rounds": 15,
+        "total_drafts": 2494,
+        "start_date": "2018-09-01",
+        "end_date": "2018-09-04"
+      },
+      "recorded_outcomes": 159,
+      "missing_outcomes": 2,
+      "prior_and_target_recorded": 142,
+      "target_games": 16,
+      "season_scale": 1.0625
+    },
+    {
+      "season": 2019,
+      "first_game": "2019-09-05",
+      "start_date": "2019-09-02",
+      "end_date": "2019-09-04",
+      "total_drafts": 2167,
+      "all_source_players": 200,
+      "skill_players": 170,
+      "identity_counts": {
+        "matched": 160,
+        "ambiguous": 8,
+        "unmatched": 2
+      },
+      "metadata": {
+        "type": "PPR",
+        "teams": 12,
+        "rounds": 15,
+        "total_drafts": 2167,
+        "start_date": "2019-09-02",
+        "end_date": "2019-09-04"
+      },
+      "recorded_outcomes": 158,
+      "missing_outcomes": 2,
+      "prior_and_target_recorded": 140,
+      "target_games": 16,
+      "season_scale": 1.0625
+    },
+    {
+      "season": 2020,
+      "first_game": "2020-09-10",
+      "start_date": "2020-08-30",
+      "end_date": "2020-09-01",
+      "total_drafts": 2403,
+      "all_source_players": 203,
+      "skill_players": 174,
+      "identity_counts": {
+        "matched": 167,
+        "ambiguous": 5,
+        "unmatched": 2
+      },
+      "metadata": {
+        "type": "PPR",
+        "teams": 12,
+        "rounds": 15,
+        "total_drafts": 2403,
+        "start_date": "2020-08-30",
+        "end_date": "2020-09-01"
+      },
+      "recorded_outcomes": 165,
+      "missing_outcomes": 2,
+      "prior_and_target_recorded": 143,
+      "target_games": 16,
+      "season_scale": 1.0625
+    },
+    {
+      "season": 2021,
+      "first_game": "2021-09-09",
+      "start_date": "2021-08-31",
+      "end_date": "2021-09-01",
+      "total_drafts": 1709,
+      "all_source_players": 211,
+      "skill_players": 183,
+      "identity_counts": {
+        "matched": 177,
+        "ambiguous": 5,
+        "unmatched": 1
+      },
+      "metadata": {
+        "type": "PPR",
+        "teams": 12,
+        "rounds": 15,
+        "total_drafts": 1709,
+        "start_date": "2021-08-31",
+        "end_date": "2021-09-01"
+      },
+      "recorded_outcomes": 175,
+      "missing_outcomes": 2,
+      "prior_and_target_recorded": 152,
+      "target_games": 17,
+      "season_scale": 1.0
+    },
+    {
+      "season": 2022,
+      "first_game": "2022-09-08",
+      "start_date": "2022-09-03",
+      "end_date": "2022-09-04",
+      "total_drafts": 1633,
+      "all_source_players": 157,
+      "skill_players": 146,
+      "identity_counts": {
+        "matched": 141,
+        "ambiguous": 4,
+        "unmatched": 1
+      },
+      "metadata": {
+        "type": "PPR",
+        "teams": 12,
+        "rounds": 15,
+        "total_drafts": 1633,
+        "start_date": "2022-09-03",
+        "end_date": "2022-09-04"
+      },
+      "recorded_outcomes": 141,
+      "missing_outcomes": 0,
+      "prior_and_target_recorded": 124,
+      "target_games": 17,
+      "season_scale": 1.0
+    },
+    {
+      "season": 2023,
+      "first_game": "2023-09-07",
+      "start_date": "2023-08-30",
+      "end_date": "2023-09-01",
+      "total_drafts": 3146,
+      "all_source_players": 202,
+      "skill_players": 177,
+      "identity_counts": {
+        "matched": 174,
+        "ambiguous": 2,
+        "unmatched": 1
+      },
+      "metadata": {
+        "type": "PPR",
+        "teams": 12,
+        "rounds": 15,
+        "total_drafts": 3146,
+        "start_date": "2023-08-30",
+        "end_date": "2023-09-01"
+      },
+      "recorded_outcomes": 174,
+      "missing_outcomes": 0,
+      "prior_and_target_recorded": 154,
+      "target_games": 17,
+      "season_scale": 1.0
+    },
+    {
+      "season": 2024,
+      "first_game": "2024-09-05",
+      "start_date": "2024-08-31",
+      "end_date": "2024-09-01",
+      "total_drafts": 1371,
+      "all_source_players": 205,
+      "skill_players": 178,
+      "identity_counts": {
+        "matched": 174,
+        "ambiguous": 3,
+        "unmatched": 1
+      },
+      "metadata": {
+        "type": "PPR",
+        "teams": 12,
+        "rounds": 15,
+        "total_drafts": 1371,
+        "start_date": "2024-08-31",
+        "end_date": "2024-09-01"
+      },
+      "recorded_outcomes": 173,
+      "missing_outcomes": 1,
+      "prior_and_target_recorded": 150,
+      "target_games": 17,
+      "season_scale": 1.0
+    },
+    {
+      "season": 2025,
+      "first_game": "2025-09-04",
+      "start_date": "2025-08-25",
+      "end_date": "2025-09-01",
+      "total_drafts": 8470,
+      "all_source_players": 249,
+      "skill_players": 206,
+      "identity_counts": {
+        "matched": 200,
+        "ambiguous": 4,
+        "unmatched": 2
+      },
+      "metadata": {
+        "type": "PPR",
+        "teams": 12,
+        "rounds": 15,
+        "total_drafts": 8470,
+        "start_date": "2025-08-25",
+        "end_date": "2025-09-01"
+      },
+      "recorded_outcomes": 197,
+      "missing_outcomes": 3,
+      "prior_and_target_recorded": 164,
+      "target_games": 17,
+      "season_scale": 1.0
+    }
+  ],
+  "recent_cohort_equal": true,
+  "outcome_invariance_passed": true,
+  "short_training": [
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 544,
+      "mae": 58.60259581761272,
+      "rmse": 72.28746985964197,
+      "bias": 0.939193001983606
+    },
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 544,
+      "mae": 57.90789413628743,
+      "rmse": 72.58458820329223,
+      "bias": 3.9518763870141926
+    },
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 544,
+      "mae": 58.740034459329415,
+      "rmse": 72.85399261262619,
+      "bias": 2.144087186912095
+    },
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 544,
+      "mae": 59.229189177575925,
+      "rmse": 74.0381465538542,
+      "bias": 1.6609144651489183
+    },
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 544,
+      "mae": 59.42505751900326,
+      "rmse": 73.89418627906952,
+      "bias": 2.2790096811065768
+    },
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 544,
+      "mae": 59.01917953090822,
+      "rmse": 73.40893029681285,
+      "bias": 2.379683767265661
+    },
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 544,
+      "mae": 59.60031029943407,
+      "rmse": 74.5157740597506,
+      "bias": 2.3383214431732173
+    },
+    {
+      "season": 2023,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 24,
+      "mae": 77.66764455597819,
+      "rmse": 92.34741111380177,
+      "bias": 11.066456442315195
+    },
+    {
+      "season": 2023,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 24,
+      "mae": 81.15441107416684,
+      "rmse": 97.60033412709564,
+      "bias": 13.129767157222696
+    },
+    {
+      "season": 2023,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 24,
+      "mae": 82.81533594210214,
+      "rmse": 99.59579120349457,
+      "bias": 5.631772624817535
+    },
+    {
+      "season": 2023,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 24,
+      "mae": 91.03925517976187,
+      "rmse": 111.73380972090008,
+      "bias": 2.7448000143790523
+    },
+    {
+      "season": 2023,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 24,
+      "mae": 87.86016440951558,
+      "rmse": 107.27705009397381,
+      "bias": 9.226179886309014
+    },
+    {
+      "season": 2023,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 24,
+      "mae": 82.55936740810273,
+      "rmse": 102.63843341761374,
+      "bias": 5.311225655085335
+    },
+    {
+      "season": 2023,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 24,
+      "mae": 89.94745746890601,
+      "rmse": 111.97930049599887,
+      "bias": 9.962902583621254
+    },
+    {
+      "season": 2023,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 59,
+      "mae": 65.01815846476845,
+      "rmse": 76.76015873019223,
+      "bias": 5.271590518778147
+    },
+    {
+      "season": 2023,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 59,
+      "mae": 65.26289565019647,
+      "rmse": 77.67925986975845,
+      "bias": 5.640191429668689
+    },
+    {
+      "season": 2023,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 59,
+      "mae": 65.0811629698989,
+      "rmse": 76.75177973994,
+      "bias": 6.948528724327982
+    },
+    {
+      "season": 2023,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 59,
+      "mae": 63.90187325261731,
+      "rmse": 78.06928902672821,
+      "bias": 3.51585733995395
+    },
+    {
+      "season": 2023,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 59,
+      "mae": 62.08794317777396,
+      "rmse": 75.28036767594371,
+      "bias": 8.826167946087487
+    },
+    {
+      "season": 2023,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 59,
+      "mae": 64.54793747950728,
+      "rmse": 77.12109485797846,
+      "bias": 6.116323238694879
+    },
+    {
+      "season": 2023,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 59,
+      "mae": 62.02709635447782,
+      "rmse": 76.39763623932183,
+      "bias": 5.073361198359247
+    },
+    {
+      "season": 2023,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 20,
+      "mae": 48.09854185320323,
+      "rmse": 58.70635686663977,
+      "bias": -1.1945942347519427
+    },
+    {
+      "season": 2023,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 20,
+      "mae": 44.00065932283859,
+      "rmse": 54.949936237598784,
+      "bias": -1.433345643582981
+    },
+    {
+      "season": 2023,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 20,
+      "mae": 47.16932776056844,
+      "rmse": 58.34405829230906,
+      "bias": -3.5831982442888126
+    },
+    {
+      "season": 2023,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 20,
+      "mae": 47.09849503075371,
+      "rmse": 58.601279963121385,
+      "bias": -5.949004455100158
+    },
+    {
+      "season": 2023,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 20,
+      "mae": 47.47009389507527,
+      "rmse": 57.861209343898615,
+      "bias": -3.9074269354291857
+    },
+    {
+      "season": 2023,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 20,
+      "mae": 49.302145980729655,
+      "rmse": 60.15665673942761,
+      "bias": -0.3576245809840309
+    },
+    {
+      "season": 2023,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 20,
+      "mae": 48.92215072640589,
+      "rmse": 58.7653166166969,
+      "bias": -3.3615925280248726
+    },
+    {
+      "season": 2023,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 71,
+      "mae": 49.35504840844429,
+      "rmse": 61.3567184930276,
+      "bias": -0.6933919795087438
+    },
+    {
+      "season": 2023,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 71,
+      "mae": 46.553135397193074,
+      "rmse": 58.528741902952106,
+      "bias": 1.1098933317858106
+    },
+    {
+      "season": 2023,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 71,
+      "mae": 47.44253266408309,
+      "rmse": 59.28621207833387,
+      "bias": 0.4005965197922756
+    },
+    {
+      "season": 2023,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 71,
+      "mae": 48.815810839018674,
+      "rmse": 60.51185772702573,
+      "bias": 0.6676852916164808
+    },
+    {
+      "season": 2023,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 71,
+      "mae": 49.20769108984328,
+      "rmse": 62.15784074845679,
+      "bias": 0.1584800164922312
+    },
+    {
+      "season": 2023,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 71,
+      "mae": 49.09096461111257,
+      "rmse": 60.299029662655634,
+      "bias": -0.36343117110307893
+    },
+    {
+      "season": 2023,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 71,
+      "mae": 49.890237440038966,
+      "rmse": 61.90650070178747,
+      "bias": -0.1050913302443254
+    },
+    {
+      "season": 2024,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 26,
+      "mae": 78.68507874980564,
+      "rmse": 91.00758894042733,
+      "bias": -25.983481728103094
+    },
+    {
+      "season": 2024,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 26,
+      "mae": 74.9881674718809,
+      "rmse": 88.51741466132796,
+      "bias": -25.243682389955875
+    },
+    {
+      "season": 2024,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 26,
+      "mae": 76.33725600640177,
+      "rmse": 88.43690669973698,
+      "bias": -24.158472129964085
+    },
+    {
+      "season": 2024,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 26,
+      "mae": 75.69471856670758,
+      "rmse": 88.03482443693701,
+      "bias": -25.271046398630975
+    },
+    {
+      "season": 2024,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 26,
+      "mae": 76.41473631236981,
+      "rmse": 88.32837839407028,
+      "bias": -24.392398887207353
+    },
+    {
+      "season": 2024,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 26,
+      "mae": 75.70414180348531,
+      "rmse": 89.18888567820133,
+      "bias": -27.46563630841267
+    },
+    {
+      "season": 2024,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 26,
+      "mae": 76.24418705997935,
+      "rmse": 89.78383222958318,
+      "bias": -29.110420940888712
+    },
+    {
+      "season": 2024,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 59,
+      "mae": 69.2841694155505,
+      "rmse": 82.31795340152799,
+      "bias": -1.373715613326868
+    },
+    {
+      "season": 2024,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 59,
+      "mae": 69.93350035572784,
+      "rmse": 83.6548466698328,
+      "bias": 1.8333189037907778
+    },
+    {
+      "season": 2024,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 59,
+      "mae": 69.10857748433575,
+      "rmse": 82.41853728408289,
+      "bias": 0.09328964105096091
+    },
+    {
+      "season": 2024,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 59,
+      "mae": 69.03356583124766,
+      "rmse": 82.22144862464037,
+      "bias": 0.8730174019251692
+    },
+    {
+      "season": 2024,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 59,
+      "mae": 72.13071766496398,
+      "rmse": 84.28469492134592,
+      "bias": 1.4045901178922444
+    },
+    {
+      "season": 2024,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 59,
+      "mae": 69.42707185695258,
+      "rmse": 81.80723280456218,
+      "bias": 2.59078250190929
+    },
+    {
+      "season": 2024,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 59,
+      "mae": 71.70223129110053,
+      "rmse": 83.44438090290947,
+      "bias": 4.576915346837732
+    },
+    {
+      "season": 2024,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 20,
+      "mae": 47.84374157283111,
+      "rmse": 59.54022723069293,
+      "bias": 8.021142864066636
+    },
+    {
+      "season": 2024,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 20,
+      "mae": 48.153488658737,
+      "rmse": 58.40285722236627,
+      "bias": 10.740199765354529
+    },
+    {
+      "season": 2024,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 20,
+      "mae": 52.26509077521871,
+      "rmse": 61.974541842580514,
+      "bias": 8.859315792023514
+    },
+    {
+      "season": 2024,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 20,
+      "mae": 55.358786960804174,
+      "rmse": 64.72186419223883,
+      "bias": 10.203890141848857
+    },
+    {
+      "season": 2024,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 20,
+      "mae": 48.82210750182417,
+      "rmse": 58.85743159020078,
+      "bias": 7.152670164456447
+    },
+    {
+      "season": 2024,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 20,
+      "mae": 52.481075367289364,
+      "rmse": 62.40884217848476,
+      "bias": 9.232557481232922
+    },
+    {
+      "season": 2024,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 20,
+      "mae": 51.78396348300049,
+      "rmse": 62.228465218674124,
+      "bias": 9.343504391320094
+    },
+    {
+      "season": 2024,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 68,
+      "mae": 54.305206026183725,
+      "rmse": 67.07523617712441,
+      "bias": -5.137212612823202
+    },
+    {
+      "season": 2024,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 68,
+      "mae": 55.34791247980275,
+      "rmse": 67.77472505682955,
+      "bias": 0.9313598938664222
+    },
+    {
+      "season": 2024,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 68,
+      "mae": 55.41909680653856,
+      "rmse": 68.0586942411644,
+      "bias": -0.46850162512476423
+    },
+    {
+      "season": 2024,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 68,
+      "mae": 55.35824568549713,
+      "rmse": 67.75408258721399,
+      "bias": 0.11886582315015246
+    },
+    {
+      "season": 2024,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 68,
+      "mae": 55.43895721763512,
+      "rmse": 68.09427387902247,
+      "bias": -0.4295186696167762
+    },
+    {
+      "season": 2024,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 68,
+      "mae": 55.36075000646057,
+      "rmse": 68.21488808343875,
+      "bias": -0.404842195136503
+    },
+    {
+      "season": 2024,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 68,
+      "mae": 55.926587563534284,
+      "rmse": 68.58829713737232,
+      "bias": 0.5395040168947821
+    },
+    {
+      "season": 2025,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 29,
+      "mae": 68.92037444709862,
+      "rmse": 83.34686388795801,
+      "bias": -1.1746501445484394
+    },
+    {
+      "season": 2025,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 29,
+      "mae": 67.37356801279064,
+      "rmse": 86.84260298761828,
+      "bias": 4.308642277581113
+    },
+    {
+      "season": 2025,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 29,
+      "mae": 68.46518681393509,
+      "rmse": 87.48390018869279,
+      "bias": 1.0964854229969088
+    },
+    {
+      "season": 2025,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 29,
+      "mae": 67.76184208820071,
+      "rmse": 87.45916129468822,
+      "bias": 2.2815360363469144
+    },
+    {
+      "season": 2025,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 29,
+      "mae": 68.79186895048474,
+      "rmse": 87.21129751357239,
+      "bias": 0.5608676665788388
+    },
+    {
+      "season": 2025,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 29,
+      "mae": 68.63101433530481,
+      "rmse": 90.26944220186157,
+      "bias": 5.7280185929031635
+    },
+    {
+      "season": 2025,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 29,
+      "mae": 67.89687485903984,
+      "rmse": 89.57336052566109,
+      "bias": 5.385045604943067
+    },
+    {
+      "season": 2025,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 63,
+      "mae": 60.91884846850157,
+      "rmse": 74.12638733999384,
+      "bias": 1.1795330143871885
+    },
+    {
+      "season": 2025,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 63,
+      "mae": 57.04577426135482,
+      "rmse": 72.98650222716977,
+      "bias": 4.95589084135739
+    },
+    {
+      "season": 2025,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 63,
+      "mae": 61.01888171980752,
+      "rmse": 74.35727170700629,
+      "bias": 3.725125966107726
+    },
+    {
+      "season": 2025,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 63,
+      "mae": 60.23674665703265,
+      "rmse": 74.06901116626591,
+      "bias": 3.4167179129445713
+    },
+    {
+      "season": 2025,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 63,
+      "mae": 61.006835144299544,
+      "rmse": 75.04081965083427,
+      "bias": 3.549426600104543
+    },
+    {
+      "season": 2025,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 63,
+      "mae": 59.47796833598702,
+      "rmse": 72.34799466236531,
+      "bias": 2.912885601220745
+    },
+    {
+      "season": 2025,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 63,
+      "mae": 58.00712298936334,
+      "rmse": 72.01165080199722,
+      "bias": 1.793371594822733
+    },
+    {
+      "season": 2025,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 26,
+      "mae": 38.768671461560196,
+      "rmse": 49.68343961756203,
+      "bias": 0.09341260328138154
+    },
+    {
+      "season": 2025,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 26,
+      "mae": 39.71593628628302,
+      "rmse": 48.94052277826066,
+      "bias": 2.807626275777456
+    },
+    {
+      "season": 2025,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 26,
+      "mae": 39.34432093986795,
+      "rmse": 48.898953674464764,
+      "bias": -3.294467406546066
+    },
+    {
+      "season": 2025,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 26,
+      "mae": 39.97007904457553,
+      "rmse": 49.86813190836574,
+      "bias": -3.736880655361288
+    },
+    {
+      "season": 2025,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 26,
+      "mae": 46.42526897270074,
+      "rmse": 56.08577997435427,
+      "bias": -5.238360759128413
+    },
+    {
+      "season": 2025,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 26,
+      "mae": 40.291088424956456,
+      "rmse": 49.90794771855524,
+      "bias": -2.5361255550919277
+    },
+    {
+      "season": 2025,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 26,
+      "mae": 47.15102681209198,
+      "rmse": 56.251643636534475,
+      "bias": -4.534612440669825
+    },
+    {
+      "season": 2025,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 79,
+      "mae": 51.718574395206716,
+      "rmse": 66.59464482714237,
+      "bias": 11.522503875994586
+    },
+    {
+      "season": 2025,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 79,
+      "mae": 52.34890645574015,
+      "rmse": 67.88621824788585,
+      "bias": 15.337505838308845
+    },
+    {
+      "season": 2025,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 79,
+      "mae": 51.73175009113463,
+      "rmse": 67.10759723892323,
+      "bias": 12.163828159408942
+    },
+    {
+      "season": 2025,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 79,
+      "mae": 52.47878187948682,
+      "rmse": 68.03897413855732,
+      "bias": 11.530642320826862
+    },
+    {
+      "season": 2025,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 79,
+      "mae": 51.62040781778543,
+      "rmse": 67.02649135659098,
+      "bias": 11.371003290196981
+    },
+    {
+      "season": 2025,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 79,
+      "mae": 52.93091107024398,
+      "rmse": 68.47818988693811,
+      "bias": 12.14702551604392
+    },
+    {
+      "season": 2025,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 79,
+      "mae": 52.94593311243213,
+      "rmse": 68.87407206791788,
+      "bias": 11.64974678289414
+    },
+    {
+      "season": 2023,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 174,
+      "mae": 58.42686260246221,
+      "rmse": 71.45961471817061,
+      "bias": 2.893655632088022
+    },
+    {
+      "season": 2023,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 174,
+      "mae": 57.3764511999947,
+      "rmse": 71.44800618314878,
+      "bias": 4.0116162057984495
+    },
+    {
+      "season": 2023,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 174,
+      "mae": 58.27105202411354,
+      "rmse": 72.04956422200952,
+      "bias": 2.8845064698301575
+    },
+    {
+      "season": 2023,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 174,
+      "mae": 59.5577305540466,
+      "rmse": 75.34909220312542,
+      "bias": 1.1594043103744092
+    },
+    {
+      "season": 2023,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 174,
+      "mae": 58.70678470458286,
+      "rmse": 73.96160284072637,
+      "bias": 3.8808952215686383
+    },
+    {
+      "season": 2023,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 174,
+      "mae": 58.97272721890221,
+      "rmse": 73.27613628327335,
+      "bias": 2.617105643891072
+    },
+    {
+      "season": 2023,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 174,
+      "mae": 59.419468603096675,
+      "rmse": 75.29530987493712,
+      "bias": 2.6651990672543744
+    },
+    {
+      "season": 2024,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 173,
+      "mae": 62.33067563150025,
+      "rmse": 75.7230695438103,
+      "bias": -5.465475991373474
+    },
+    {
+      "season": 2024,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 173,
+      "mae": 62.44217743964262,
+      "rmse": 75.92125910110443,
+      "bias": -1.560887044654274
+    },
+    {
+      "season": 2024,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 173,
+      "mae": 62.866908243302035,
+      "rmse": 75.87319301871999,
+      "bias": -2.7588900648848167
+    },
+    {
+      "season": 2024,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 173,
+      "mae": 63.07849429253119,
+      "rmse": 75.88800999522739,
+      "bias": -2.273864166703079
+    },
+    {
+      "season": 2024,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 173,
+      "mae": 63.51899842306451,
+      "rmse": 76.27788168373937,
+      "bias": -2.5288174587084415
+    },
+    {
+      "season": 2024,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 173,
+      "mae": 62.88241291465854,
+      "rmse": 75.87614505581911,
+      "bias": -2.336002867345116
+    },
+    {
+      "season": 2024,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 173,
+      "mae": 63.88131637985397,
+      "rmse": 76.70031054352422,
+      "bias": -1.521829930777072
+    },
+    {
+      "season": 2025,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 197,
+      "mae": 55.48391445534698,
+      "rmse": 69.88584503034913,
+      "bias": 4.837321114737952
+    },
+    {
+      "season": 2025,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 197,
+      "mae": 54.39540712834068,
+      "rmse": 70.5547074235892,
+      "bias": 8.740269002294315
+    },
+    {
+      "season": 2025,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 197,
+      "mae": 55.5301551654223,
+      "rmse": 70.82603740887231,
+      "bias": 5.795773021090387
+    },
+    {
+      "season": 2025,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 197,
+      "mae": 55.558651185732494,
+      "rmse": 71.16964273684741,
+      "bias": 5.559287410535517
+    },
+    {
+      "season": 2025,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 197,
+      "mae": 56.464284388579685,
+      "rmse": 71.67420750469138,
+      "bias": 5.08624831637358
+    },
+    {
+      "season": 2025,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 197,
+      "mae": 55.6676228146658,
+      "rmse": 71.29255703564577,
+      "bias": 6.31116793607197
+    },
+    {
+      "season": 2025,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 197,
+      "mae": 56.000576305779575,
+      "rmse": 71.82867887110577,
+      "bias": 5.4394863218700635
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 79,
+      "mae": 74.7914731114466,
+      "rmse": 88.69441695987973,
+      "bias": -5.620764867177479
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 79,
+      "mae": 74.06622395468148,
+      "rmse": 90.780438184042,
+      "bias": -2.7376038520969077
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 79,
+      "mae": 75.4155333719116,
+      "rmse": 91.63504374415061,
+      "bias": -5.8374639888168955
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 79,
+      "mae": 77.44428136210763,
+      "rmse": 95.66251939383879,
+      "bias": -6.645664062851239
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 79,
+      "mae": 77.09356062676008,
+      "rmse": 94.10596885948868,
+      "bias": -5.019099891964411
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 79,
+      "mae": 75.19027747353068,
+      "rmse": 93.85966069490472,
+      "bias": -5.323096064588479
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 79,
+      "mae": 77.34300270538434,
+      "rmse": 96.99357280581233,
+      "bias": -4.577151391301868
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 181,
+      "mae": 64.98190496383657,
+      "rmse": 77.7302716870599,
+      "bias": 1.6811336979448537
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 181,
+      "mae": 63.92525493267894,
+      "rmse": 78.11673886644401,
+      "bias": 4.161095208174718
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 181,
+      "mae": 64.98002339860618,
+      "rmse": 77.83899840672574,
+      "bias": 3.5919901625532837
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 181,
+      "mae": 64.29892787481265,
+      "rmse": 78.10205145244937,
+      "bias": 2.619872034731361
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 181,
+      "mae": 64.98525747962658,
+      "rmse": 78.2492271489526,
+      "bias": 4.5703237656430415
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 181,
+      "mae": 64.37368815479732,
+      "rmse": 77.08507702022331,
+      "bias": 3.852105146809683
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 181,
+      "mae": 63.78165237248075,
+      "rmse": 77.31230891019936,
+      "bias": 3.7698824676268186
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 66,
+      "mae": 44.345926159412905,
+      "rmse": 55.597177874577156,
+      "bias": 2.1054500041153
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 66,
+      "mae": 43.57117125871015,
+      "rmse": 53.77877362329512,
+      "bias": 3.926293418267345
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 66,
+      "mae": 45.63091992655014,
+      "rmse": 56.01220902140188,
+      "bias": 0.30100300582570283
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 66,
+      "mae": 46.793449924092755,
+      "rmse": 57.3556408466639,
+      "bias": -0.182745201582113
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 66,
+      "mae": 47.46819729133649,
+      "rmse": 57.475728553424275,
+      "bias": -1.0801896235877813
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 66,
+      "mae": 46.715647363776476,
+      "rmse": 57.079771801071196,
+      "bias": 1.6902938420089044
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 66,
+      "mae": 49.091651231856346,
+      "rmse": 58.8765167877383,
+      "bias": 0.026338088007408823
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 218,
+      "mae": 51.755641394501694,
+      "rmse": 65.08923860136845,
+      "bias": 2.3473234770021745
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 218,
+      "mae": 51.39676271482004,
+      "rmse": 64.95041254244747,
+      "bias": 6.21008192920233
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 218,
+      "mae": 51.48498467520256,
+      "rmse": 64.97355420007287,
+      "bias": 4.392324160504926
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 218,
+      "mae": 52.18397726909903,
+      "rmse": 65.59034514261685,
+      "bias": 4.433070068918818
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 218,
+      "mae": 52.02572190726197,
+      "rmse": 65.82334367969679,
+      "bias": 4.038321429186096
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 218,
+      "mae": 52.43821771732837,
+      "rmse": 65.84065568711776,
+      "bias": 4.157257492430591
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 218,
+      "mae": 52.88047490112494,
+      "rmse": 66.59286630145232,
+      "bias": 4.355755892431813
+    }
+  ],
+  "expanded_training_recent": [
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 544,
+      "mae": 57.942565447957826,
+      "rmse": 72.2218408063015,
+      "bias": 3.8559843894162515
+    },
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 544,
+      "mae": 57.70766093445865,
+      "rmse": 72.52925894488861,
+      "bias": 6.245853795314738
+    },
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 544,
+      "mae": 57.45854598150203,
+      "rmse": 72.03231118524305,
+      "bias": 3.990235166792048
+    },
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 544,
+      "mae": 57.98862168151885,
+      "rmse": 72.44514097961398,
+      "bias": 3.8311110742760537
+    },
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 544,
+      "mae": 57.91371534034389,
+      "rmse": 72.34148735336883,
+      "bias": 4.097052027140309
+    },
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 544,
+      "mae": 57.73870338391407,
+      "rmse": 72.41094937518154,
+      "bias": 4.452193583194944
+    },
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 544,
+      "mae": 58.301260539727174,
+      "rmse": 72.87415332591706,
+      "bias": 4.455098238653915
+    },
+    {
+      "season": 2023,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 24,
+      "mae": 80.67867623117017,
+      "rmse": 105.18722791076358,
+      "bias": 38.21693231683622
+    },
+    {
+      "season": 2023,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 24,
+      "mae": 85.34735610950561,
+      "rmse": 106.69314600618839,
+      "bias": 33.83229817375516
+    },
+    {
+      "season": 2023,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 24,
+      "mae": 82.74087131731804,
+      "rmse": 106.00070134486111,
+      "bias": 38.715628975136305
+    },
+    {
+      "season": 2023,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 24,
+      "mae": 87.07876449134007,
+      "rmse": 110.28222658885055,
+      "bias": 35.721529603023555
+    },
+    {
+      "season": 2023,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 24,
+      "mae": 86.08388899065642,
+      "rmse": 109.03726284246277,
+      "bias": 39.35079844397905
+    },
+    {
+      "season": 2023,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 24,
+      "mae": 80.82667197769996,
+      "rmse": 105.50025348524878,
+      "bias": 39.86267445171437
+    },
+    {
+      "season": 2023,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 24,
+      "mae": 87.38514199308604,
+      "rmse": 111.64698854765432,
+      "bias": 39.419735505230605
+    },
+    {
+      "season": 2023,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 59,
+      "mae": 62.88924870889469,
+      "rmse": 75.9811338855084,
+      "bias": 1.9298697073529563
+    },
+    {
+      "season": 2023,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 59,
+      "mae": 63.59190193132134,
+      "rmse": 76.92133237517919,
+      "bias": 2.9312305747960847
+    },
+    {
+      "season": 2023,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 59,
+      "mae": 63.15456425434647,
+      "rmse": 76.34169947001567,
+      "bias": 1.2691329879044553
+    },
+    {
+      "season": 2023,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 59,
+      "mae": 63.93094157107692,
+      "rmse": 75.86900736112774,
+      "bias": 2.381762693905437
+    },
+    {
+      "season": 2023,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 59,
+      "mae": 62.195925862668076,
+      "rmse": 75.45982285801385,
+      "bias": 0.551797782658581
+    },
+    {
+      "season": 2023,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 59,
+      "mae": 62.66973073124747,
+      "rmse": 75.7104292265778,
+      "bias": 1.6838630932357928
+    },
+    {
+      "season": 2023,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 59,
+      "mae": 62.194301456750225,
+      "rmse": 74.74815425623207,
+      "bias": 1.406529123613226
+    },
+    {
+      "season": 2023,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 20,
+      "mae": 48.286445048572105,
+      "rmse": 57.87258185795965,
+      "bias": -3.3890189200300775
+    },
+    {
+      "season": 2023,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 20,
+      "mae": 44.1429014208255,
+      "rmse": 54.6514822947501,
+      "bias": -3.2341016901935475
+    },
+    {
+      "season": 2023,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 20,
+      "mae": 43.88838722252582,
+      "rmse": 54.42104083763409,
+      "bias": -5.254133867606598
+    },
+    {
+      "season": 2023,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 20,
+      "mae": 44.33472155971076,
+      "rmse": 55.139928222714076,
+      "bias": -5.240922651381366
+    },
+    {
+      "season": 2023,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 20,
+      "mae": 47.63110641948712,
+      "rmse": 56.43193772768249,
+      "bias": -4.34519545962876
+    },
+    {
+      "season": 2023,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 20,
+      "mae": 43.17373008192783,
+      "rmse": 54.230905059372084,
+      "bias": -5.8270440759309405
+    },
+    {
+      "season": 2023,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 20,
+      "mae": 46.770456317683035,
+      "rmse": 56.05848658429976,
+      "bias": -4.9150083536121
+    },
+    {
+      "season": 2023,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 71,
+      "mae": 52.22320501946373,
+      "rmse": 63.77156660608726,
+      "bias": 0.6484459155692471
+    },
+    {
+      "season": 2023,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 71,
+      "mae": 48.85550302272983,
+      "rmse": 60.20193648069138,
+      "bias": 2.2858344756145836
+    },
+    {
+      "season": 2023,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 71,
+      "mae": 50.085301349866995,
+      "rmse": 61.47074027252816,
+      "bias": -0.5419160273398806
+    },
+    {
+      "season": 2023,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 71,
+      "mae": 50.80203831385462,
+      "rmse": 62.5175398732779,
+      "bias": -1.0550392983067463
+    },
+    {
+      "season": 2023,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 71,
+      "mae": 50.44526453002634,
+      "rmse": 61.91008501099191,
+      "bias": -0.43597717142249737
+    },
+    {
+      "season": 2023,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 71,
+      "mae": 50.88884684340013,
+      "rmse": 62.58657336280233,
+      "bias": -0.5375715215271251
+    },
+    {
+      "season": 2023,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 71,
+      "mae": 51.028515718141605,
+      "rmse": 63.127227656803555,
+      "bias": -0.7052412231169761
+    },
+    {
+      "season": 2024,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 26,
+      "mae": 73.91382087653379,
+      "rmse": 86.01751754559788,
+      "bias": 1.294121830715381
+    },
+    {
+      "season": 2024,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 26,
+      "mae": 71.46518409889953,
+      "rmse": 83.41860983991846,
+      "bias": -3.8103809146164997
+    },
+    {
+      "season": 2024,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 26,
+      "mae": 72.99974680661131,
+      "rmse": 84.48772365483835,
+      "bias": 1.9786596478909633
+    },
+    {
+      "season": 2024,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 26,
+      "mae": 72.94717950968258,
+      "rmse": 83.5603200355411,
+      "bias": 0.4455143988323442
+    },
+    {
+      "season": 2024,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 26,
+      "mae": 73.2193139985484,
+      "rmse": 84.3193678483843,
+      "bias": 1.519099780386153
+    },
+    {
+      "season": 2024,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 26,
+      "mae": 72.81700863076034,
+      "rmse": 83.28728850860078,
+      "bias": 0.37115621593470066
+    },
+    {
+      "season": 2024,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 26,
+      "mae": 73.18942838718807,
+      "rmse": 82.42960313639705,
+      "bias": -1.246762550152012
+    },
+    {
+      "season": 2024,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 59,
+      "mae": 66.08203804515173,
+      "rmse": 79.30236934975517,
+      "bias": -2.522249296189928
+    },
+    {
+      "season": 2024,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 59,
+      "mae": 67.68327470126857,
+      "rmse": 81.47677194577139,
+      "bias": 0.566592736928246
+    },
+    {
+      "season": 2024,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 59,
+      "mae": 66.45982347653882,
+      "rmse": 79.91737078586014,
+      "bias": -2.161268600164781
+    },
+    {
+      "season": 2024,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 59,
+      "mae": 67.3706581152474,
+      "rmse": 80.28055730394308,
+      "bias": -1.8836634028117627
+    },
+    {
+      "season": 2024,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 59,
+      "mae": 67.43543469967948,
+      "rmse": 79.86314721754032,
+      "bias": -2.695755737414371
+    },
+    {
+      "season": 2024,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 59,
+      "mae": 66.89313875788017,
+      "rmse": 80.06046572963324,
+      "bias": -1.1684833791732987
+    },
+    {
+      "season": 2024,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 59,
+      "mae": 68.37987412829297,
+      "rmse": 80.68264332875675,
+      "bias": -2.003269677370252
+    },
+    {
+      "season": 2024,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 20,
+      "mae": 45.52257068598105,
+      "rmse": 57.57362400276012,
+      "bias": 6.472196785833669
+    },
+    {
+      "season": 2024,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 20,
+      "mae": 46.48446654373721,
+      "rmse": 57.13782086963042,
+      "bias": 9.56851392472366
+    },
+    {
+      "season": 2024,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 20,
+      "mae": 45.518866539717536,
+      "rmse": 56.33247151105405,
+      "bias": 7.483897121042555
+    },
+    {
+      "season": 2024,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 20,
+      "mae": 46.548752136129345,
+      "rmse": 56.96587014611277,
+      "bias": 8.055155391404492
+    },
+    {
+      "season": 2024,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 20,
+      "mae": 45.65185397595953,
+      "rmse": 57.95189597243787,
+      "bias": 9.947172102973818
+    },
+    {
+      "season": 2024,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 20,
+      "mae": 46.19600991805915,
+      "rmse": 57.43798544344424,
+      "bias": 8.608544469422093
+    },
+    {
+      "season": 2024,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 20,
+      "mae": 46.97568078946853,
+      "rmse": 59.76850238579799,
+      "bias": 12.377889568945331
+    },
+    {
+      "season": 2024,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 68,
+      "mae": 54.065401519015865,
+      "rmse": 66.24465126055874,
+      "bias": -4.884137761350147
+    },
+    {
+      "season": 2024,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 68,
+      "mae": 55.27789416857698,
+      "rmse": 67.20379097918104,
+      "bias": 1.4340705055162464
+    },
+    {
+      "season": 2024,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 68,
+      "mae": 54.08691387049595,
+      "rmse": 66.74917360495475,
+      "bias": -3.2195874383416188
+    },
+    {
+      "season": 2024,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 68,
+      "mae": 53.62846516434486,
+      "rmse": 66.199248370036,
+      "bias": -2.81627155168457
+    },
+    {
+      "season": 2024,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 68,
+      "mae": 54.58816032681444,
+      "rmse": 67.17605478085864,
+      "bias": -2.7940348162673896
+    },
+    {
+      "season": 2024,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 68,
+      "mae": 53.76295050973017,
+      "rmse": 66.20009714388438,
+      "bias": -3.0178510529017575
+    },
+    {
+      "season": 2024,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 68,
+      "mae": 53.993675359165394,
+      "rmse": 66.5604017538316,
+      "bias": -2.376893687624092
+    },
+    {
+      "season": 2025,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 29,
+      "mae": 65.31765321649068,
+      "rmse": 83.57978629124743,
+      "bias": 15.39219420163815
+    },
+    {
+      "season": 2025,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 29,
+      "mae": 66.21324076909077,
+      "rmse": 87.73181539760529,
+      "bias": 17.02850396608076
+    },
+    {
+      "season": 2025,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 29,
+      "mae": 65.86442399683786,
+      "rmse": 86.20249446879376,
+      "bias": 16.491556543915113
+    },
+    {
+      "season": 2025,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 29,
+      "mae": 64.77014184507534,
+      "rmse": 85.10751412555535,
+      "bias": 16.251785175640187
+    },
+    {
+      "season": 2025,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 29,
+      "mae": 66.8430673775964,
+      "rmse": 86.83589787458851,
+      "bias": 16.24577312452733
+    },
+    {
+      "season": 2025,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 29,
+      "mae": 66.64539312054717,
+      "rmse": 90.07556674947394,
+      "bias": 21.11495898212595
+    },
+    {
+      "season": 2025,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 29,
+      "mae": 65.5333319086394,
+      "rmse": 88.92966574809864,
+      "bias": 19.937360597419953
+    },
+    {
+      "season": 2025,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 63,
+      "mae": 59.3551137717275,
+      "rmse": 72.68185790056535,
+      "bias": -1.3044162987671546
+    },
+    {
+      "season": 2025,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 63,
+      "mae": 56.00534539952924,
+      "rmse": 71.96812958191776,
+      "bias": 2.972403478663485
+    },
+    {
+      "season": 2025,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 63,
+      "mae": 57.66997532209903,
+      "rmse": 71.64995793320335,
+      "bias": -0.2063341147137377
+    },
+    {
+      "season": 2025,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 63,
+      "mae": 57.72281561157642,
+      "rmse": 72.22254005380857,
+      "bias": -0.4259970252467466
+    },
+    {
+      "season": 2025,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 63,
+      "mae": 57.88088231051553,
+      "rmse": 72.00449488293296,
+      "bias": -1.0477093525779844
+    },
+    {
+      "season": 2025,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 63,
+      "mae": 57.9413240461272,
+      "rmse": 71.31677656172138,
+      "bias": -0.2733756565352265
+    },
+    {
+      "season": 2025,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 63,
+      "mae": 58.22351498130067,
+      "rmse": 71.81696993589301,
+      "bias": -1.0934157882573057
+    },
+    {
+      "season": 2025,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 26,
+      "mae": 39.302345091015525,
+      "rmse": 49.64908838929991,
+      "bias": 1.4528900201783712
+    },
+    {
+      "season": 2025,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 26,
+      "mae": 40.28373834448359,
+      "rmse": 49.086983113791256,
+      "bias": 3.8692371108444723
+    },
+    {
+      "season": 2025,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 26,
+      "mae": 39.634662700793946,
+      "rmse": 48.60557570026156,
+      "bias": 0.198101391010405
+    },
+    {
+      "season": 2025,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 26,
+      "mae": 39.438132716493975,
+      "rmse": 48.58700780321313,
+      "bias": -0.08006198396810706
+    },
+    {
+      "season": 2025,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 26,
+      "mae": 39.18304819237946,
+      "rmse": 47.385195260329745,
+      "bias": 3.1782057106921906
+    },
+    {
+      "season": 2025,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 26,
+      "mae": 40.562093885231164,
+      "rmse": 49.760929702408525,
+      "bias": 0.50812710349002
+    },
+    {
+      "season": 2025,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 26,
+      "mae": 39.6147036068878,
+      "rmse": 47.90387113154225,
+      "bias": 2.8933647203467276
+    },
+    {
+      "season": 2025,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 79,
+      "mae": 52.373188040921825,
+      "rmse": 66.37193524773244,
+      "bias": 12.711391965590645
+    },
+    {
+      "season": 2025,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 79,
+      "mae": 53.230607304105376,
+      "rmse": 67.99007638843148,
+      "bias": 16.58582469596136
+    },
+    {
+      "season": 2025,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 79,
+      "mae": 52.28526865224073,
+      "rmse": 66.78821041229664,
+      "bias": 12.469742754134126
+    },
+    {
+      "season": 2025,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 79,
+      "mae": 53.175772470480226,
+      "rmse": 67.55418492640995,
+      "bias": 12.070680207132371
+    },
+    {
+      "season": 2025,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 79,
+      "mae": 52.2040973158447,
+      "rmse": 66.64801292695792,
+      "bias": 12.563648089655501
+    },
+    {
+      "season": 2025,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 79,
+      "mae": 53.65247053374006,
+      "rmse": 68.206140711232,
+      "bias": 12.717223425546381
+    },
+    {
+      "season": 2025,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 79,
+      "mae": 53.718901046673174,
+      "rmse": 68.15911573196867,
+      "bias": 12.949884007302629
+    },
+    {
+      "season": 2023,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 174,
+      "mae": 59.312243452449636,
+      "rmse": 74.35112860421965,
+      "bias": 5.800735459440854
+    },
+    {
+      "season": 2023,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 174,
+      "mae": 58.34400864141622,
+      "rmse": 73.47522583566719,
+      "bias": 6.221436632458951
+    },
+    {
+      "season": 2023,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 174,
+      "mae": 58.30876059145486,
+      "rmse": 73.54098463844717,
+      "bias": 4.945374864346956
+    },
+    {
+      "season": 2023,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 174,
+      "mae": 59.514109494043645,
+      "rmse": 74.65668589670099,
+      "bias": 4.701807277043563
+    },
+    {
+      "season": 2023,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 174,
+      "mae": 59.021890067211395,
+      "rmse": 74.16663956971368,
+      "bias": 4.937453698096442
+    },
+    {
+      "season": 2023,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 174,
+      "mae": 58.12607452947336,
+      "rmse": 73.58831593698477,
+      "bias": 5.1801359183621365
+    },
+    {
+      "season": 2023,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 174,
+      "mae": 59.3398904374945,
+      "rmse": 74.84084702860153,
+      "bias": 5.061417106351539
+    },
+    {
+      "season": 2024,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 173,
+      "mae": 60.158949736800736,
+      "rmse": 73.24517112636889,
+      "bias": -1.8372426181025578
+    },
+    {
+      "season": 2024,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 173,
+      "mae": 60.92482155077579,
+      "rmse": 73.90827985413573,
+      "bias": 1.2904401188919963
+    },
+    {
+      "season": 2024,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 173,
+      "mae": 60.15844205824138,
+      "rmse": 73.27399840329421,
+      "bias": -0.8400213869996276
+    },
+    {
+      "season": 2024,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 173,
+      "mae": 60.40003566444729,
+      "rmse": 73.10990101495128,
+      "bias": -0.751191468686208
+    },
+    {
+      "season": 2024,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 173,
+      "mae": 60.73655949702844,
+      "rmse": 73.52360437135465,
+      "bias": -0.6393290153995036
+    },
+    {
+      "season": 2024,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 173,
+      "mae": 60.22970083316493,
+      "rmse": 73.0237246009648,
+      "bias": -0.5337193061606929
+    },
+    {
+      "season": 2024,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 173,
+      "mae": 60.97353324768088,
+      "rmse": 73.45468787457611,
+      "bias": -0.37387119449900996
+    },
+    {
+      "season": 2025,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 197,
+      "mae": 54.78643115987965,
+      "rmse": 69.35135459989105,
+      "bias": 7.137921374779057
+    },
+    {
+      "season": 2025,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 197,
+      "mae": 54.32038536271509,
+      "rmse": 70.43553503340924,
+      "bias": 10.619128680380937
+    },
+    {
+      "season": 2025,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 197,
+      "mae": 54.33662027892484,
+      "rmse": 69.54299549900523,
+      "bias": 7.388408143601214
+    },
+    {
+      "season": 2025,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 197,
+      "mae": 54.52359884686945,
+      "rmse": 69.8282656954544,
+      "bias": 7.086122245092927
+    },
+    {
+      "season": 2025,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 197,
+      "mae": 54.45597705820493,
+      "rmse": 69.61097220823856,
+      "bias": 7.514128319592188
+    },
+    {
+      "season": 2025,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 197,
+      "mae": 55.209032632402824,
+      "rmse": 70.80436567427284,
+      "bias": 8.187731469181916
+    },
+    {
+      "season": 2025,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 197,
+      "mae": 55.03717535857233,
+      "rmse": 70.56521561329481,
+      "bias": 8.160236456705029
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 79,
+      "mae": 72.8134115900784,
+      "rmse": 91.43723419863856,
+      "bias": 17.68641993734399
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 79,
+      "mae": 73.75462424687538,
+      "rmse": 92.59526776783795,
+      "bias": 15.27508692919541
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 79,
+      "mae": 73.33978005690918,
+      "rmse": 92.14431180469265,
+      "bias": 18.46677703825285
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 79,
+      "mae": 74.23862188039362,
+      "rmse": 93.01476349995686,
+      "bias": 16.96458044222496
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 79,
+      "mae": 74.78689181883934,
+      "rmse": 93.38001607696835,
+      "bias": 18.41826807033962
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 79,
+      "mae": 72.98479433367639,
+      "rmse": 92.96644220932752,
+      "bias": 19.983393151102522
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 79,
+      "mae": 74.69158444622148,
+      "rmse": 94.47844209251386,
+      "bias": 18.884066875275447
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 181,
+      "mae": 62.69987892877111,
+      "rmse": 75.96397141237824,
+      "bias": -0.6471194616779683
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 181,
+      "mae": 62.284929179520155,
+      "rmse": 76.78156303073833,
+      "bias": 2.1747679256769894
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 181,
+      "mae": 62.322968626599256,
+      "rmse": 75.95068807211712,
+      "bias": -0.3626245875708526
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 181,
+      "mae": 62.891335718356075,
+      "rmse": 76.10974116604505,
+      "bias": 0.01408864963525895
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 181,
+      "mae": 62.40191082177338,
+      "rmse": 75.76128913769442,
+      "bias": -1.0635315389116267
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 181,
+      "mae": 62.40062273350576,
+      "rmse": 75.68421942742611,
+      "bias": 0.07284384954678322
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 181,
+      "mae": 62.828496151046906,
+      "rmse": 75.75240332103462,
+      "bias": -0.5750988250379808
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 66,
+      "mae": 43.90971647056767,
+      "rmse": 54.68504721383669,
+      "bias": 1.5066469369804454
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 66,
+      "mae": 43.3321902461792,
+      "rmse": 53.32549158824134,
+      "bias": 3.443763781402403
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 66,
+      "mae": 42.70676220402287,
+      "rmse": 52.818298075615765,
+      "bias": 0.7537257762877223
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 66,
+      "mae": 43.07668067493402,
+      "rmse": 53.24166906338118,
+      "bias": 0.8212582305650259
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 66,
+      "mae": 43.70331001379998,
+      "rmse": 53.546778165588734,
+      "bias": 2.949589111286334
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 66,
+      "mae": 43.060746075996214,
+      "rmse": 53.538738163502885,
+      "bias": 1.0430501903115679
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 66,
+      "mae": 44.01371266548658,
+      "rmse": 54.21070822813539,
+      "bias": 3.401289500540598
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 218,
+      "mae": 52.85218676563224,
+      "rmse": 65.49617368618964,
+      "bias": 3.2941204473177406
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 218,
+      "mae": 52.444291261932925,
+      "rmse": 65.3018590737042,
+      "bias": 7.202253179471043
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 218,
+      "mae": 52.130746617253656,
+      "rmse": 65.0915929327386,
+      "bias": 3.3380811643496986
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 218,
+      "mae": 52.54388246159205,
+      "rmse": 65.52611550830446,
+      "bias": 3.152153581051044
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 218,
+      "mae": 52.374919136729275,
+      "rmse": 65.31174128518751,
+      "bias": 3.5393552862642412
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 218,
+      "mae": 52.786852902332676,
+      "rmse": 65.79205314973998,
+      "bias": 3.492106426570727
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 218,
+      "mae": 52.92838405091046,
+      "rmse": 66.05548782904765,
+      "bias": 3.7217428393447896
+    }
+  ],
+  "expanded_training_earlier": [
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 798,
+      "mae": 58.65264299995631,
+      "rmse": 74.74163104960078,
+      "bias": -3.308904193685567
+    },
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 798,
+      "mae": 58.28980785749393,
+      "rmse": 74.19201134919264,
+      "bias": -0.4473759294678781
+    },
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 798,
+      "mae": 58.44794493752066,
+      "rmse": 74.71214350869141,
+      "bias": -2.9174515148125737
+    },
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 798,
+      "mae": 58.676625088376426,
+      "rmse": 75.01542098403208,
+      "bias": -3.2558557960605485
+    },
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 798,
+      "mae": 58.69400192129435,
+      "rmse": 75.00492685573677,
+      "bias": -2.5804628957287816
+    },
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 798,
+      "mae": 58.831649080270445,
+      "rmse": 75.14364770275468,
+      "bias": -2.5142787161190028
+    },
+    {
+      "season": "ALL",
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 798,
+      "mae": 59.22569254110007,
+      "rmse": 75.72370487013873,
+      "bias": -2.34618596699584
+    },
+    {
+      "season": 2018,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 25,
+      "mae": 69.82387196707185,
+      "rmse": 88.50962307798643,
+      "bias": -10.263612915033114
+    },
+    {
+      "season": 2018,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 25,
+      "mae": 71.59403507259194,
+      "rmse": 93.20853524835853,
+      "bias": -15.067190783562891
+    },
+    {
+      "season": 2018,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 25,
+      "mae": 70.00890211741434,
+      "rmse": 88.59635209758524,
+      "bias": -10.519381903250835
+    },
+    {
+      "season": 2018,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 25,
+      "mae": 70.40886260132439,
+      "rmse": 87.68249198085333,
+      "bias": -13.385798889269502
+    },
+    {
+      "season": 2018,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 25,
+      "mae": 70.45952120486498,
+      "rmse": 89.49480846515715,
+      "bias": -8.925572423511591
+    },
+    {
+      "season": 2018,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 25,
+      "mae": 70.28415133972754,
+      "rmse": 89.25709623768242,
+      "bias": -10.498084629686948
+    },
+    {
+      "season": 2018,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 25,
+      "mae": 70.68247812601344,
+      "rmse": 88.6861041657297,
+      "bias": -11.323084320163398
+    },
+    {
+      "season": 2018,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 56,
+      "mae": 64.48451764274819,
+      "rmse": 82.02869478551095,
+      "bias": -19.138384295276985
+    },
+    {
+      "season": 2018,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 56,
+      "mae": 65.38696631814746,
+      "rmse": 82.3447453969606,
+      "bias": -15.473610258662019
+    },
+    {
+      "season": 2018,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 56,
+      "mae": 65.6192585698543,
+      "rmse": 83.22302535464722,
+      "bias": -20.406318749463964
+    },
+    {
+      "season": 2018,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 56,
+      "mae": 65.71806703081798,
+      "rmse": 83.67217233615153,
+      "bias": -19.616084351745503
+    },
+    {
+      "season": 2018,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 56,
+      "mae": 65.57762310930153,
+      "rmse": 82.95094307228759,
+      "bias": -20.446817963075937
+    },
+    {
+      "season": 2018,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 56,
+      "mae": 65.26311654417908,
+      "rmse": 83.42059530235362,
+      "bias": -19.164101141584695
+    },
+    {
+      "season": 2018,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 56,
+      "mae": 66.34772925330508,
+      "rmse": 84.6163962640699,
+      "bias": -19.819663522245573
+    },
+    {
+      "season": 2018,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 18,
+      "mae": 61.57576213837587,
+      "rmse": 80.39703977066479,
+      "bias": -5.164764446252317
+    },
+    {
+      "season": 2018,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 18,
+      "mae": 58.839298410103915,
+      "rmse": 76.15338288907046,
+      "bias": -7.531819862467017
+    },
+    {
+      "season": 2018,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 18,
+      "mae": 57.92784826281954,
+      "rmse": 81.14768799351455,
+      "bias": -10.80482163470562
+    },
+    {
+      "season": 2018,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 18,
+      "mae": 60.55895499602944,
+      "rmse": 82.22972084292795,
+      "bias": -13.393582121069313
+    },
+    {
+      "season": 2018,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 18,
+      "mae": 60.44986748207801,
+      "rmse": 82.71716068571935,
+      "bias": -20.21692484292858
+    },
+    {
+      "season": 2018,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 18,
+      "mae": 65.63820208943648,
+      "rmse": 82.94149421504555,
+      "bias": -7.587821943418736
+    },
+    {
+      "season": 2018,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 18,
+      "mae": 63.6161032009772,
+      "rmse": 83.19194851762713,
+      "bias": -17.550777403386288
+    },
+    {
+      "season": 2018,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 60,
+      "mae": 54.68502289383279,
+      "rmse": 66.89516869416082,
+      "bias": -15.00981637221521
+    },
+    {
+      "season": 2018,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 60,
+      "mae": 53.551340755014245,
+      "rmse": 64.3082503653801,
+      "bias": -14.54695647160181
+    },
+    {
+      "season": 2018,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 60,
+      "mae": 55.47403443832545,
+      "rmse": 67.94825031449751,
+      "bias": -18.518277152436614
+    },
+    {
+      "season": 2018,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 60,
+      "mae": 55.52003525786302,
+      "rmse": 68.06819889908478,
+      "bias": -18.45609741396316
+    },
+    {
+      "season": 2018,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 60,
+      "mae": 55.287536541798325,
+      "rmse": 67.93528985884761,
+      "bias": -19.23456150651566
+    },
+    {
+      "season": 2018,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 60,
+      "mae": 55.2603030779005,
+      "rmse": 68.32647543126846,
+      "bias": -18.922639432497235
+    },
+    {
+      "season": 2018,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 60,
+      "mae": 55.47000019675305,
+      "rmse": 68.3645865643213,
+      "bias": -20.30374322715705
+    },
+    {
+      "season": 2019,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 24,
+      "mae": 58.32876392639319,
+      "rmse": 91.05709128262822,
+      "bias": 2.9839635755301948
+    },
+    {
+      "season": 2019,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 24,
+      "mae": 63.88317699370509,
+      "rmse": 97.7232528908133,
+      "bias": 5.944600928712997
+    },
+    {
+      "season": 2019,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 24,
+      "mae": 57.8486356049083,
+      "rmse": 90.15948834878736,
+      "bias": 1.539325218178167
+    },
+    {
+      "season": 2019,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 24,
+      "mae": 59.94284197555629,
+      "rmse": 95.91631260511534,
+      "bias": -1.1164824581550263
+    },
+    {
+      "season": 2019,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 24,
+      "mae": 59.12896518146238,
+      "rmse": 91.90597374969639,
+      "bias": -1.2636220633679105
+    },
+    {
+      "season": 2019,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 24,
+      "mae": 60.45890206073892,
+      "rmse": 94.38243697482613,
+      "bias": 3.7093276147386356
+    },
+    {
+      "season": 2019,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 24,
+      "mae": 62.83728855732602,
+      "rmse": 99.54597157771174,
+      "bias": 0.05948705775418972
+    },
+    {
+      "season": 2019,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 58,
+      "mae": 60.93495472934351,
+      "rmse": 78.10669927065442,
+      "bias": -12.342289405133783
+    },
+    {
+      "season": 2019,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 58,
+      "mae": 57.859571919123646,
+      "rmse": 73.6089796997285,
+      "bias": -7.804935663762119
+    },
+    {
+      "season": 2019,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 58,
+      "mae": 59.10426805596458,
+      "rmse": 76.01515604974058,
+      "bias": -11.450116275009973
+    },
+    {
+      "season": 2019,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 58,
+      "mae": 60.038107096486556,
+      "rmse": 76.15852897696735,
+      "bias": -9.68671178109033
+    },
+    {
+      "season": 2019,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 58,
+      "mae": 59.76288472338459,
+      "rmse": 76.05688257013995,
+      "bias": -11.146759831304632
+    },
+    {
+      "season": 2019,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 58,
+      "mae": 58.113960920270614,
+      "rmse": 76.16191880800896,
+      "bias": -11.56375021644755
+    },
+    {
+      "season": 2019,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 58,
+      "mae": 59.50790948292492,
+      "rmse": 76.5002722967062,
+      "bias": -9.618019898120155
+    },
+    {
+      "season": 2019,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 18,
+      "mae": 62.81226293867136,
+      "rmse": 71.08920411152634,
+      "bias": 4.4109570930516275
+    },
+    {
+      "season": 2019,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 18,
+      "mae": 57.66706761160653,
+      "rmse": 68.16627421762877,
+      "bias": 7.9515760678339
+    },
+    {
+      "season": 2019,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 18,
+      "mae": 60.17633658559326,
+      "rmse": 71.5382530677075,
+      "bias": 7.0120988529749
+    },
+    {
+      "season": 2019,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 18,
+      "mae": 60.301962093311914,
+      "rmse": 73.0523750104428,
+      "bias": 5.431940245356789
+    },
+    {
+      "season": 2019,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 18,
+      "mae": 58.537097671743645,
+      "rmse": 69.62698626704578,
+      "bias": 12.278334688083776
+    },
+    {
+      "season": 2019,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 18,
+      "mae": 63.11119799255337,
+      "rmse": 71.46835315262474,
+      "bias": 8.798140865538922
+    },
+    {
+      "season": 2019,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 18,
+      "mae": 62.306783398750014,
+      "rmse": 72.67679863829947,
+      "bias": 12.182211272359416
+    },
+    {
+      "season": 2019,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 58,
+      "mae": 55.06669575587693,
+      "rmse": 65.04803657532909,
+      "bias": -9.006757026256254
+    },
+    {
+      "season": 2019,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 58,
+      "mae": 54.59291432306821,
+      "rmse": 65.39287176627711,
+      "bias": -3.2248792251617555
+    },
+    {
+      "season": 2019,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 58,
+      "mae": 54.72906106702429,
+      "rmse": 64.96333883366077,
+      "bias": -6.898926944356094
+    },
+    {
+      "season": 2019,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 58,
+      "mae": 54.67799888453458,
+      "rmse": 64.98635923298252,
+      "bias": -6.895167306248161
+    },
+    {
+      "season": 2019,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 58,
+      "mae": 55.25554746824683,
+      "rmse": 66.05194648295317,
+      "bias": -4.415494857268202
+    },
+    {
+      "season": 2019,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 58,
+      "mae": 54.86264834278834,
+      "rmse": 64.97939902532225,
+      "bias": -9.030477623102527
+    },
+    {
+      "season": 2019,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 58,
+      "mae": 55.04929313310866,
+      "rmse": 66.3506286528076,
+      "bias": -6.316043279928104
+    },
+    {
+      "season": 2020,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 24,
+      "mae": 74.75781649940504,
+      "rmse": 89.71147467446019,
+      "bias": -18.285443894537007
+    },
+    {
+      "season": 2020,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 24,
+      "mae": 75.42597463701692,
+      "rmse": 89.72366568336862,
+      "bias": -21.141996546394836
+    },
+    {
+      "season": 2020,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 24,
+      "mae": 76.65394208200212,
+      "rmse": 91.07912887411146,
+      "bias": -17.430744313488997
+    },
+    {
+      "season": 2020,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 24,
+      "mae": 74.91701563230005,
+      "rmse": 90.0964113564591,
+      "bias": -19.443896261260903
+    },
+    {
+      "season": 2020,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 24,
+      "mae": 75.43454227448748,
+      "rmse": 89.67172274075915,
+      "bias": -17.553799424479667
+    },
+    {
+      "season": 2020,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 24,
+      "mae": 78.55497515288614,
+      "rmse": 94.28304762887113,
+      "bias": -17.11974956717439
+    },
+    {
+      "season": 2020,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 24,
+      "mae": 75.75951498066864,
+      "rmse": 92.53525126339841,
+      "bias": -18.77179728949217
+    },
+    {
+      "season": 2020,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 62,
+      "mae": 60.950068263925274,
+      "rmse": 76.49575308446094,
+      "bias": 18.084397434199
+    },
+    {
+      "season": 2020,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 62,
+      "mae": 63.04320001676979,
+      "rmse": 80.15441189930159,
+      "bias": 22.484601070970125
+    },
+    {
+      "season": 2020,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 62,
+      "mae": 62.15984028357235,
+      "rmse": 78.21402082377027,
+      "bias": 21.23473226406704
+    },
+    {
+      "season": 2020,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 62,
+      "mae": 61.611237666694066,
+      "rmse": 77.53146843854083,
+      "bias": 21.15203212996862
+    },
+    {
+      "season": 2020,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 62,
+      "mae": 62.297149899336745,
+      "rmse": 78.24913647496538,
+      "bias": 21.390190657604062
+    },
+    {
+      "season": 2020,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 62,
+      "mae": 62.2447778836297,
+      "rmse": 78.1413663291277,
+      "bias": 22.643336544653074
+    },
+    {
+      "season": 2020,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 62,
+      "mae": 61.678633069070415,
+      "rmse": 77.82056634138911,
+      "bias": 23.006168903048575
+    },
+    {
+      "season": 2020,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 19,
+      "mae": 47.01002953383614,
+      "rmse": 67.7531416546587,
+      "bias": -6.174959818849704
+    },
+    {
+      "season": 2020,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 19,
+      "mae": 46.74963985294919,
+      "rmse": 62.72365466798603,
+      "bias": -3.7331669198467763
+    },
+    {
+      "season": 2020,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 19,
+      "mae": 47.05612883690666,
+      "rmse": 63.49048950143662,
+      "bias": -4.544517552589991
+    },
+    {
+      "season": 2020,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 19,
+      "mae": 46.429499630452035,
+      "rmse": 63.3659122266335,
+      "bias": -4.423938732776089
+    },
+    {
+      "season": 2020,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 19,
+      "mae": 47.71337474469475,
+      "rmse": 62.65986027406776,
+      "bias": 1.3836374882979925
+    },
+    {
+      "season": 2020,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 19,
+      "mae": 50.70214045954377,
+      "rmse": 65.84973132202292,
+      "bias": -1.3582294659877978
+    },
+    {
+      "season": 2020,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 19,
+      "mae": 50.925885736893385,
+      "rmse": 65.11465144908671,
+      "bias": 3.8922896135536544
+    },
+    {
+      "season": 2020,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 60,
+      "mae": 63.23256147425312,
+      "rmse": 76.2900492922891,
+      "bias": -13.241638990667926
+    },
+    {
+      "season": 2020,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 60,
+      "mae": 61.725585035286876,
+      "rmse": 75.71696169011707,
+      "bias": -7.975704274507576
+    },
+    {
+      "season": 2020,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 60,
+      "mae": 62.6475031146927,
+      "rmse": 76.08314128314115,
+      "bias": -12.157939648902785
+    },
+    {
+      "season": 2020,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 60,
+      "mae": 62.28850179250123,
+      "rmse": 75.84884743674876,
+      "bias": -12.460250897392791
+    },
+    {
+      "season": 2020,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 60,
+      "mae": 62.85922239272895,
+      "rmse": 76.18523512105989,
+      "bias": -11.672937451450226
+    },
+    {
+      "season": 2020,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 60,
+      "mae": 63.20187073562779,
+      "rmse": 76.53381469569176,
+      "bias": -12.846929716226027
+    },
+    {
+      "season": 2020,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 60,
+      "mae": 63.25304795425315,
+      "rmse": 76.39998291718746,
+      "bias": -12.273146690262035
+    },
+    {
+      "season": 2021,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 26,
+      "mae": 70.26995481020863,
+      "rmse": 89.235534166773,
+      "bias": 17.91627716876295
+    },
+    {
+      "season": 2021,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 26,
+      "mae": 68.27454510753816,
+      "rmse": 84.01917914888149,
+      "bias": 20.007302923797496
+    },
+    {
+      "season": 2021,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 26,
+      "mae": 70.15925698987665,
+      "rmse": 90.31511285356935,
+      "bias": 17.001825783342127
+    },
+    {
+      "season": 2021,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 26,
+      "mae": 74.04642415747631,
+      "rmse": 93.28226454435651,
+      "bias": 15.270808238899576
+    },
+    {
+      "season": 2021,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 26,
+      "mae": 70.05989331627917,
+      "rmse": 92.07871351723331,
+      "bias": 16.135653595369796
+    },
+    {
+      "season": 2021,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 26,
+      "mae": 71.0781987650617,
+      "rmse": 90.68108817127283,
+      "bias": 19.593411375511828
+    },
+    {
+      "season": 2021,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 26,
+      "mae": 75.99905659887825,
+      "rmse": 94.90057887369305,
+      "bias": 16.762307423372476
+    },
+    {
+      "season": 2021,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 64,
+      "mae": 50.18173466005571,
+      "rmse": 64.55976354627583,
+      "bias": 5.680957916635186
+    },
+    {
+      "season": 2021,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 64,
+      "mae": 52.49951293733771,
+      "rmse": 64.67705949044509,
+      "bias": 6.596769536366182
+    },
+    {
+      "season": 2021,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 64,
+      "mae": 50.79699213208846,
+      "rmse": 63.990780095380686,
+      "bias": 5.107262865807976
+    },
+    {
+      "season": 2021,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 64,
+      "mae": 50.64085567844998,
+      "rmse": 64.00339535186029,
+      "bias": 5.329410692097443
+    },
+    {
+      "season": 2021,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 64,
+      "mae": 51.051746512232455,
+      "rmse": 64.3429223613436,
+      "bias": 5.2192066211674355
+    },
+    {
+      "season": 2021,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 64,
+      "mae": 50.36663174035044,
+      "rmse": 63.61223561568333,
+      "bias": 6.084034546329937
+    },
+    {
+      "season": 2021,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 64,
+      "mae": 51.58395951448858,
+      "rmse": 65.12657527316154,
+      "bias": 7.632252695861199
+    },
+    {
+      "season": 2021,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 21,
+      "mae": 43.42406887620679,
+      "rmse": 56.35437701228537,
+      "bias": -4.747565165986681
+    },
+    {
+      "season": 2021,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 21,
+      "mae": 43.083500362706744,
+      "rmse": 56.03719433528706,
+      "bias": -0.7016582943273807
+    },
+    {
+      "season": 2021,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 21,
+      "mae": 43.4384533274903,
+      "rmse": 56.60671915097757,
+      "bias": -1.1674399085656777
+    },
+    {
+      "season": 2021,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 21,
+      "mae": 44.35276917458157,
+      "rmse": 57.28480822527327,
+      "bias": -0.8997868782106689
+    },
+    {
+      "season": 2021,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 21,
+      "mae": 42.06621216378983,
+      "rmse": 55.63544403537298,
+      "bias": -2.47942721877924
+    },
+    {
+      "season": 2021,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 21,
+      "mae": 44.05181830583535,
+      "rmse": 58.66787966105579,
+      "bias": -0.28487181220160773
+    },
+    {
+      "season": 2021,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 21,
+      "mae": 43.53649244912956,
+      "rmse": 57.57413196993674,
+      "bias": -1.5077086038118643
+    },
+    {
+      "season": 2021,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 64,
+      "mae": 59.612846128777306,
+      "rmse": 77.13965830108621,
+      "bias": 0.9444285252878051
+    },
+    {
+      "season": 2021,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 64,
+      "mae": 58.71212530413606,
+      "rmse": 78.36273425824781,
+      "bias": 6.625989120848431
+    },
+    {
+      "season": 2021,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 64,
+      "mae": 58.853277604312666,
+      "rmse": 77.26696135703325,
+      "bias": 2.3067325464201467
+    },
+    {
+      "season": 2021,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 64,
+      "mae": 58.93692361661718,
+      "rmse": 77.09565297080438,
+      "bias": 1.8219412857900266
+    },
+    {
+      "season": 2021,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 64,
+      "mae": 58.91665106861279,
+      "rmse": 77.43600265884591,
+      "bias": 4.294965323637229
+    },
+    {
+      "season": 2021,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 64,
+      "mae": 58.31620091776023,
+      "rmse": 76.3158646241592,
+      "bias": 2.254848790878955
+    },
+    {
+      "season": 2021,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 64,
+      "mae": 58.600506283812535,
+      "rmse": 76.55046705223968,
+      "bias": 3.889116970480782
+    },
+    {
+      "season": 2022,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 20,
+      "mae": 80.65327035912689,
+      "rmse": 100.78890154344927,
+      "bias": 30.06504761768076
+    },
+    {
+      "season": 2022,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 20,
+      "mae": 77.36995276934519,
+      "rmse": 92.48262164020929,
+      "bias": 29.228285713260572
+    },
+    {
+      "season": 2022,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 20,
+      "mae": 81.62502960630454,
+      "rmse": 101.02659289186097,
+      "bias": 34.02448934974733
+    },
+    {
+      "season": 2022,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 20,
+      "mae": 80.55084465744669,
+      "rmse": 99.37093742395497,
+      "bias": 33.021448407232825
+    },
+    {
+      "season": 2022,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 20,
+      "mae": 81.70602904016353,
+      "rmse": 102.9406663851352,
+      "bias": 34.899582745572765
+    },
+    {
+      "season": 2022,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 20,
+      "mae": 77.29534403063913,
+      "rmse": 98.13015350001305,
+      "bias": 33.175773848849005
+    },
+    {
+      "season": 2022,
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 20,
+      "mae": 75.17219151772039,
+      "rmse": 96.37397080770465,
+      "bias": 33.408169776814475
+    },
+    {
+      "season": 2022,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 53,
+      "mae": 54.129622732008336,
+      "rmse": 67.90939742410879,
+      "bias": -3.655599648662393
+    },
+    {
+      "season": 2022,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 53,
+      "mae": 54.00490457287436,
+      "rmse": 69.152329832777,
+      "bias": -1.0435250176161395
+    },
+    {
+      "season": 2022,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 53,
+      "mae": 53.77440265133151,
+      "rmse": 68.17881023729733,
+      "bias": -3.6764778523711015
+    },
+    {
+      "season": 2022,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 53,
+      "mae": 54.5620822277263,
+      "rmse": 69.29371737261152,
+      "bias": -4.7549682997357285
+    },
+    {
+      "season": 2022,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 53,
+      "mae": 54.00561356637895,
+      "rmse": 68.19927957143325,
+      "bias": -3.977249628654382
+    },
+    {
+      "season": 2022,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 53,
+      "mae": 54.55895735236332,
+      "rmse": 69.94196530478969,
+      "bias": -5.185852643472073
+    },
+    {
+      "season": 2022,
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 53,
+      "mae": 54.938032217141135,
+      "rmse": 70.14789253240214,
+      "bias": -5.633672646140793
+    },
+    {
+      "season": 2022,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 14,
+      "mae": 40.2832430337128,
+      "rmse": 56.5343662124079,
+      "bias": -2.320805853850083
+    },
+    {
+      "season": 2022,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 14,
+      "mae": 38.68432762567289,
+      "rmse": 52.523375665542126,
+      "bias": 3.470109895326723
+    },
+    {
+      "season": 2022,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 14,
+      "mae": 38.1820962467508,
+      "rmse": 52.42384762973477,
+      "bias": 1.711243991950257
+    },
+    {
+      "season": 2022,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 14,
+      "mae": 38.04571237982682,
+      "rmse": 52.95538927053724,
+      "bias": 1.792122749150657
+    },
+    {
+      "season": 2022,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 14,
+      "mae": 41.19437809982493,
+      "rmse": 56.57129709471334,
+      "bias": 3.322184635715868
+    },
+    {
+      "season": 2022,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 14,
+      "mae": 39.93743791062671,
+      "rmse": 52.66852874744319,
+      "bias": 4.963134943080268
+    },
+    {
+      "season": 2022,
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 14,
+      "mae": 43.42884341167348,
+      "rmse": 57.33611507039439,
+      "bias": 7.379336012293037
+    },
+    {
+      "season": 2022,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 54,
+      "mae": 50.52024268615185,
+      "rmse": 61.63442245628035,
+      "bias": -3.095370220561969
+    },
+    {
+      "season": 2022,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 54,
+      "mae": 48.86581540804083,
+      "rmse": 58.4345473269463,
+      "bias": -0.33704414589069437
+    },
+    {
+      "season": 2022,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 54,
+      "mae": 49.14742968323912,
+      "rmse": 59.756144644846536,
+      "bias": -3.6988094510391822
+    },
+    {
+      "season": 2022,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 54,
+      "mae": 48.93030616950328,
+      "rmse": 59.39062181439386,
+      "bias": -3.85643036642368
+    },
+    {
+      "season": 2022,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 54,
+      "mae": 49.7735651868262,
+      "rmse": 59.67413467800854,
+      "bias": -3.7412925047307133
+    },
+    {
+      "season": 2022,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 54,
+      "mae": 49.511598970930336,
+      "rmse": 59.60311839402005,
+      "bias": -2.655805355438917
+    },
+    {
+      "season": 2022,
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 54,
+      "mae": 49.29729486966051,
+      "rmse": 59.46308710411178,
+      "bias": -3.139085855623819
+    },
+    {
+      "season": 2018,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 159,
+      "mae": 61.296823140197674,
+      "rmse": 77.60164935363639,
+      "bias": -14.603110602369767
+    },
+    {
+      "season": 2018,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 159,
+      "mae": 61.155401303860266,
+      "rmse": 77.27406573223362,
+      "bias": -14.160956540217992
+    },
+    {
+      "season": 2018,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 159,
+      "mae": 61.61034193633635,
+      "rmse": 78.4936725137903,
+      "bias": -17.05233846617705
+    },
+    {
+      "season": 2018,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 159,
+      "mae": 62.0232492085486,
+      "rmse": 78.66700652626619,
+      "bias": -17.494314584569327
+    },
+    {
+      "season": 2018,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 159,
+      "mae": 61.88166497753344,
+      "rmse": 78.73335514263668,
+      "bias": -18.1518204659352
+    },
+    {
+      "season": 2018,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 159,
+      "mae": 62.32040334749122,
+      "rmse": 79.01962864548331,
+      "bias": -16.39988012957414
+    },
+    {
+      "season": 2018,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 159,
+      "mae": 62.61524943873078,
+      "rmse": 79.40764054267072,
+      "bias": -18.409539950567385
+    },
+    {
+      "season": 2019,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 158,
+      "mae": 58.59877718526776,
+      "rmse": 75.01940705954738,
+      "bias": -6.881217338816255
+    },
+    {
+      "season": 2019,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 158,
+      "mae": 57.55346624623398,
+      "rmse": 74.42254965467964,
+      "bias": -2.240066278781408
+    },
+    {
+      "season": 2019,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 158,
+      "mae": 57.42958482399896,
+      "rmse": 74.08188557422864,
+      "bias": -5.703056469198781
+    },
+    {
+      "season": 2019,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 158,
+      "mae": 58.08606121514045,
+      "rmse": 75.3982018037318,
+      "bias": -5.637782542056525
+    },
+    {
+      "season": 2019,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 158,
+      "mae": 57.87235436431081,
+      "rmse": 74.56791252376647,
+      "bias": -4.505871373876874
+    },
+    {
+      "season": 2019,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 158,
+      "mae": 57.84594019355136,
+      "rmse": 74.92881917424613,
+      "bias": -5.994144407344787
+    },
+    {
+      "season": 2019,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 158,
+      "mae": 58.69578973597007,
+      "rmse": 76.62470508913123,
+      "bias": -4.4523302027736005
+    },
+    {
+      "season": 2020,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 165,
+      "mae": 62.183248957255536,
+      "rmse": 77.55288934439206,
+      "bias": -1.3905490214955756
+    },
+    {
+      "season": 2020,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 165,
+      "mae": 62.48897001000838,
+      "rmse": 78.2488528414434,
+      "bias": 2.04342376569169
+    },
+    {
+      "season": 2020,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 165,
+      "mae": 62.70618995352923,
+      "rmse": 77.93855779893872,
+      "bias": 0.49935348130329726
+    },
+    {
+      "season": 2020,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 165,
+      "mae": 62.04470127902361,
+      "rmse": 77.4197175768512,
+      "bias": 0.07940964861502862
+    },
+    {
+      "season": 2020,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 165,
+      "mae": 62.73308952763343,
+      "rmse": 77.67282710441488,
+      "bias": 1.3988696956035662
+    },
+    {
+      "season": 2020,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 165,
+      "mae": 63.63605178983822,
+      "rmse": 78.845941482223,
+      "bias": 1.190246868660458
+    },
+    {
+      "season": 2020,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 165,
+      "mae": 63.061080703482276,
+      "rmse": 78.30619548554505,
+      "bias": 1.8995396259575583
+    },
+    {
+      "season": 2021,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 175,
+      "mae": 55.80444252543474,
+      "rmse": 72.55787772181642,
+      "bias": 4.515137543915359
+    },
+    {
+      "season": 2021,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 175,
+      "mae": 55.98535158781232,
+      "rmse": 72.11930843021288,
+      "bias": 7.7240663194262575
+    },
+    {
+      "season": 2021,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 175,
+      "mae": 55.736945512821485,
+      "rmse": 72.64505692984228,
+      "bias": 5.097296792397805
+    },
+    {
+      "season": 2021,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 175,
+      "mae": 56.39767460368511,
+      "rmse": 73.20127999938869,
+      "bias": 4.776182950592932
+    },
+    {
+      "season": 2021,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 175,
+      "mae": 55.67385786763966,
+      "rmse": 73.06233098079701,
+      "bias": 5.579234436301424
+    },
+    {
+      "season": 2021,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 175,
+      "mae": 55.593272242475585,
+      "rmse": 72.41941528889342,
+      "bias": 5.926485264505388
+    },
+    {
+      "season": 2021,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 175,
+      "mae": 56.81170070910757,
+      "rmse": 73.68899816169709,
+      "bias": 6.5230044055629826
+    },
+    {
+      "season": 2022,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 141,
+      "mae": 55.13470864895857,
+      "rmse": 70.33196960656035,
+      "bias": 1.4745595539734817
+    },
+    {
+      "season": 2022,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 141,
+      "mae": 53.829741961296946,
+      "rmse": 67.76676456719072,
+      "bias": 3.969078319064062
+    },
+    {
+      "season": 2022,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 141,
+      "mae": 54.40464172337648,
+      "rmse": 69.53690146566754,
+      "bias": 2.1975756478756443
+    },
+    {
+      "season": 2022,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 141,
+      "mae": 54.45165785595163,
+      "rmse": 69.53281752918728,
+      "bias": 1.5975753685098801
+    },
+    {
+      "season": 2022,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 141,
+      "mae": 55.041928463173896,
+      "rmse": 70.23489554527514,
+      "bias": 2.352327760548487
+    },
+    {
+      "season": 2022,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 141,
+      "mae": 54.399163797638664,
+      "rmse": 69.574820661194,
+      "bias": 2.2321679920736317
+    },
+    {
+      "season": 2022,
+      "position": "ALL",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 141,
+      "mae": 54.505087011262304,
+      "rmse": 69.62502196495326,
+      "bias": 2.1516227890726523
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 119,
+      "mae": 70.41814253482282,
+      "rmse": 91.58746583620692,
+      "bias": 3.725195867306392
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 119,
+      "mae": 71.05720793390775,
+      "rmse": 91.40363683692813,
+      "bias": 3.0532632426093285
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 119,
+      "mae": 70.88172849818565,
+      "rmse": 91.97263863972627,
+      "bias": 4.018139928513539
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 119,
+      "mae": 71.70657200726872,
+      "rmse": 93.10487033109429,
+      "bias": 1.9275287467086215
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 119,
+      "mae": 70.9805883705122,
+      "rmse": 92.95859663500559,
+      "bias": 3.7206825386129267
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 119,
+      "mae": 71.32249483297964,
+      "rmse": 93.15645664286639,
+      "bias": 4.94657084150971
+    },
+    {
+      "season": "ALL",
+      "position": "QB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 119,
+      "mae": 72.04037428560883,
+      "rmse": 94.37457751394807,
+      "bias": 3.124460798135947
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 293,
+      "mae": 58.03674272252285,
+      "rmse": 74.00336394298897,
+      "bias": -1.6946591802982498
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 293,
+      "mae": 58.52707323043383,
+      "rmse": 74.20749829062417,
+      "bias": 1.5075878764868669
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 293,
+      "mae": 58.217361644073385,
+      "rmse": 74.14388608594581,
+      "bias": -1.2228522058442388
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 293,
+      "mae": 58.413391884461944,
+      "rmse": 74.30709442324482,
+      "bias": -0.8868090461934806
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 293,
+      "mae": 58.46630306360762,
+      "rmse": 74.17189058127288,
+      "bias": -1.1676008939946585
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 293,
+      "mae": 58.01914559621996,
+      "rmse": 74.4253046463948,
+      "bias": -0.7695299994986835
+    },
+    {
+      "season": "ALL",
+      "position": "RB",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 293,
+      "mae": 58.71705104065818,
+      "rmse": 74.99980470025814,
+      "bias": -0.17571439268960679
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 90,
+      "mae": 51.20050957113398,
+      "rmse": 67.16230364233087,
+      "bias": -2.9231435483930923
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 90,
+      "mae": 49.2410204441454,
+      "rmse": 63.88739018693796,
+      "bias": -0.3280871714087324
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 90,
+      "mae": 49.62998491671627,
+      "rmse": 66.08111297990583,
+      "bias": -1.7241518418104278
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 90,
+      "mae": 50.24116807300578,
+      "rmse": 66.85246396164766,
+      "bias": -2.4574466182209544
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 90,
+      "mae": 50.09368046394584,
+      "rmse": 66.23405033653286,
+      "bias": -1.3573655244876304
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 90,
+      "mae": 52.94491317087184,
+      "rmse": 67.4347270927202,
+      "bias": 0.6608995765698342
+    },
+    {
+      "season": "ALL",
+      "position": "TE",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 90,
+      "mae": 52.84971041101349,
+      "rmse": 67.97414268830576,
+      "bias": 0.5440903976787705
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "market",
+      "n": 296,
+      "mae": 56.79810362574313,
+      "rmse": 69.96836816081584,
+      "bias": -7.851979039147901
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "blend",
+      "n": 296,
+      "mae": 55.6734278028883,
+      "rmse": 69.2023064256665,
+      "bias": -3.826147702600481
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_history",
+      "n": 296,
+      "mae": 56.358610691349405,
+      "rmse": 69.84599274623527,
+      "bias": -7.745998642696771
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_volume",
+      "n": 296,
+      "mae": 56.26363446939708,
+      "rmse": 69.72429837427582,
+      "bias": -7.9275121619596876
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_efficiency",
+      "n": 296,
+      "mae": 56.59481580307361,
+      "rmse": 70.09330204913923,
+      "bias": -6.884123830210084
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_momentum",
+      "n": 296,
+      "mae": 56.40414606709567,
+      "rmse": 69.7735343626573,
+      "bias": -8.206233167705374
+    },
+    {
+      "season": "ALL",
+      "position": "WR",
+      "cohort": "recorded",
+      "model": "ridge_all",
+      "n": 296,
+      "mae": 56.515973702386304,
+      "rmse": 70.03750675558761,
+      "bias": -7.572807619506391
+    }
+  ],
+  "targets_short": [
+    {
+      "season": 2023,
+      "model": "blend",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": 6.607526157439703,
+      "mean_forecast": 25.894381539359927
+    },
+    {
+      "season": 2023,
+      "model": "blend",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 6.681626476994142,
+      "mean_forecast": -28.160593380751465
+    },
+    {
+      "season": 2023,
+      "model": "ridge_history",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -6.74859414742555,
+      "mean_forecast": 21.114839116936697
+    },
+    {
+      "season": 2023,
+      "model": "ridge_history",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 15.376168482210712,
+      "mean_forecast": -35.76438909116747
+    },
+    {
+      "season": 2023,
+      "model": "ridge_volume",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": 0.0421359244274214,
+      "mean_forecast": 32.37840488936668
+    },
+    {
+      "season": 2023,
+      "model": "ridge_volume",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 2.252217815915027,
+      "mean_forecast": -60.002493012080905
+    },
+    {
+      "season": 2023,
+      "model": "ridge_efficiency",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -12.038361939089086,
+      "mean_forecast": 25.894061789124727
+    },
+    {
+      "season": 2023,
+      "model": "ridge_efficiency",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 4,
+      "mean_realized": 2.934383552710932,
+      "mean_forecast": -41.404635337189866
+    },
+    {
+      "season": 2023,
+      "model": "ridge_momentum",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -4.668288257923787,
+      "mean_forecast": 28.373317629623195
+    },
+    {
+      "season": 2023,
+      "model": "ridge_momentum",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 4,
+      "mean_realized": -16.92118951706413,
+      "mean_forecast": -53.018834023893945
+    },
+    {
+      "season": 2023,
+      "model": "ridge_all",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 7,
+      "mean_realized": 6.7178716787068735,
+      "mean_forecast": 42.785210671087896
+    },
+    {
+      "season": 2023,
+      "model": "ridge_all",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 7.048755500207098,
+      "mean_forecast": -56.46500453100041
+    },
+    {
+      "season": 2024,
+      "model": "blend",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -5.992787175917653,
+      "mean_forecast": 28.69780320602059
+    },
+    {
+      "season": 2024,
+      "model": "blend",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 4,
+      "mean_realized": -25.71145998029852,
+      "mean_forecast": -30.48936499507463
+    },
+    {
+      "season": 2024,
+      "model": "ridge_history",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 10.287015838684589,
+      "mean_forecast": 28.592816113111173
+    },
+    {
+      "season": 2024,
+      "model": "ridge_history",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 3,
+      "mean_realized": -53.56005314865346,
+      "mean_forecast": -22.069449937574028
+    },
+    {
+      "season": 2024,
+      "model": "ridge_volume",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 5.717451820488054,
+      "mean_forecast": 32.815470720629605
+    },
+    {
+      "season": 2024,
+      "model": "ridge_volume",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 2,
+      "mean_realized": -52.86507109211552,
+      "mean_forecast": -28.669603217514656
+    },
+    {
+      "season": 2024,
+      "model": "ridge_efficiency",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 4,
+      "mean_realized": 9.515647549980116,
+      "mean_forecast": 30.672159319780768
+    },
+    {
+      "season": 2024,
+      "model": "ridge_efficiency",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -21.11938125659926,
+      "mean_forecast": -33.470601997743536
+    },
+    {
+      "season": 2024,
+      "model": "ridge_momentum",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": 14.979859620054862,
+      "mean_forecast": 30.123551380899887
+    },
+    {
+      "season": 2024,
+      "model": "ridge_momentum",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 4,
+      "mean_realized": -19.242660774249472,
+      "mean_forecast": -28.19444546793477
+    },
+    {
+      "season": 2024,
+      "model": "ridge_all",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": 22.6998273527768,
+      "mean_forecast": 40.286705581937575
+    },
+    {
+      "season": 2024,
+      "model": "ridge_all",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 4,
+      "mean_realized": -31.9246338800543,
+      "mean_forecast": -43.89690583941204
+    },
+    {
+      "season": 2025,
+      "model": "blend",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 9,
+      "positive": 6,
+      "mean_realized": 35.59287241735281,
+      "mean_forecast": 28.554014603381233
+    },
+    {
+      "season": 2025,
+      "model": "blend",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 3,
+      "mean_realized": -12.153743466299208,
+      "mean_forecast": -29.20243586657481
+    },
+    {
+      "season": 2025,
+      "model": "ridge_history",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -13.492372337249572,
+      "mean_forecast": 23.488479777311948
+    },
+    {
+      "season": 2025,
+      "model": "ridge_history",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 2,
+      "mean_realized": -18.584149211183387,
+      "mean_forecast": -22.891484480646692
+    },
+    {
+      "season": 2025,
+      "model": "ridge_volume",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 4,
+      "mean_realized": -31.164253656037012,
+      "mean_forecast": 22.56633020852167
+    },
+    {
+      "season": 2025,
+      "model": "ridge_volume",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 9,
+      "positive": 4,
+      "mean_realized": -2.9673803926992313,
+      "mean_forecast": -32.873369166669775
+    },
+    {
+      "season": 2025,
+      "model": "ridge_efficiency",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 3,
+      "mean_realized": -33.68811550049385,
+      "mean_forecast": 27.20566696073041
+    },
+    {
+      "season": 2025,
+      "model": "ridge_efficiency",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 2,
+      "mean_realized": -15.174137648739375,
+      "mean_forecast": -33.71687139821661
+    },
+    {
+      "season": 2025,
+      "model": "ridge_momentum",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 7,
+      "mean_realized": -1.4026367730319862,
+      "mean_forecast": 33.321485877467474
+    },
+    {
+      "season": 2025,
+      "model": "ridge_momentum",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 9,
+      "positive": 4,
+      "mean_realized": 2.0136384231611624,
+      "mean_forecast": -34.398268638785005
+    },
+    {
+      "season": 2025,
+      "model": "ridge_all",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": 0.5460983377660782,
+      "mean_forecast": 36.74868131670932
+    },
+    {
+      "season": 2025,
+      "model": "ridge_all",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 9,
+      "positive": 3,
+      "mean_realized": -9.167419409488188,
+      "mean_forecast": -44.96781982916552
+    }
+  ],
+  "targets_expanded": [
+    {
+      "season": 2023,
+      "model": "blend",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": 21.555804395569925,
+      "mean_forecast": 27.963451098892477
+    },
+    {
+      "season": 2023,
+      "model": "blend",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -19.50765044723495,
+      "mean_forecast": -31.04541261180874
+    },
+    {
+      "season": 2023,
+      "model": "ridge_history",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 7,
+      "mean_realized": 44.62279483145367,
+      "mean_forecast": 16.205588462303776
+    },
+    {
+      "season": 2023,
+      "model": "ridge_history",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 3,
+      "mean_realized": -20.6416354048368,
+      "mean_forecast": -17.70239091215324
+    },
+    {
+      "season": 2023,
+      "model": "ridge_volume",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 3,
+      "mean_realized": 1.581559318430243,
+      "mean_forecast": 18.273560586697265
+    },
+    {
+      "season": 2023,
+      "model": "ridge_volume",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -10.424972491481736,
+      "mean_forecast": -29.06338685504776
+    },
+    {
+      "season": 2023,
+      "model": "ridge_efficiency",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 39.3512552761772,
+      "mean_forecast": 18.82502308699811
+    },
+    {
+      "season": 2023,
+      "model": "ridge_efficiency",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": 19.635885075340077,
+      "mean_forecast": -22.618145798562903
+    },
+    {
+      "season": 2023,
+      "model": "ridge_momentum",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": -3.7673533413768125,
+      "mean_forecast": 18.96669139018693
+    },
+    {
+      "season": 2023,
+      "model": "ridge_momentum",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": 6.411424698908012,
+      "mean_forecast": -29.40287033715179
+    },
+    {
+      "season": 2023,
+      "model": "ridge_all",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -14.889157622597656,
+      "mean_forecast": 24.646214692703058
+    },
+    {
+      "season": 2023,
+      "model": "ridge_all",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 4,
+      "mean_realized": -12.120576661033786,
+      "mean_forecast": -36.635985039586444
+    },
+    {
+      "season": 2024,
+      "model": "blend",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 7,
+      "mean_realized": 3.3096423202936633,
+      "mean_forecast": 28.21841058007343
+    },
+    {
+      "season": 2024,
+      "model": "blend",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -27.385074298979372,
+      "mean_forecast": -33.516768574744844
+    },
+    {
+      "season": 2024,
+      "model": "ridge_history",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": -13.830484994794896,
+      "mean_forecast": 17.722248073097656
+    },
+    {
+      "season": 2024,
+      "model": "ridge_history",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 4,
+      "mean_realized": -29.02823149992899,
+      "mean_forecast": -15.879797407221442
+    },
+    {
+      "season": 2024,
+      "model": "ridge_volume",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -20.191655345925778,
+      "mean_forecast": 16.84909762545195
+    },
+    {
+      "season": 2024,
+      "model": "ridge_volume",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 3,
+      "mean_realized": -57.281254279205385,
+      "mean_forecast": -23.348373608520383
+    },
+    {
+      "season": 2024,
+      "model": "ridge_efficiency",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 3.1458213278476608,
+      "mean_forecast": 21.919528603524576
+    },
+    {
+      "season": 2024,
+      "model": "ridge_efficiency",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 9,
+      "positive": 5,
+      "mean_realized": -11.277008153678203,
+      "mean_forecast": -19.82429450624893
+    },
+    {
+      "season": 2024,
+      "model": "ridge_momentum",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 7,
+      "mean_realized": 27.174812413424682,
+      "mean_forecast": 21.396086126362288
+    },
+    {
+      "season": 2024,
+      "model": "ridge_momentum",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -17.927516157461863,
+      "mean_forecast": -26.551268421617795
+    },
+    {
+      "season": 2024,
+      "model": "ridge_all",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 25.827299053593514,
+      "mean_forecast": 27.96122488262423
+    },
+    {
+      "season": 2024,
+      "model": "ridge_all",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -17.46453593005146,
+      "mean_forecast": -33.48022483079749
+    },
+    {
+      "season": 2025,
+      "model": "blend",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 9,
+      "positive": 5,
+      "mean_realized": 30.692719088080807,
+      "mean_forecast": 27.701915691977536
+    },
+    {
+      "season": 2025,
+      "model": "blend",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 4,
+      "mean_realized": 3.803403418786439,
+      "mean_forecast": -29.500149145303386
+    },
+    {
+      "season": 2025,
+      "model": "ridge_history",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 4,
+      "mean_realized": -18.351664891266456,
+      "mean_forecast": 18.785020664545492
+    },
+    {
+      "season": 2025,
+      "model": "ridge_history",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 3,
+      "mean_realized": -7.590039066143502,
+      "mean_forecast": -16.385289715104527
+    },
+    {
+      "season": 2025,
+      "model": "ridge_volume",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": 5.610520439768644,
+      "mean_forecast": 17.759458558945912
+    },
+    {
+      "season": 2025,
+      "model": "ridge_volume",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 9,
+      "positive": 3,
+      "mean_realized": -15.30710856079419,
+      "mean_forecast": -24.889628525014746
+    },
+    {
+      "season": 2025,
+      "model": "ridge_efficiency",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 3,
+      "mean_realized": -30.249546047010472,
+      "mean_forecast": 21.55322791542526
+    },
+    {
+      "season": 2025,
+      "model": "ridge_efficiency",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 2,
+      "mean_realized": -19.995473372772857,
+      "mean_forecast": -17.235917223340344
+    },
+    {
+      "season": 2025,
+      "model": "ridge_momentum",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 4,
+      "mean_realized": -30.074146185767354,
+      "mean_forecast": 29.946128972721077
+    },
+    {
+      "season": 2025,
+      "model": "ridge_momentum",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 9,
+      "positive": 3,
+      "mean_realized": -21.283460507059576,
+      "mean_forecast": -31.27781915375681
+    },
+    {
+      "season": 2025,
+      "model": "ridge_all",
+      "cohort": "top10",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": -0.028403628289292725,
+      "mean_forecast": 30.580855199945223
+    },
+    {
+      "season": 2025,
+      "model": "ridge_all",
+      "cohort": "bottom10",
+      "n": 10,
+      "resolved": 9,
+      "positive": 4,
+      "mean_realized": -6.314305328037872,
+      "mean_forecast": -34.65335778178101
+    }
+  ],
+  "limitations": [
+    "16-game-era totals, cumulative opportunity, and recorded-week counts multiplied by 17/16; not a claim of actual points or confirmed games played.",
+    "Per-record/efficiency rates unchanged, earlier late-window defined as final six calendar weeks of 17-week regular season.",
+    "Archived ADP dates validated strictly before opening day; provider archive retrieved retrospectively; current team labels excluded.",
+    "Earlier 2018\u201322 walk-forward is additional retrospective evidence, not a frozen prospective holdout. Recent 2023\u201325 reused development years.",
+    "Earlier seasons, especially 2020, differ from current NFL and ADP environment; normalization is a simplistic exposure adjustment.",
+    "Matched recorded outcomes only, no missing outcome zero imputation. No expert projection or league-specific benchmark.",
+    "No changes to feature model weights, regularization or candidate selection relative to FI-DRAFT-002."
+  ]
+}
