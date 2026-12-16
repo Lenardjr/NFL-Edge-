@@ -1,0 +1,67 @@
+name: FI expanded historical draft research
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_draft_expanded.py'
+      - '.github/workflows/fi-draft-expanded.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: fi-draft-expanded
+  cancel-in-progress: false
+jobs:
+  research:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - uses: actions/download-artifact@v4
+        with:
+          name: fi-draft-research
+          path: fi_draft_research
+          run-id: 49807230055
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Verify normalization and season isolation
+        env:
+          PYTHONPATH: research
+        run: |
+          python - <<'PY'
+          import pandas as pd
+          import fi_draft_expanded as d
+          assert d.weeks(2020)==17 and d.weeks(2021)==18
+          assert 160*d.scale(2020)==170 and 170*d.scale(2021)==170
+          try: d.weekly_rows(pd.DataFrame({"season":[2019,2020]}),2020)
+          except ValueError: pass
+          else: raise AssertionError("Mixed season file accepted")
+          print("Era normalization and season isolation passed")
+          PY
+      - name: Download older preseason archives and replay fixed model families
+        run: python research/fi_draft_expanded.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-draft-expanded
+          path: fi_draft_expanded/
+          retention-days: 90
+          if-no-files-found: warn
+      - name: Archive aggregate research results
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/fantasy-intelligence-v2
+          path="data/fi_draft_research/expanded-run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          test ! -e "$path"
+          cp fi_draft_expanded/summary.json "$path"
+          git config user.name "FI research archive"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$path"
+          test "$(git diff --cached --name-only)" = "$path"
+          git commit -m "Archive expanded ten-season draft replay ${GITHUB_RUN_ID}"
+          git push origin HEAD:refs/heads/fantasy-intelligence-v2
