@@ -26,12 +26,14 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           artifact-ids: 17003184561
+          merge-multiple: true
           path: fi_draft_research
           run-id: 49807230055
           github-token: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/download-artifact@v4
         with:
           artifact-ids: 17027615967
+          merge-multiple: true
           path: fi_draft_expanded
           run-id: 49856068945
           github-token: ${{ secrets.GITHUB_TOKEN }}
