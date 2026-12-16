@@ -1,0 +1,103 @@
+{
+  "experiment": "FI-DRAFT-001A",
+  "source_experiment": "FI-DRAFT-001",
+  "source_run": 49807230055,
+  "selection_rule": "Top/bottom ten predicted surplus among identity-matched players with prior-season points, including missing target outcomes.",
+  "cohorts": [
+    {
+      "season": 2023,
+      "cohort": "all_prior_available",
+      "selected": 154,
+      "resolved": 154,
+      "unresolved": 0,
+      "positive_realized": 76,
+      "mean_realized_value": -2.1893470175165097,
+      "mean_projected_value": 1.2631502586078869
+    },
+    {
+      "season": 2023,
+      "cohort": "top10",
+      "selected": 10,
+      "resolved": 10,
+      "unresolved": 0,
+      "positive_realized": 5,
+      "mean_realized_value": 6.607526157439703,
+      "mean_projected_value": 25.894381539359927
+    },
+    {
+      "season": 2023,
+      "cohort": "bottom10",
+      "selected": 10,
+      "resolved": 10,
+      "unresolved": 0,
+      "positive_realized": 6,
+      "mean_realized_value": 6.681626476994138,
+      "mean_projected_value": -28.160593380751465
+    },
+    {
+      "season": 2024,
+      "cohort": "all_prior_available",
+      "selected": 151,
+      "resolved": 150,
+      "unresolved": 1,
+      "positive_realized": 78,
+      "mean_realized_value": 4.728770340864567,
+      "mean_projected_value": 4.352540607192344
+    },
+    {
+      "season": 2024,
+      "cohort": "top10",
+      "selected": 10,
+      "resolved": 10,
+      "unresolved": 0,
+      "positive_realized": 5,
+      "mean_realized_value": -5.992787175917653,
+      "mean_projected_value": 28.69780320602059
+    },
+    {
+      "season": 2024,
+      "cohort": "bottom10",
+      "selected": 10,
+      "resolved": 10,
+      "unresolved": 0,
+      "positive_realized": 4,
+      "mean_realized_value": -25.711459980298514,
+      "mean_projected_value": -30.48936499507463
+    },
+    {
+      "season": 2025,
+      "cohort": "all_prior_available",
+      "selected": 167,
+      "resolved": 164,
+      "unresolved": 3,
+      "positive_realized": 75,
+      "mean_realized_value": -3.3533967353998966,
+      "mean_projected_value": 4.773597639800416
+    },
+    {
+      "season": 2025,
+      "cohort": "top10",
+      "selected": 10,
+      "resolved": 9,
+      "unresolved": 1,
+      "positive_realized": 6,
+      "mean_realized_value": 35.59287241735281,
+      "mean_projected_value": 28.554014603381244
+    },
+    {
+      "season": 2025,
+      "cohort": "bottom10",
+      "selected": 10,
+      "resolved": 10,
+      "unresolved": 0,
+      "positive_realized": 3,
+      "mean_realized_value": -12.1537434662992,
+      "mean_projected_value": -29.202435866574803
+    }
+  ],
+  "limitations": [
+    "Unknown target outcomes remain unresolved, not zero.",
+    "Prior production is unavailable for rookies or players without recorded prior stats.",
+    "Retrospective archive replay only; no independent prospective validation."
+  ]
+}
