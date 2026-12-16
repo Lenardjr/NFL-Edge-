@@ -52,10 +52,14 @@ def prior_teams(raw,y):
     return last,totals
 
 def trade_map(raw,master):
-    assert {"trade_date","gave","received","pfr_id"}.issubset(raw)
+    assert {"trade_date","gave","received","pfr_id","pick_season","pick_round","pick_number"}.issubset(raw)
     ids=master[["pfr_id","gsis_id"]].dropna().drop_duplicates()
     ids=ids[~ids.duplicated("pfr_id",False)&~ids.duplicated("gsis_id",False)]
-    x=raw[raw.pfr_id.notna()][["trade_date","gave","received","pfr_id"]].drop_duplicates().copy()
+    linked=raw.pfr_id.notna()
+    pick_rows=raw[["pick_season","pick_round","pick_number"]].notna().any(axis=1)
+    # A draft-pick row can carry the ID of the player eventually selected.
+    # Never treat that ID as evidence of an offseason player trade.
+    x=raw[linked&~pick_rows][["trade_date","gave","received","pfr_id"]].drop_duplicates().copy()
     dates=x.trade_date.astype(str)
     parsed=pd.to_datetime(dates.where(dates.str.fullmatch(r"\d{4}-\d{2}-\d{2}")),format="%Y-%m-%d",errors="coerce")
     parsed=parsed.fillna(pd.to_datetime(dates.where(dates.str.fullmatch(r"\d{8}")),format="%Y%m%d",errors="coerce"))
@@ -63,7 +67,7 @@ def trade_map(raw,master):
     x["gave"]=x.gave.map(team);x["received"]=x.received.map(team)
     x=x.merge(ids,on="pfr_id",how="left",validate="many_to_one").rename(columns={"gsis_id":"pid"})
     x["usable"]=x.date.notna()&x.gave.notna()&x.received.notna()&x.pid.notna()&x.gave.ne(x.received)
-    return x,dict(player_trade_rows=len(x),valid_dates=int(x.date.notna().sum()),mapped_usable=int(x.usable.sum()))
+    return x,dict(player_trade_rows=len(x),player_linked_pick_rows_excluded=int((linked&pick_rows).sum()),valid_dates=int(x.date.notna().sum()),mapped_usable=int(x.usable.sum()))
 
 def draft_data(raw):
     required=["season","round","pick","team","gsis_id","position"]
@@ -230,6 +234,7 @@ def main():
         source_run=49856068945,source_artifact=17027615967,receipts=receipts,trade_source=trade_diag,draft_source=draft_diag,coverage=audit,
         baseline_replicated=True,outcome_invariance_passed=True,metrics=metrics(pred),targets=targets(pred),
         limits=["Historical trade event dates and NFL draft-day records; retrospective revised source, no actual publication timestamp.",
+          "Trade rows with any pick-year/round/number fields excluded (pick rights are not player movements).",
           "Trade dates strictly after prior regular season and before ADP window starts; June 1 conservative draft-data gate.",
           "Role context prior last recorded team plus consistent dated net trade chain is a proxy, not actual preseason roster; free agency and cuts not captured.",
           "Departed and incoming opportunity based on prior-year recorded position, not guaranteed available workload. NFL draft competition is draft-day team only.",
