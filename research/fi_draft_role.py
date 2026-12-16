@@ -16,7 +16,7 @@ OLD=Path("fi_draft_research")
 EXP=Path("fi_draft_expanded")
 OUT=Path("fi_draft_role")
 TEAMS=set("ARI ATL BAL BUF CAR CHI CIN CLE DAL DEN DET GB HOU IND JAX KC LA LAC LV MIA MIN NE NO NYG NYJ PHI PIT SEA SF TB TEN WAS".split())
-ALIAS={"GNB":"GB","KAN":"KC","NWE":"NE","NOR":"NO","SFO":"SF","TAM":"TB","SD":"LAC","SDG":"LAC","STL":"LA","LAR":"LA","OAK":"LV","JAC":"JAX","WSH":"WAS","WFT":"WAS"}
+ALIAS={"GNB":"GB","KAN":"KC","NWE":"NE","NOR":"NO","SFO":"SF","TAM":"TB","SD":"LAC","SDG":"LAC","STL":"LA","LAR":"LA","OAK":"LV","JAC":"JAX","WSH":"WAS","WFT":"WAS","LVR":"LV","RAI":"LV","RAM":"LA","SDC":"LAC","CLT":"IND","HTX":"HOU","OTI":"TEN"}
 ROLE=["peer_departed_share","peer_arrived_share","draft_competition","own_trade"]
 ROOKIE=["market","log_pick","is_qb","is_rb","is_wr","is_te"]
 MODELS=["market","blend","ridge_history","role_trades","role_draft","role_all","rookie_capital","combined"]
@@ -70,11 +70,21 @@ def draft_data(raw):
     if not set(required).issubset(raw):raise ValueError("Missing draft schema")
     z=raw[required].copy()
     z=z[z.season.between(2016,2025)&z.position.isin(feat.POS)&z.pick.between(1,300)&z["round"].between(1,7)]
+    z=z.drop_duplicates()
+    raw_teams=z.team.copy()
     z["team"]=z.team.map(team)
-    if z.team.isna().any() or z.duplicated(["season","pick"]).any():raise ValueError("Draft team/pick ambiguity")
+    invalid=z.team.isna()
+    conflict=z.duplicated(["season","pick"],False)
+    diag=dict(skill_pick_rows=len(z),unknown_team_rows=int(invalid.sum()),
+              unknown_team_codes=sorted(raw_teams[invalid].dropna().unique().tolist()),
+              ambiguous_pick_rows=int(conflict.sum()))
+    print("DRAFT_PICK_AUDIT",json.dumps(diag),flush=True)
+    if int((invalid|conflict).sum())>0.1*len(z):raise ValueError("Excess draft ambiguity")
+    z=z[~invalid&~conflict].copy()
+    if z.groupby("season").size().min()<30 or z.season.nunique()!=10:raise ValueError("Insufficient draft-year coverage")
     z["weight"]=1/np.sqrt(z.pick)
     z=z.rename(columns={"gsis_id":"pid"})
-    return z
+    return z,diag
 
 def role_context(history,totals,events,picks,start,end):
     # Strictly before the first date of the fantasy ADP sample. Regular season
@@ -205,7 +215,7 @@ def main():
         receipts[name]=base.download(base.URL+relative,OUT/name)
     trades,trade_diag=trade_map(pd.read_csv(OUT/"trades.csv",low_memory=False),master)
     if trade_diag["mapped_usable"]<100:raise ValueError("Unusable trade crosswalk")
-    picks=draft_data(pd.read_csv(OUT/"draft_picks.csv",low_memory=False))
+    picks,draft_diag=draft_data(pd.read_csv(OUT/"draft_picks.csv",low_memory=False))
     z,audit=build(pd.read_csv(EXP/"expanded_join.csv",low_memory=False),summary,trades,picks,s)
     pred=pd.concat([predict(z,y) for y in range(2018,2026)],ignore_index=True)
     prior=pred[pred.actual.notna()&pred.season.ge(2023)]
@@ -217,12 +227,13 @@ def main():
         new=predict(mod,y).reset_index(drop=True);ref=pred[pred.season.eq(y)].reset_index(drop=True)
         if not np.allclose(new[MODELS],ref[MODELS]):raise ValueError("Current outcomes influence predictors")
     result=base.clean(dict(experiment="FI-DRAFT-004",status="EXPLORATORY_DEVELOPMENT_REPLAY",
-        source_run=49856068945,source_artifact=17027615967,receipts=receipts,trade_source=trade_diag,coverage=audit,
+        source_run=49856068945,source_artifact=17027615967,receipts=receipts,trade_source=trade_diag,draft_source=draft_diag,coverage=audit,
         baseline_replicated=True,outcome_invariance_passed=True,metrics=metrics(pred),targets=targets(pred),
         limits=["Historical trade event dates and NFL draft-day records; retrospective revised source, no actual publication timestamp.",
           "Trade dates strictly after prior regular season and before ADP window starts; June 1 conservative draft-data gate.",
           "Role context prior last recorded team plus consistent dated net trade chain is a proxy, not actual preseason roster; free agency and cuts not captured.",
           "Departed and incoming opportunity based on prior-year recorded position, not guaranteed available workload. NFL draft competition is draft-day team only.",
+          "Draft records with unrecognized teams or conflicting year/pick keys excluded; rookie/competition coverage may be incomplete.",
           "Rookies confirmed by same-year draft ID and position; undrafted/no-history candidates use market, no college or depth chart features.",
           "Reused 2018–25 development years, shared historical market baseline, no prospective ESPN draft comparison or statistical superiority claims.",
           "Missing final outcomes remain unknown; all errors conditional on recorded points."]))
