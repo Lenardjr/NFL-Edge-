@@ -92,6 +92,9 @@ jobs:
       - name: Run player correlation research
         if: always()
         run: python fantasy_intelligence/correlation_replay.py
+      - name: Run unified correlated lineup replay
+        if: always()
+        run: python fantasy_intelligence/unified_lineup_replay.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
