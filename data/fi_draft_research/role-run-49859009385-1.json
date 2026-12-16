@@ -1,0 +1,4687 @@
+{
+  "experiment": "FI-DRAFT-004",
+  "status": "EXPLORATORY_DEVELOPMENT_REPLAY",
+  "source_run": 49856068945,
+  "source_artifact": 17027615967,
+  "receipts": {
+    "trades.csv": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/trades/trades.csv",
+      "resolved_url": "https://release-assets.githubusercontent.com/github-production-release-asset/452908115/72e08336-6cd4-4cd2-a7d2-a6f16eb38884?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-16T18%3A24%3A42Z&rscd=attachment%3B+filename%3Dtrades.csv&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-16T17%3A24%3A30Z&ske=2026-12-16T18%3A24%3A42Z&sks=b&skv=2018-11-09&sig=4cBZXxvtVFPxZtSDFO7B7umS0JbJ9GofbydNn3cINXo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzQ0MjI3OSwibmJmIjoxNzk3NDQxOTc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nA7cZ8Gnj2sd8puOj7IEhue5buoh-WFhmWh2S2Nw-EY&response-content-disposition=attachment%3B%20filename%3Dtrades.csv&response-content-type=application%2Foctet-stream",
+      "started_at": "2026-12-16T17:26:18.176281+00:00",
+      "received_at": "2026-12-16T17:26:19.314394+00:00",
+      "sha256": "cb9169eaa155036158ca6e9522ededaea0ee9fee95198f4fde15dc1ae7a33afe",
+      "bytes": 287456
+    },
+    "draft_picks.csv": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/draft_picks/draft_picks.csv",
+      "resolved_url": "https://release-assets.githubusercontent.com/github-production-release-asset/452908115/5542a090-ab5c-4150-b5da-c0191775dd6a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-16T18%3A24%3A35Z&rscd=attachment%3B+filename%3Ddraft_picks.csv&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-16T17%3A24%3A21Z&ske=2026-12-16T18%3A24%3A35Z&sks=b&skv=2018-11-09&sig=mT4H06wzWgq3yHGjhOmpIr12lspkRPwWjdtLH6x5woI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzQ0MjI3OSwibmJmIjoxNzk3NDQxOTc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nA7cZ8Gnj2sd8puOj7IEhue5buoh-WFhmWh2S2Nw-EY&response-content-disposition=attachment%3B%20filename%3Ddraft_picks.csv&response-content-type=application%2Foctet-stream",
+      "started_at": "2026-12-16T17:26:19.314636+00:00",
+      "received_at": "2026-12-16T17:26:20.087548+00:00",
+      "sha256": "30367b7241b0d96b3ef4b596ac0f959693bc80e4cef3d65e143f56882aa2037d",
+      "bytes": 1663090
+    }
+  },
+  "trade_source": {
+    "player_trade_rows": 3941,
+    "valid_dates": 3941,
+    "mapped_usable": 3923
+  },
+  "draft_source": {
+    "skill_pick_rows": 798,
+    "unknown_team_rows": 0,
+    "unknown_team_codes": [],
+    "ambiguous_pick_rows": 0
+  },
+  "coverage": [
+    {
+      "dated_player_trade_rows": 130,
+      "mapped_dated_trade_rows": 130,
+      "consistent_net_moves": 4,
+      "blocked_chains": 1,
+      "prior_player_context": 555,
+      "draft_pick_rows": 77,
+      "season": 2016,
+      "cutoff": "2016-09-01",
+      "previous_season_end": "2016-01-03",
+      "adp_rows": 163,
+      "context_rows": 141,
+      "own_trade_adp": 3,
+      "trade_exposed_adp": 7,
+      "drafted_rookies": 10,
+      "drafted_rookie_scored": 10
+    },
+    {
+      "dated_player_trade_rows": 207,
+      "mapped_dated_trade_rows": 206,
+      "consistent_net_moves": 14,
+      "blocked_chains": 0,
+      "prior_player_context": 557,
+      "draft_pick_rows": 83,
+      "season": 2017,
+      "cutoff": "2017-09-03",
+      "previous_season_end": "2017-01-01",
+      "adp_rows": 163,
+      "context_rows": 138,
+      "own_trade_adp": 2,
+      "trade_exposed_adp": 27,
+      "drafted_rookies": 16,
+      "drafted_rookie_scored": 16
+    },
+    {
+      "dated_player_trade_rows": 231,
+      "mapped_dated_trade_rows": 229,
+      "consistent_net_moves": 15,
+      "blocked_chains": 1,
+      "prior_player_context": 552,
+      "draft_pick_rows": 83,
+      "season": 2018,
+      "cutoff": "2018-09-01",
+      "previous_season_end": "2017-12-31",
+      "adp_rows": 168,
+      "context_rows": 144,
+      "own_trade_adp": 4,
+      "trade_exposed_adp": 31,
+      "drafted_rookies": 13,
+      "drafted_rookie_scored": 13
+    },
+    {
+      "dated_player_trade_rows": 243,
+      "mapped_dated_trade_rows": 241,
+      "consistent_net_moves": 12,
+      "blocked_chains": 1,
+      "prior_player_context": 576,
+      "draft_pick_rows": 80,
+      "season": 2019,
+      "cutoff": "2019-09-02",
+      "previous_season_end": "2018-12-30",
+      "adp_rows": 170,
+      "context_rows": 141,
+      "own_trade_adp": 5,
+      "trade_exposed_adp": 21,
+      "drafted_rookies": 15,
+      "drafted_rookie_scored": 15
+    },
+    {
+      "dated_player_trade_rows": 155,
+      "mapped_dated_trade_rows": 155,
+      "consistent_net_moves": 10,
+      "blocked_chains": 0,
+      "prior_player_context": 572,
+      "draft_pick_rows": 78,
+      "season": 2020,
+      "cutoff": "2020-08-30",
+      "previous_season_end": "2019-12-29",
+      "adp_rows": 174,
+      "context_rows": 144,
+      "own_trade_adp": 6,
+      "trade_exposed_adp": 26,
+      "drafted_rookies": 19,
+      "drafted_rookie_scored": 19
+    },
+    {
+      "dated_player_trade_rows": 165,
+      "mapped_dated_trade_rows": 164,
+      "consistent_net_moves": 13,
+      "blocked_chains": 0,
+      "prior_player_context": 602,
+      "draft_pick_rows": 75,
+      "season": 2021,
+      "cutoff": "2021-08-31",
+      "previous_season_end": "2021-01-03",
+      "adp_rows": 183,
+      "context_rows": 154,
+      "own_trade_adp": 5,
+      "trade_exposed_adp": 22,
+      "drafted_rookies": 21,
+      "drafted_rookie_scored": 21
+    },
+    {
+      "dated_player_trade_rows": 126,
+      "mapped_dated_trade_rows": 126,
+      "consistent_net_moves": 19,
+      "blocked_chains": 1,
+      "prior_player_context": 632,
+      "draft_pick_rows": 79,
+      "season": 2022,
+      "cutoff": "2022-09-03",
+      "previous_season_end": "2022-01-09",
+      "adp_rows": 146,
+      "context_rows": 124,
+      "own_trade_adp": 7,
+      "trade_exposed_adp": 28,
+      "drafted_rookies": 15,
+      "drafted_rookie_scored": 15
+    },
+    {
+      "dated_player_trade_rows": 37,
+      "mapped_dated_trade_rows": 37,
+      "consistent_net_moves": 13,
+      "blocked_chains": 2,
+      "prior_player_context": 606,
+      "draft_pick_rows": 80,
+      "season": 2023,
+      "cutoff": "2023-08-30",
+      "previous_season_end": "2023-01-08",
+      "adp_rows": 177,
+      "context_rows": 154,
+      "own_trade_adp": 6,
+      "trade_exposed_adp": 30,
+      "drafted_rookies": 17,
+      "drafted_rookie_scored": 17
+    },
+    {
+      "dated_player_trade_rows": 116,
+      "mapped_dated_trade_rows": 116,
+      "consistent_net_moves": 17,
+      "blocked_chains": 0,
+      "prior_player_context": 578,
+      "draft_pick_rows": 77,
+      "season": 2024,
+      "cutoff": "2024-08-31",
+      "previous_season_end": "2024-01-07",
+      "adp_rows": 178,
+      "context_rows": 151,
+      "own_trade_adp": 7,
+      "trade_exposed_adp": 39,
+      "drafted_rookies": 23,
+      "drafted_rookie_scored": 23
+    },
+    {
+      "dated_player_trade_rows": 158,
+      "mapped_dated_trade_rows": 158,
+      "consistent_net_moves": 15,
+      "blocked_chains": 1,
+      "prior_player_context": 589,
+      "draft_pick_rows": 86,
+      "season": 2025,
+      "cutoff": "2025-08-25",
+      "previous_season_end": "2025-01-05",
+      "adp_rows": 206,
+      "context_rows": 167,
+      "own_trade_adp": 8,
+      "trade_exposed_adp": 36,
+      "drafted_rookies": 31,
+      "drafted_rookie_scored": 31
+    }
+  ],
+  "baseline_replicated": true,
+  "outcome_invariance_passed": true,
+  "metrics": [
+    {
+      "span": "all_2018_25",
+      "cohort": "all_recorded",
+      "model": "market",
+      "n": 1342,
+      "mae": 58.36480232314024,
+      "rmse": 73.7305755075894,
+      "bias": -0.4045082255727591
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "all_recorded",
+      "model": "blend",
+      "n": 1342,
+      "mae": 58.05382579629334,
+      "rmse": 73.5225217713207,
+      "bias": 2.265825985794227
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "all_recorded",
+      "model": "ridge_history",
+      "n": 1342,
+      "mae": 58.04687710438046,
+      "rmse": 73.63758779012252,
+      "bias": -0.11731622808163907
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "all_recorded",
+      "model": "role_trades",
+      "n": 1342,
+      "mae": 58.3602186806406,
+      "rmse": 73.80635888836032,
+      "bias": -0.5550226303865143
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "all_recorded",
+      "model": "role_draft",
+      "n": 1342,
+      "mae": 58.24061490402872,
+      "rmse": 73.95725137554528,
+      "bias": -0.1344113842396637
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "all_recorded",
+      "model": "role_all",
+      "n": 1342,
+      "mae": 58.53662279321465,
+      "rmse": 74.06225858904249,
+      "bias": -0.4794145178169519
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "all_recorded",
+      "model": "rookie_capital",
+      "n": 1342,
+      "mae": 58.12585631931951,
+      "rmse": 73.72243506445662,
+      "bias": 0.1992398736282051
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "all_recorded",
+      "model": "combined",
+      "n": 1342,
+      "mae": 58.61560200815369,
+      "rmse": 74.14661990674436,
+      "bias": -0.16285841610710733
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "prior_role",
+      "model": "market",
+      "n": 1168,
+      "mae": 58.70927819221693,
+      "rmse": 74.38198037751867,
+      "bias": -1.294190249577406
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "prior_role",
+      "model": "blend",
+      "n": 1168,
+      "mae": 58.34925070698522,
+      "rmse": 74.14325255524157,
+      "bias": 1.7766745752313293
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "prior_role",
+      "model": "ridge_history",
+      "n": 1168,
+      "mae": 58.34180538020698,
+      "rmse": 74.27469079220737,
+      "bias": -0.9620290667990741
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "prior_role",
+      "model": "role_trades",
+      "n": 1168,
+      "mae": 58.70182626662915,
+      "rmse": 74.46691241464934,
+      "bias": -1.4649417310911474
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "prior_role",
+      "model": "role_draft",
+      "n": 1168,
+      "mae": 58.56440480411789,
+      "rmse": 74.63872331946719,
+      "bias": -0.9816709328642009
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "prior_role",
+      "model": "role_all",
+      "n": 1168,
+      "mae": 58.904509758987345,
+      "rmse": 74.75826130624081,
+      "bias": -1.3780700812038595
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "prior_role",
+      "model": "rookie_capital",
+      "n": 1168,
+      "mae": 58.34180538020698,
+      "rmse": 74.27469079220737,
+      "bias": -0.9620290667990741
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "prior_role",
+      "model": "combined",
+      "n": 1168,
+      "mae": 58.904509758987345,
+      "rmse": 74.75826130624081,
+      "bias": -1.3780700812038595
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "trade_exposed",
+      "model": "market",
+      "n": 231,
+      "mae": 58.59042699682331,
+      "rmse": 73.61091508455527,
+      "bias": 0.38852441249133096
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "trade_exposed",
+      "model": "blend",
+      "n": 231,
+      "mae": 60.49880313203319,
+      "rmse": 76.93965007168862,
+      "bias": 1.726333785558973
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "trade_exposed",
+      "model": "ridge_history",
+      "n": 231,
+      "mae": 58.52135673022404,
+      "rmse": 73.95731678551643,
+      "bias": 0.3083151559665429
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "trade_exposed",
+      "model": "role_trades",
+      "n": 231,
+      "mae": 61.02521617823347,
+      "rmse": 75.78784527085911,
+      "bias": -2.9357189461052604
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "trade_exposed",
+      "model": "role_draft",
+      "n": 231,
+      "mae": 58.366237745057084,
+      "rmse": 73.82120608997695,
+      "bias": -0.21871741893832553
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "trade_exposed",
+      "model": "role_all",
+      "n": 231,
+      "mae": 60.92124319982506,
+      "rmse": 75.47052074548446,
+      "bias": -2.5081541999360786
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "trade_exposed",
+      "model": "rookie_capital",
+      "n": 231,
+      "mae": 58.52135673022404,
+      "rmse": 73.95731678551643,
+      "bias": 0.3083151559665429
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "trade_exposed",
+      "model": "combined",
+      "n": 231,
+      "mae": 60.92124319982506,
+      "rmse": 75.47052074548446,
+      "bias": -2.5081541999360786
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "own_trade",
+      "model": "market",
+      "n": 48,
+      "mae": 66.47215047868293,
+      "rmse": 83.99419924041523,
+      "bias": 5.241426609309322
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "own_trade",
+      "model": "blend",
+      "n": 48,
+      "mae": 65.00142279810866,
+      "rmse": 82.00196505711305,
+      "bias": 7.753543915315326
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "own_trade",
+      "model": "ridge_history",
+      "n": 48,
+      "mae": 65.78880461876749,
+      "rmse": 83.31444335809256,
+      "bias": 4.384096385608244
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "own_trade",
+      "model": "role_trades",
+      "n": 48,
+      "mae": 73.04920595313538,
+      "rmse": 86.87226151051354,
+      "bias": 9.440739179987723
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "own_trade",
+      "model": "role_draft",
+      "n": 48,
+      "mae": 65.22776349176569,
+      "rmse": 82.44685555713065,
+      "bias": 3.4092716366438403
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "own_trade",
+      "model": "role_all",
+      "n": 48,
+      "mae": 72.198661615888,
+      "rmse": 85.13929512667123,
+      "bias": 9.808741221799567
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "own_trade",
+      "model": "rookie_capital",
+      "n": 48,
+      "mae": 65.78880461876749,
+      "rmse": 83.31444335809256,
+      "bias": 4.384096385608244
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "own_trade",
+      "model": "combined",
+      "n": 48,
+      "mae": 72.198661615888,
+      "rmse": 85.13929512667123,
+      "bias": 9.808741221799567
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "drafted_rookie",
+      "model": "market",
+      "n": 154,
+      "mae": 56.34438270546898,
+      "rmse": 69.5884063720075,
+      "bias": 2.610751338650694
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "drafted_rookie",
+      "model": "blend",
+      "n": 154,
+      "mae": 56.34438270546898,
+      "rmse": 69.5884063720075,
+      "bias": 2.610751338650694
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "drafted_rookie",
+      "model": "ridge_history",
+      "n": 154,
+      "mae": 56.34438270546898,
+      "rmse": 69.5884063720075,
+      "bias": 2.610751338650694
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "drafted_rookie",
+      "model": "role_trades",
+      "n": 154,
+      "mae": 56.34438270546898,
+      "rmse": 69.5884063720075,
+      "bias": 2.610751338650694
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "drafted_rookie",
+      "model": "role_draft",
+      "n": 154,
+      "mae": 56.34438270546898,
+      "rmse": 69.5884063720075,
+      "bias": 2.610751338650694
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "drafted_rookie",
+      "model": "role_all",
+      "n": 154,
+      "mae": 56.34438270546898,
+      "rmse": 69.5884063720075,
+      "bias": 2.610751338650694
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "drafted_rookie",
+      "model": "rookie_capital",
+      "n": 154,
+      "mae": 57.03263014993785,
+      "rmse": 70.36690880475398,
+      "bias": 5.369311653550759
+    },
+    {
+      "span": "all_2018_25",
+      "cohort": "drafted_rookie",
+      "model": "combined",
+      "n": 154,
+      "mae": 57.03263014993785,
+      "rmse": 70.36690880475398,
+      "bias": 5.369311653550759
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "all_recorded",
+      "model": "market",
+      "n": 798,
+      "mae": 58.65264299995631,
+      "rmse": 74.74163104960078,
+      "bias": -3.3089041936855685
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "all_recorded",
+      "model": "blend",
+      "n": 798,
+      "mae": 58.28980785749393,
+      "rmse": 74.19201134919264,
+      "bias": -0.44737592946787746
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "all_recorded",
+      "model": "ridge_history",
+      "n": 798,
+      "mae": 58.44794493752066,
+      "rmse": 74.71214350869141,
+      "bias": -2.9174515148125724
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "all_recorded",
+      "model": "role_trades",
+      "n": 798,
+      "mae": 59.137292169644624,
+      "rmse": 75.22989588551755,
+      "bias": -3.642990662554143
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "all_recorded",
+      "model": "role_draft",
+      "n": 798,
+      "mae": 58.80512083461045,
+      "rmse": 75.1886969796741,
+      "bias": -2.9614606524361116
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "all_recorded",
+      "model": "role_all",
+      "n": 798,
+      "mae": 59.44834322583759,
+      "rmse": 75.596545712626,
+      "bias": -3.5672054388599426
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "all_recorded",
+      "model": "rookie_capital",
+      "n": 798,
+      "mae": 58.49374304275258,
+      "rmse": 74.77805131550906,
+      "bias": -2.3814512796909364
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "all_recorded",
+      "model": "combined",
+      "n": 798,
+      "mae": 59.49414133106952,
+      "rmse": 75.66168313329248,
+      "bias": -3.031205203738305
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "prior_role",
+      "model": "market",
+      "n": 700,
+      "mae": 58.84135880495638,
+      "rmse": 75.33505902681021,
+      "bias": -4.349511977530434
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "prior_role",
+      "model": "blend",
+      "n": 700,
+      "mae": 58.423181594374824,
+      "rmse": 74.71028200473054,
+      "bias": -1.0828246081478248
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "prior_role",
+      "model": "ridge_history",
+      "n": 700,
+      "mae": 58.604356441134,
+      "rmse": 75.2994420619743,
+      "bias": -3.899609350969492
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "prior_role",
+      "model": "role_trades",
+      "n": 700,
+      "mae": 59.390212285755325,
+      "rmse": 75.88482997771484,
+      "bias": -4.7267239793948805
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "prior_role",
+      "model": "role_draft",
+      "n": 700,
+      "mae": 59.01153696381637,
+      "rmse": 75.8382670417771,
+      "bias": -3.949779767860326
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "prior_role",
+      "model": "role_all",
+      "n": 700,
+      "mae": 59.744810489815315,
+      "rmse": 76.29908241849948,
+      "bias": -4.640328824383493
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "prior_role",
+      "model": "rookie_capital",
+      "n": 700,
+      "mae": 58.604356441134,
+      "rmse": 75.2994420619743,
+      "bias": -3.899609350969492
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "prior_role",
+      "model": "combined",
+      "n": 700,
+      "mae": 59.744810489815315,
+      "rmse": 76.29908241849948,
+      "bias": -4.640328824383493
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "trade_exposed",
+      "model": "market",
+      "n": 127,
+      "mae": 57.224505423886704,
+      "rmse": 71.53329107873031,
+      "bias": -3.940743785379212
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "trade_exposed",
+      "model": "blend",
+      "n": 127,
+      "mae": 57.79214627442928,
+      "rmse": 73.41841752924633,
+      "bias": -0.4488944532076411
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "trade_exposed",
+      "model": "ridge_history",
+      "n": 127,
+      "mae": 56.81795658416794,
+      "rmse": 71.00709135450784,
+      "bias": -2.412616182302238
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "trade_exposed",
+      "model": "role_trades",
+      "n": 127,
+      "mae": 61.96378177904542,
+      "rmse": 75.42969733458432,
+      "bias": -8.088756445988137
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "trade_exposed",
+      "model": "role_draft",
+      "n": 127,
+      "mae": 56.67157588042794,
+      "rmse": 70.77233457268244,
+      "bias": -3.5568083217708457
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "trade_exposed",
+      "model": "role_all",
+      "n": 127,
+      "mae": 61.821206050170524,
+      "rmse": 74.83478799335366,
+      "bias": -7.631247183854735
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "trade_exposed",
+      "model": "rookie_capital",
+      "n": 127,
+      "mae": 56.81795658416794,
+      "rmse": 71.00709135450784,
+      "bias": -2.412616182302238
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "trade_exposed",
+      "model": "combined",
+      "n": 127,
+      "mae": 61.821206050170524,
+      "rmse": 74.83478799335366,
+      "bias": -7.631247183854735
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "own_trade",
+      "model": "market",
+      "n": 27,
+      "mae": 67.9988086555248,
+      "rmse": 83.42933796617903,
+      "bias": -5.303863717216733
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "own_trade",
+      "model": "blend",
+      "n": 27,
+      "mae": 65.65336575090285,
+      "rmse": 79.8814070535171,
+      "bias": -3.148870010134777
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "own_trade",
+      "model": "ridge_history",
+      "n": 27,
+      "mae": 68.11026645770363,
+      "rmse": 82.3958155668774,
+      "bias": -5.862112119483009
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "own_trade",
+      "model": "role_trades",
+      "n": 27,
+      "mae": 80.13627661088466,
+      "rmse": 94.13998331747277,
+      "bias": -4.2527125855904675
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "own_trade",
+      "model": "role_draft",
+      "n": 27,
+      "mae": 66.74537227350422,
+      "rmse": 80.35070920680984,
+      "bias": -7.638411822407723
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "own_trade",
+      "model": "role_all",
+      "n": 27,
+      "mae": 77.86018395334852,
+      "rmse": 90.5658655195901,
+      "bias": -3.9238407147977363
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "own_trade",
+      "model": "rookie_capital",
+      "n": 27,
+      "mae": 68.11026645770363,
+      "rmse": 82.3958155668774,
+      "bias": -5.862112119483009
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "own_trade",
+      "model": "combined",
+      "n": 27,
+      "mae": 77.86018395334852,
+      "rmse": 90.5658655195901,
+      "bias": -3.9238407147977363
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "drafted_rookie",
+      "model": "market",
+      "n": 83,
+      "mae": 58.38288654161276,
+      "rmse": 71.69729989651846,
+      "bias": 1.441804308215893
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "drafted_rookie",
+      "model": "blend",
+      "n": 83,
+      "mae": 58.38288654161276,
+      "rmse": 71.69729989651846,
+      "bias": 1.441804308215893
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "drafted_rookie",
+      "model": "ridge_history",
+      "n": 83,
+      "mae": 58.38288654161276,
+      "rmse": 71.69729989651846,
+      "bias": 1.441804308215893
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "drafted_rookie",
+      "model": "role_trades",
+      "n": 83,
+      "mae": 58.38288654161276,
+      "rmse": 71.69729989651846,
+      "bias": 1.441804308215893
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "drafted_rookie",
+      "model": "role_draft",
+      "n": 83,
+      "mae": 58.38288654161276,
+      "rmse": 71.69729989651846,
+      "bias": 1.441804308215893
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "drafted_rookie",
+      "model": "role_all",
+      "n": 83,
+      "mae": 58.38288654161276,
+      "rmse": 71.69729989651846,
+      "bias": 1.441804308215893
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "drafted_rookie",
+      "model": "rookie_capital",
+      "n": 83,
+      "mae": 58.82321049311971,
+      "rmse": 72.35488884465686,
+      "bias": 6.59515596637331
+    },
+    {
+      "span": "early_2018_22",
+      "cohort": "drafted_rookie",
+      "model": "combined",
+      "n": 83,
+      "mae": 58.82321049311971,
+      "rmse": 72.35488884465686,
+      "bias": 6.59515596637331
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "all_recorded",
+      "model": "market",
+      "n": 544,
+      "mae": 57.94256544795783,
+      "rmse": 72.2218408063015,
+      "bias": 3.8559843894162515
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "all_recorded",
+      "model": "blend",
+      "n": 544,
+      "mae": 57.707660934458644,
+      "rmse": 72.52925894488861,
+      "bias": 6.245853795314738
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "all_recorded",
+      "model": "ridge_history",
+      "n": 544,
+      "mae": 57.45854598150203,
+      "rmse": 72.03231118524305,
+      "bias": 3.990235166792047
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "all_recorded",
+      "model": "role_trades",
+      "n": 544,
+      "mae": 57.22032043757954,
+      "rmse": 71.66701216667802,
+      "bias": 3.974754005035852
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "all_recorded",
+      "model": "role_draft",
+      "n": 544,
+      "mae": 57.41253451321213,
+      "rmse": 72.11279014224799,
+      "bias": 4.012620446680862
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "all_recorded",
+      "model": "role_all",
+      "n": 544,
+      "mae": 57.19920936447732,
+      "rmse": 71.75225772980852,
+      "bias": 4.050102311213023
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "all_recorded",
+      "model": "rookie_capital",
+      "n": 544,
+      "mae": 57.58619895663645,
+      "rmse": 72.14599807244777,
+      "bias": 3.9848860875044454
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "all_recorded",
+      "model": "combined",
+      "n": 544,
+      "mae": 57.32686233961174,
+      "rmse": 71.86638764058489,
+      "bias": 4.04475323192542
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "prior_role",
+      "model": "market",
+      "n": 468,
+      "mae": 58.51172172017073,
+      "rmse": 72.93319292134491,
+      "bias": 3.2757354118907984
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "prior_role",
+      "model": "blend",
+      "n": 468,
+      "mae": 58.23867031986399,
+      "rmse": 73.28694355159314,
+      "bias": 6.0537032683198095
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "prior_role",
+      "model": "ridge_history",
+      "n": 468,
+      "mae": 57.949100801897316,
+      "rmse": 72.71499360707304,
+      "bias": 3.4317875975583907
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "prior_role",
+      "model": "role_trades",
+      "n": 468,
+      "mae": 57.672189058534435,
+      "rmse": 72.2942081580347,
+      "bias": 3.4137924009870875
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "prior_role",
+      "model": "role_draft",
+      "n": 468,
+      "mae": 57.89561738576547,
+      "rmse": 72.80765624924318,
+      "bias": 3.4578080938394042
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "prior_role",
+      "model": "role_all",
+      "n": 468,
+      "mae": 57.64764969150962,
+      "rmse": 72.39242905933837,
+      "bias": 3.5013767568853353
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "prior_role",
+      "model": "rookie_capital",
+      "n": 468,
+      "mae": 57.949100801897316,
+      "rmse": 72.71499360707304,
+      "bias": 3.4317875975583907
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "prior_role",
+      "model": "combined",
+      "n": 468,
+      "mae": 57.64764969150962,
+      "rmse": 72.39242905933837,
+      "bias": 3.5013767568853353
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "trade_exposed",
+      "model": "market",
+      "n": 104,
+      "mae": 60.25842737915935,
+      "rmse": 76.07109815127605,
+      "bias": 5.675226923352475
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "trade_exposed",
+      "model": "blend",
+      "n": 104,
+      "mae": 63.80404756391491,
+      "rmse": 81.03236656584592,
+      "bias": 4.38262211559128
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "trade_exposed",
+      "model": "ridge_history",
+      "n": 104,
+      "mae": 60.60147037011947,
+      "rmse": 77.40765436451416,
+      "bias": 3.6309909248139935
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "trade_exposed",
+      "model": "role_trades",
+      "n": 104,
+      "mae": 59.87908318493427,
+      "rmse": 76.22291681036982,
+      "bias": 3.3569326162517155
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "trade_exposed",
+      "model": "role_draft",
+      "n": 104,
+      "mae": 60.43568059897919,
+      "rmse": 77.38160397761985,
+      "bias": 3.857605125866772
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "trade_exposed",
+      "model": "role_all",
+      "n": 104,
+      "mae": 59.822250103730156,
+      "rmse": 76.23965926912132,
+      "bias": 3.7479305015799724
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "trade_exposed",
+      "model": "rookie_capital",
+      "n": 104,
+      "mae": 60.60147037011947,
+      "rmse": 77.40765436451416,
+      "bias": 3.6309909248139935
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "trade_exposed",
+      "model": "combined",
+      "n": 104,
+      "mae": 59.822250103730156,
+      "rmse": 76.23965926912132,
+      "bias": 3.7479305015799724
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "own_trade",
+      "model": "market",
+      "n": 21,
+      "mae": 64.50930425131484,
+      "rmse": 84.71491536352366,
+      "bias": 18.799657029128536
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "own_trade",
+      "model": "blend",
+      "n": 21,
+      "mae": 64.16321043023044,
+      "rmse": 84.6503764534711,
+      "bias": 21.77093324803688
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "own_trade",
+      "model": "ridge_history",
+      "n": 21,
+      "mae": 62.80406796870674,
+      "rmse": 84.48085983288348,
+      "bias": 17.557793035011287
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "own_trade",
+      "model": "role_trades",
+      "n": 21,
+      "mae": 63.93725796460061,
+      "rmse": 76.52040716426134,
+      "bias": 27.046605735731116
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "own_trade",
+      "model": "role_draft",
+      "n": 21,
+      "mae": 63.27655220095899,
+      "rmse": 85.06603790148485,
+      "bias": 17.61343608399585
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "own_trade",
+      "model": "role_all",
+      "n": 21,
+      "mae": 64.91956146772445,
+      "rmse": 77.60670922657808,
+      "bias": 27.46491799742467
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "own_trade",
+      "model": "rookie_capital",
+      "n": 21,
+      "mae": 62.80406796870674,
+      "rmse": 84.48085983288348,
+      "bias": 17.557793035011287
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "own_trade",
+      "model": "combined",
+      "n": 21,
+      "mae": 64.91956146772445,
+      "rmse": 77.60670922657808,
+      "bias": 27.46491799742467
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "drafted_rookie",
+      "model": "market",
+      "n": 71,
+      "mae": 53.961343009695256,
+      "rmse": 67.03902552544314,
+      "bias": 3.977266881271658
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "drafted_rookie",
+      "model": "blend",
+      "n": 71,
+      "mae": 53.961343009695256,
+      "rmse": 67.03902552544314,
+      "bias": 3.977266881271658
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "drafted_rookie",
+      "model": "ridge_history",
+      "n": 71,
+      "mae": 53.961343009695256,
+      "rmse": 67.03902552544314,
+      "bias": 3.977266881271658
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "drafted_rookie",
+      "model": "role_trades",
+      "n": 71,
+      "mae": 53.961343009695256,
+      "rmse": 67.03902552544314,
+      "bias": 3.977266881271658
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "drafted_rookie",
+      "model": "role_draft",
+      "n": 71,
+      "mae": 53.961343009695256,
+      "rmse": 67.03902552544314,
+      "bias": 3.977266881271658
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "drafted_rookie",
+      "model": "role_all",
+      "n": 71,
+      "mae": 53.961343009695256,
+      "rmse": 67.03902552544314,
+      "bias": 3.977266881271658
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "drafted_rookie",
+      "model": "rookie_capital",
+      "n": 71,
+      "mae": 54.939416509316786,
+      "rmse": 67.96925575006406,
+      "bias": 3.936282386448338
+    },
+    {
+      "span": "recent_2023_25",
+      "cohort": "drafted_rookie",
+      "model": "combined",
+      "n": 71,
+      "mae": 54.939416509316786,
+      "rmse": 67.96925575006406,
+      "bias": 3.936282386448338
+    },
+    {
+      "span": "2018",
+      "cohort": "all_recorded",
+      "model": "market",
+      "n": 159,
+      "mae": 61.296823140197674,
+      "rmse": 77.60164935363639,
+      "bias": -14.603110602369771
+    },
+    {
+      "span": "2018",
+      "cohort": "all_recorded",
+      "model": "blend",
+      "n": 159,
+      "mae": 61.155401303860266,
+      "rmse": 77.27406573223362,
+      "bias": -14.160956540217985
+    },
+    {
+      "span": "2018",
+      "cohort": "all_recorded",
+      "model": "ridge_history",
+      "n": 159,
+      "mae": 61.61034193633635,
+      "rmse": 78.49367251379032,
+      "bias": -17.05233846617705
+    },
+    {
+      "span": "2018",
+      "cohort": "all_recorded",
+      "model": "role_trades",
+      "n": 159,
+      "mae": 62.93009681997542,
+      "rmse": 79.2458107496389,
+      "bias": -19.406965235205472
+    },
+    {
+      "span": "2018",
+      "cohort": "all_recorded",
+      "model": "role_draft",
+      "n": 159,
+      "mae": 62.40133072692452,
+      "rmse": 78.8526899445056,
+      "bias": -17.542594221157103
+    },
+    {
+      "span": "2018",
+      "cohort": "all_recorded",
+      "model": "role_all",
+      "n": 159,
+      "mae": 63.71061905110249,
+      "rmse": 79.44408854926832,
+      "bias": -19.516612987123125
+    },
+    {
+      "span": "2018",
+      "cohort": "all_recorded",
+      "model": "rookie_capital",
+      "n": 159,
+      "mae": 61.44304029281186,
+      "rmse": 78.22667180644876,
+      "bias": -16.432107161238307
+    },
+    {
+      "span": "2018",
+      "cohort": "all_recorded",
+      "model": "combined",
+      "n": 159,
+      "mae": 63.543317407577995,
+      "rmse": 79.1802927667969,
+      "bias": -18.896381682184376
+    },
+    {
+      "span": "2018",
+      "cohort": "prior_role",
+      "model": "market",
+      "n": 142,
+      "mae": 61.20965420491802,
+      "rmse": 77.75797294840947,
+      "bias": -15.209225236116446
+    },
+    {
+      "span": "2018",
+      "cohort": "prior_role",
+      "model": "blend",
+      "n": 142,
+      "mae": 61.051301585357116,
+      "rmse": 77.39181953665897,
+      "bias": -14.71413723694649
+    },
+    {
+      "span": "2018",
+      "cohort": "prior_role",
+      "model": "ridge_history",
+      "n": 142,
+      "mae": 61.56070694143949,
+      "rmse": 78.75412785183109,
+      "bias": -17.951670520238682
+    },
+    {
+      "span": "2018",
+      "cohort": "prior_role",
+      "model": "role_trades",
+      "n": 142,
+      "mae": 63.038460649176194,
+      "rmse": 79.59307857920342,
+      "bias": -20.588189226404307
+    },
+    {
+      "span": "2018",
+      "cohort": "prior_role",
+      "model": "role_draft",
+      "n": 142,
+      "mae": 62.44639157315442,
+      "rmse": 79.15469435351316,
+      "bias": -18.500618865603666
+    },
+    {
+      "span": "2018",
+      "cohort": "prior_role",
+      "model": "role_all",
+      "n": 142,
+      "mae": 63.91242568262129,
+      "rmse": 79.81409487407055,
+      "bias": -20.710963821861398
+    },
+    {
+      "span": "2018",
+      "cohort": "prior_role",
+      "model": "rookie_capital",
+      "n": 142,
+      "mae": 61.56070694143949,
+      "rmse": 78.75412785183109,
+      "bias": -17.951670520238682
+    },
+    {
+      "span": "2018",
+      "cohort": "prior_role",
+      "model": "combined",
+      "n": 142,
+      "mae": 63.91242568262129,
+      "rmse": 79.81409487407055,
+      "bias": -20.710963821861398
+    },
+    {
+      "span": "2018",
+      "cohort": "trade_exposed",
+      "model": "market",
+      "n": 31,
+      "mae": 62.29989742751467,
+      "rmse": 79.53430345178325,
+      "bias": -6.86880334940358
+    },
+    {
+      "span": "2018",
+      "cohort": "trade_exposed",
+      "model": "blend",
+      "n": 31,
+      "mae": 62.0272094712288,
+      "rmse": 84.58262525717984,
+      "bias": -5.7604835604397815
+    },
+    {
+      "span": "2018",
+      "cohort": "trade_exposed",
+      "model": "ridge_history",
+      "n": 31,
+      "mae": 60.92928517919672,
+      "rmse": 79.19723628933649,
+      "bias": -7.932063683822326
+    },
+    {
+      "span": "2018",
+      "cohort": "trade_exposed",
+      "model": "role_trades",
+      "n": 31,
+      "mae": 67.85324657111347,
+      "rmse": 83.18124184791601,
+      "bias": -21.014806814237293
+    },
+    {
+      "span": "2018",
+      "cohort": "trade_exposed",
+      "model": "role_draft",
+      "n": 31,
+      "mae": 59.672601542532895,
+      "rmse": 77.06493200544557,
+      "bias": -12.348283780125405
+    },
+    {
+      "span": "2018",
+      "cohort": "trade_exposed",
+      "model": "role_all",
+      "n": 31,
+      "mae": 66.65426323543853,
+      "rmse": 80.44526460074982,
+      "bias": -22.593331602360173
+    },
+    {
+      "span": "2018",
+      "cohort": "trade_exposed",
+      "model": "rookie_capital",
+      "n": 31,
+      "mae": 60.92928517919672,
+      "rmse": 79.19723628933649,
+      "bias": -7.932063683822326
+    },
+    {
+      "span": "2018",
+      "cohort": "trade_exposed",
+      "model": "combined",
+      "n": 31,
+      "mae": 66.65426323543853,
+      "rmse": 80.44526460074982,
+      "bias": -22.593331602360173
+    },
+    {
+      "span": "2018",
+      "cohort": "own_trade",
+      "model": "market",
+      "n": 4,
+      "mae": 101.32586550063503,
+      "rmse": 116.48376566409443,
+      "bias": 47.840912723827955
+    },
+    {
+      "span": "2018",
+      "cohort": "own_trade",
+      "model": "blend",
+      "n": 4,
+      "mae": 97.08103975047626,
+      "rmse": 117.64869410543828,
+      "bias": 59.740450167870954
+    },
+    {
+      "span": "2018",
+      "cohort": "own_trade",
+      "model": "ridge_history",
+      "n": 4,
+      "mae": 100.58504859697743,
+      "rmse": 116.32505210113347,
+      "bias": 48.685567939178476
+    },
+    {
+      "span": "2018",
+      "cohort": "own_trade",
+      "model": "role_trades",
+      "n": 4,
+      "mae": 118.77960594448649,
+      "rmse": 130.23243758859397,
+      "bias": 38.41676266287618
+    },
+    {
+      "span": "2018",
+      "cohort": "own_trade",
+      "model": "role_draft",
+      "n": 4,
+      "mae": 92.585863580869,
+      "rmse": 104.38759823484293,
+      "bias": 40.15483664547479
+    },
+    {
+      "span": "2018",
+      "cohort": "own_trade",
+      "model": "role_all",
+      "n": 4,
+      "mae": 107.40705277241699,
+      "rmse": 116.03896261502334,
+      "bias": 32.86926403907384
+    },
+    {
+      "span": "2018",
+      "cohort": "own_trade",
+      "model": "rookie_capital",
+      "n": 4,
+      "mae": 100.58504859697743,
+      "rmse": 116.32505210113347,
+      "bias": 48.685567939178476
+    },
+    {
+      "span": "2018",
+      "cohort": "own_trade",
+      "model": "combined",
+      "n": 4,
+      "mae": 107.40705277241699,
+      "rmse": 116.03896261502334,
+      "bias": 32.86926403907384
+    },
+    {
+      "span": "2018",
+      "cohort": "drafted_rookie",
+      "model": "market",
+      "n": 13,
+      "mae": 60.379953943486434,
+      "rmse": 77.16378944894805,
+      "bias": -12.981819402165742
+    },
+    {
+      "span": "2018",
+      "cohort": "drafted_rookie",
+      "model": "blend",
+      "n": 13,
+      "mae": 60.379953943486434,
+      "rmse": 77.16378944894805,
+      "bias": -12.981819402165742
+    },
+    {
+      "span": "2018",
+      "cohort": "drafted_rookie",
+      "model": "ridge_history",
+      "n": 13,
+      "mae": 60.379953943486434,
+      "rmse": 77.16378944894805,
+      "bias": -12.981819402165742
+    },
+    {
+      "span": "2018",
+      "cohort": "drafted_rookie",
+      "model": "role_trades",
+      "n": 13,
+      "mae": 60.379953943486434,
+      "rmse": 77.16378944894805,
+      "bias": -12.981819402165742
+    },
+    {
+      "span": "2018",
+      "cohort": "drafted_rookie",
+      "model": "role_draft",
+      "n": 13,
+      "mae": 60.379953943486434,
+      "rmse": 77.16378944894805,
+      "bias": -12.981819402165742
+    },
+    {
+      "span": "2018",
+      "cohort": "drafted_rookie",
+      "model": "role_all",
+      "n": 13,
+      "mae": 60.379953943486434,
+      "rmse": 77.16378944894805,
+      "bias": -12.981819402165742
+    },
+    {
+      "span": "2018",
+      "cohort": "drafted_rookie",
+      "model": "rookie_capital",
+      "n": 13,
+      "mae": 58.33372614961008,
+      "rmse": 73.77303490292083,
+      "bias": -5.395913441761055
+    },
+    {
+      "span": "2018",
+      "cohort": "drafted_rookie",
+      "model": "combined",
+      "n": 13,
+      "mae": 58.33372614961008,
+      "rmse": 73.77303490292083,
+      "bias": -5.395913441761055
+    },
+    {
+      "span": "2019",
+      "cohort": "all_recorded",
+      "model": "market",
+      "n": 158,
+      "mae": 58.59877718526776,
+      "rmse": 75.01940705954738,
+      "bias": -6.881217338816258
+    },
+    {
+      "span": "2019",
+      "cohort": "all_recorded",
+      "model": "blend",
+      "n": 158,
+      "mae": 57.55346624623398,
+      "rmse": 74.42254965467964,
+      "bias": -2.240066278781409
+    },
+    {
+      "span": "2019",
+      "cohort": "all_recorded",
+      "model": "ridge_history",
+      "n": 158,
+      "mae": 57.42958482399895,
+      "rmse": 74.08188557422864,
+      "bias": -5.703056469198786
+    },
+    {
+      "span": "2019",
+      "cohort": "all_recorded",
+      "model": "role_trades",
+      "n": 158,
+      "mae": 57.77740805569957,
+      "rmse": 74.28813812729744,
+      "bias": -5.344077580951977
+    },
+    {
+      "span": "2019",
+      "cohort": "all_recorded",
+      "model": "role_draft",
+      "n": 158,
+      "mae": 57.28041920877856,
+      "rmse": 74.1594235131425,
+      "bias": -5.6141205578761335
+    },
+    {
+      "span": "2019",
+      "cohort": "all_recorded",
+      "model": "role_all",
+      "n": 158,
+      "mae": 57.74324194923733,
+      "rmse": 74.36763226630455,
+      "bias": -5.383124581356262
+    },
+    {
+      "span": "2019",
+      "cohort": "all_recorded",
+      "model": "rookie_capital",
+      "n": 158,
+      "mae": 57.20549791527788,
+      "rmse": 73.87341548391358,
+      "bias": -5.352353507609678
+    },
+    {
+      "span": "2019",
+      "cohort": "all_recorded",
+      "model": "combined",
+      "n": 158,
+      "mae": 57.51915504051625,
+      "rmse": 74.15996543905695,
+      "bias": -5.032421619767153
+    },
+    {
+      "span": "2019",
+      "cohort": "prior_role",
+      "model": "market",
+      "n": 139,
+      "mae": 59.34772034097904,
+      "rmse": 76.43900256364225,
+      "bias": -9.174830106693934
+    },
+    {
+      "span": "2019",
+      "cohort": "prior_role",
+      "model": "blend",
+      "n": 139,
+      "mae": 58.13663593745783,
+      "rmse": 75.75868068036277,
+      "bias": -3.8763878677902355
+    },
+    {
+      "span": "2019",
+      "cohort": "prior_role",
+      "model": "ridge_history",
+      "n": 139,
+      "mae": 58.00034628391082,
+      "rmse": 75.38109911129551,
+      "bias": -7.817261630063938
+    },
+    {
+      "span": "2019",
+      "cohort": "prior_role",
+      "model": "role_trades",
+      "n": 139,
+      "mae": 58.39571369836188,
+      "rmse": 75.61147244353975,
+      "bias": -7.409213685150295
+    },
+    {
+      "span": "2019",
+      "cohort": "prior_role",
+      "model": "role_draft",
+      "n": 139,
+      "mae": 57.830791124163916,
+      "rmse": 75.46771227220165,
+      "bias": -7.716169011438187
+    },
+    {
+      "span": "2019",
+      "cohort": "prior_role",
+      "model": "role_all",
+      "n": 139,
+      "mae": 58.35687740468538,
+      "rmse": 75.70024661000345,
+      "bias": -7.453598045322078
+    },
+    {
+      "span": "2019",
+      "cohort": "prior_role",
+      "model": "rookie_capital",
+      "n": 139,
+      "mae": 58.00034628391082,
+      "rmse": 75.38109911129551,
+      "bias": -7.817261630063938
+    },
+    {
+      "span": "2019",
+      "cohort": "prior_role",
+      "model": "combined",
+      "n": 139,
+      "mae": 58.35687740468538,
+      "rmse": 75.70024661000345,
+      "bias": -7.453598045322078
+    },
+    {
+      "span": "2019",
+      "cohort": "trade_exposed",
+      "model": "market",
+      "n": 21,
+      "mae": 48.467901272080695,
+      "rmse": 63.274305705480565,
+      "bias": -6.20220685221855
+    },
+    {
+      "span": "2019",
+      "cohort": "trade_exposed",
+      "model": "blend",
+      "n": 21,
+      "mae": 48.564146477286286,
+      "rmse": 67.43721981801814,
+      "bias": 1.6922287894075179
+    },
+    {
+      "span": "2019",
+      "cohort": "trade_exposed",
+      "model": "ridge_history",
+      "n": 21,
+      "mae": 47.56619841435157,
+      "rmse": 62.74290239208167,
+      "bias": -2.1238474077826015
+    },
+    {
+      "span": "2019",
+      "cohort": "trade_exposed",
+      "model": "role_trades",
+      "n": 21,
+      "mae": 50.89599133720209,
+      "rmse": 63.76912213001279,
+      "bias": -2.0739469866227926
+    },
+    {
+      "span": "2019",
+      "cohort": "trade_exposed",
+      "model": "role_draft",
+      "n": 21,
+      "mae": 47.476258494969066,
+      "rmse": 63.587799395657726,
+      "bias": -5.1206080514100805
+    },
+    {
+      "span": "2019",
+      "cohort": "trade_exposed",
+      "model": "role_all",
+      "n": 21,
+      "mae": 50.886091987773106,
+      "rmse": 64.1746628016585,
+      "bias": -3.470156165658718
+    },
+    {
+      "span": "2019",
+      "cohort": "trade_exposed",
+      "model": "rookie_capital",
+      "n": 21,
+      "mae": 47.56619841435157,
+      "rmse": 62.74290239208167,
+      "bias": -2.1238474077826015
+    },
+    {
+      "span": "2019",
+      "cohort": "trade_exposed",
+      "model": "combined",
+      "n": 21,
+      "mae": 50.886091987773106,
+      "rmse": 64.1746628016585,
+      "bias": -3.470156165658718
+    },
+    {
+      "span": "2019",
+      "cohort": "own_trade",
+      "model": "market",
+      "n": 5,
+      "mae": 30.320426999504853,
+      "rmse": 43.10464091078353,
+      "bias": 19.078076743871456
+    },
+    {
+      "span": "2019",
+      "cohort": "own_trade",
+      "model": "blend",
+      "n": 5,
+      "mae": 35.93444524962865,
+      "rmse": 47.9392723357948,
+      "bias": 25.165182557903595
+    },
+    {
+      "span": "2019",
+      "cohort": "own_trade",
+      "model": "ridge_history",
+      "n": 5,
+      "mae": 32.449740325199215,
+      "rmse": 45.647203236807954,
+      "bias": 20.90935911207958
+    },
+    {
+      "span": "2019",
+      "cohort": "own_trade",
+      "model": "role_trades",
+      "n": 5,
+      "mae": 48.474402620021046,
+      "rmse": 61.20695536387789,
+      "bias": 48.474402620021046
+    },
+    {
+      "span": "2019",
+      "cohort": "own_trade",
+      "model": "role_draft",
+      "n": 5,
+      "mae": 29.085611355890297,
+      "rmse": 46.01863598375724,
+      "bias": 17.55783282761607
+    },
+    {
+      "span": "2019",
+      "cohort": "own_trade",
+      "model": "role_all",
+      "n": 5,
+      "mae": 45.83195401742173,
+      "rmse": 60.866906918387265,
+      "bias": 45.83195401742173
+    },
+    {
+      "span": "2019",
+      "cohort": "own_trade",
+      "model": "rookie_capital",
+      "n": 5,
+      "mae": 32.449740325199215,
+      "rmse": 45.647203236807954,
+      "bias": 20.90935911207958
+    },
+    {
+      "span": "2019",
+      "cohort": "own_trade",
+      "model": "combined",
+      "n": 5,
+      "mae": 45.83195401742173,
+      "rmse": 60.866906918387265,
+      "bias": 45.83195401742173
+    },
+    {
+      "span": "2019",
+      "cohort": "drafted_rookie",
+      "model": "market",
+      "n": 15,
+      "mae": 58.80109867706337,
+      "rmse": 68.60848891053674,
+      "bias": 11.593949736542173
+    },
+    {
+      "span": "2019",
+      "cohort": "drafted_rookie",
+      "model": "blend",
+      "n": 15,
+      "mae": 58.80109867706337,
+      "rmse": 68.60848891053674,
+      "bias": 11.593949736542173
+    },
+    {
+      "span": "2019",
+      "cohort": "drafted_rookie",
+      "model": "ridge_history",
+      "n": 15,
+      "mae": 58.80109867706337,
+      "rmse": 68.60848891053674,
+      "bias": 11.593949736542173
+    },
+    {
+      "span": "2019",
+      "cohort": "drafted_rookie",
+      "model": "role_trades",
+      "n": 15,
+      "mae": 58.80109867706337,
+      "rmse": 68.60848891053674,
+      "bias": 11.593949736542173
+    },
+    {
+      "span": "2019",
+      "cohort": "drafted_rookie",
+      "model": "role_draft",
+      "n": 15,
+      "mae": 58.80109867706337,
+      "rmse": 68.60848891053674,
+      "bias": 11.593949736542173
+    },
+    {
+      "span": "2019",
+      "cohort": "drafted_rookie",
+      "model": "role_all",
+      "n": 15,
+      "mae": 58.80109867706337,
+      "rmse": 68.60848891053674,
+      "bias": 11.593949736542173
+    },
+    {
+      "span": "2019",
+      "cohort": "drafted_rookie",
+      "model": "rookie_capital",
+      "n": 15,
+      "mae": 56.44071657186813,
+      "rmse": 66.19842846719153,
+      "bias": 15.288020931947468
+    },
+    {
+      "span": "2019",
+      "cohort": "drafted_rookie",
+      "model": "combined",
+      "n": 15,
+      "mae": 56.44071657186813,
+      "rmse": 66.19842846719153,
+      "bias": 15.288020931947468
+    },
+    {
+      "span": "2020",
+      "cohort": "all_recorded",
+      "model": "market",
+      "n": 165,
+      "mae": 62.183248957255536,
+      "rmse": 77.55288934439206,
+      "bias": -1.3905490214955756
+    },
+    {
+      "span": "2020",
+      "cohort": "all_recorded",
+      "model": "blend",
+      "n": 165,
+      "mae": 62.48897001000838,
+      "rmse": 78.2488528414434,
+      "bias": 2.0434237656916903
+    },
+    {
+      "span": "2020",
+      "cohort": "all_recorded",
+      "model": "ridge_history",
+      "n": 165,
+      "mae": 62.70618995352923,
+      "rmse": 77.93855779893872,
+      "bias": 0.49935348130329793
+    },
+    {
+      "span": "2020",
+      "cohort": "all_recorded",
+      "model": "role_trades",
+      "n": 165,
+      "mae": 63.47245824227664,
+      "rmse": 78.57703204928181,
+      "bias": 1.260684590646629
+    },
+    {
+      "span": "2020",
+      "cohort": "all_recorded",
+      "model": "role_draft",
+      "n": 165,
+      "mae": 63.58779792910113,
+      "rmse": 79.32013605408886,
+      "bias": 0.15987458228397566
+    },
+    {
+      "span": "2020",
+      "cohort": "all_recorded",
+      "model": "role_all",
+      "n": 165,
+      "mae": 64.14168705698268,
+      "rmse": 79.84311941634401,
+      "bias": 1.0295342064606425
+    },
+    {
+      "span": "2020",
+      "cohort": "all_recorded",
+      "model": "rookie_capital",
+      "n": 165,
+      "mae": 62.84128779813143,
+      "rmse": 78.27667093965421,
+      "bias": 1.2812931747754193
+    },
+    {
+      "span": "2020",
+      "cohort": "all_recorded",
+      "model": "combined",
+      "n": 165,
+      "mae": 64.27678490158488,
+      "rmse": 80.17320088252038,
+      "bias": 1.8114738999327646
+    },
+    {
+      "span": "2020",
+      "cohort": "prior_role",
+      "model": "market",
+      "n": 143,
+      "mae": 62.7067673710518,
+      "rmse": 79.04927767272353,
+      "bias": -1.6640614653398296
+    },
+    {
+      "span": "2020",
+      "cohort": "prior_role",
+      "model": "blend",
+      "n": 143,
+      "mae": 63.05952243192045,
+      "rmse": 79.83672414449124,
+      "bias": 2.2982148275685543
+    },
+    {
+      "span": "2020",
+      "cohort": "prior_role",
+      "model": "ridge_history",
+      "n": 143,
+      "mae": 63.31016082829069,
+      "rmse": 79.48573655271375,
+      "bias": 0.516595268658873
+    },
+    {
+      "span": "2020",
+      "cohort": "prior_role",
+      "model": "role_trades",
+      "n": 143,
+      "mae": 64.19431654607615,
+      "rmse": 80.20777715393874,
+      "bias": 1.3950542409781013
+    },
+    {
+      "span": "2020",
+      "cohort": "prior_role",
+      "model": "role_draft",
+      "n": 143,
+      "mae": 64.3274008001044,
+      "rmse": 81.04734987228441,
+      "bias": 0.12488884671349863
+    },
+    {
+      "span": "2020",
+      "cohort": "prior_role",
+      "model": "role_all",
+      "n": 143,
+      "mae": 64.96650363996773,
+      "rmse": 81.63772883178996,
+      "bias": 1.1283422592250407
+    },
+    {
+      "span": "2020",
+      "cohort": "prior_role",
+      "model": "rookie_capital",
+      "n": 143,
+      "mae": 63.31016082829069,
+      "rmse": 79.48573655271375,
+      "bias": 0.516595268658873
+    },
+    {
+      "span": "2020",
+      "cohort": "prior_role",
+      "model": "combined",
+      "n": 143,
+      "mae": 64.96650363996773,
+      "rmse": 81.63772883178996,
+      "bias": 1.1283422592250407
+    },
+    {
+      "span": "2020",
+      "cohort": "trade_exposed",
+      "model": "market",
+      "n": 26,
+      "mae": 46.58262425503517,
+      "rmse": 60.71892071694402,
+      "bias": -1.8997572814135135
+    },
+    {
+      "span": "2020",
+      "cohort": "trade_exposed",
+      "model": "blend",
+      "n": 26,
+      "mae": 52.17778991645454,
+      "rmse": 63.33931985657879,
+      "bias": -0.4375102687524469
+    },
+    {
+      "span": "2020",
+      "cohort": "trade_exposed",
+      "model": "ridge_history",
+      "n": 26,
+      "mae": 49.55533536591717,
+      "rmse": 61.877238124775,
+      "bias": 0.7663263064064032
+    },
+    {
+      "span": "2020",
+      "cohort": "trade_exposed",
+      "model": "role_trades",
+      "n": 26,
+      "mae": 56.87114019919033,
+      "rmse": 69.05719956230236,
+      "bias": 4.748763196206416
+    },
+    {
+      "span": "2020",
+      "cohort": "trade_exposed",
+      "model": "role_draft",
+      "n": 26,
+      "mae": 50.52355649852371,
+      "rmse": 62.88339653741201,
+      "bias": 2.3188279427240537
+    },
+    {
+      "span": "2020",
+      "cohort": "trade_exposed",
+      "model": "role_all",
+      "n": 26,
+      "mae": 58.06648007083082,
+      "rmse": 70.33194699022151,
+      "bias": 7.736180563466709
+    },
+    {
+      "span": "2020",
+      "cohort": "trade_exposed",
+      "model": "rookie_capital",
+      "n": 26,
+      "mae": 49.55533536591717,
+      "rmse": 61.877238124775,
+      "bias": 0.7663263064064032
+    },
+    {
+      "span": "2020",
+      "cohort": "trade_exposed",
+      "model": "combined",
+      "n": 26,
+      "mae": 58.06648007083082,
+      "rmse": 70.33194699022151,
+      "bias": 7.736180563466709
+    },
+    {
+      "span": "2020",
+      "cohort": "own_trade",
+      "model": "market",
+      "n": 6,
+      "mae": 75.25018078749707,
+      "rmse": 93.26919301733744,
+      "bias": -47.47852411252463
+    },
+    {
+      "span": "2020",
+      "cohort": "own_trade",
+      "model": "blend",
+      "n": 6,
+      "mae": 75.0207605906228,
+      "rmse": 88.81898061732116,
+      "bias": -48.76441391772681
+    },
+    {
+      "span": "2020",
+      "cohort": "own_trade",
+      "model": "ridge_history",
+      "n": 6,
+      "mae": 77.66259156150586,
+      "rmse": 92.5691577783753,
+      "bias": -50.469024245646516
+    },
+    {
+      "span": "2020",
+      "cohort": "own_trade",
+      "model": "role_trades",
+      "n": 6,
+      "mae": 81.91660105441186,
+      "rmse": 98.62142092351833,
+      "bias": -41.721448847961476
+    },
+    {
+      "span": "2020",
+      "cohort": "own_trade",
+      "model": "role_draft",
+      "n": 6,
+      "mae": 78.48319997551401,
+      "rmse": 92.45135788279939,
+      "bias": -51.43724781027718
+    },
+    {
+      "span": "2020",
+      "cohort": "own_trade",
+      "model": "role_all",
+      "n": 6,
+      "mae": 82.36400894378627,
+      "rmse": 97.78361910685061,
+      "bias": -41.051562471346756
+    },
+    {
+      "span": "2020",
+      "cohort": "own_trade",
+      "model": "rookie_capital",
+      "n": 6,
+      "mae": 77.66259156150586,
+      "rmse": 92.5691577783753,
+      "bias": -50.469024245646516
+    },
+    {
+      "span": "2020",
+      "cohort": "own_trade",
+      "model": "combined",
+      "n": 6,
+      "mae": 82.36400894378627,
+      "rmse": 97.78361910685061,
+      "bias": -41.051562471346756
+    },
+    {
+      "span": "2020",
+      "cohort": "drafted_rookie",
+      "model": "market",
+      "n": 19,
+      "mae": 63.702208155726055,
+      "rmse": 70.92243315680703,
+      "bias": -0.719276280449607
+    },
+    {
+      "span": "2020",
+      "cohort": "drafted_rookie",
+      "model": "blend",
+      "n": 19,
+      "mae": 63.702208155726055,
+      "rmse": 70.92243315680703,
+      "bias": -0.719276280449607
+    },
+    {
+      "span": "2020",
+      "cohort": "drafted_rookie",
+      "model": "ridge_history",
+      "n": 19,
+      "mae": 63.702208155726055,
+      "rmse": 70.92243315680703,
+      "bias": -0.719276280449607
+    },
+    {
+      "span": "2020",
+      "cohort": "drafted_rookie",
+      "model": "role_trades",
+      "n": 19,
+      "mae": 63.702208155726055,
+      "rmse": 70.92243315680703,
+      "bias": -0.719276280449607
+    },
+    {
+      "span": "2020",
+      "cohort": "drafted_rookie",
+      "model": "role_draft",
+      "n": 19,
+      "mae": 63.702208155726055,
+      "rmse": 70.92243315680703,
+      "bias": -0.719276280449607
+    },
+    {
+      "span": "2020",
+      "cohort": "drafted_rookie",
+      "model": "role_all",
+      "n": 19,
+      "mae": 63.702208155726055,
+      "rmse": 70.92243315680703,
+      "bias": -0.719276280449607
+    },
+    {
+      "span": "2020",
+      "cohort": "drafted_rookie",
+      "model": "rookie_capital",
+      "n": 19,
+      "mae": 64.87542627990297,
+      "rmse": 74.08561140914104,
+      "bias": 6.071252636545126
+    },
+    {
+      "span": "2020",
+      "cohort": "drafted_rookie",
+      "model": "combined",
+      "n": 19,
+      "mae": 64.87542627990297,
+      "rmse": 74.08561140914104,
+      "bias": 6.071252636545126
+    },
+    {
+      "span": "2021",
+      "cohort": "all_recorded",
+      "model": "market",
+      "n": 175,
+      "mae": 55.80444252543474,
+      "rmse": 72.55787772181644,
+      "bias": 4.515137543915358
+    },
+    {
+      "span": "2021",
+      "cohort": "all_recorded",
+      "model": "blend",
+      "n": 175,
+      "mae": 55.98535158781232,
+      "rmse": 72.11930843021288,
+      "bias": 7.72406631942626
+    },
+    {
+      "span": "2021",
+      "cohort": "all_recorded",
+      "model": "ridge_history",
+      "n": 175,
+      "mae": 55.736945512821485,
+      "rmse": 72.64505692984228,
+      "bias": 5.097296792397806
+    },
+    {
+      "span": "2021",
+      "cohort": "all_recorded",
+      "model": "role_trades",
+      "n": 175,
+      "mae": 56.652297708511846,
+      "rmse": 73.6252485772904,
+      "bias": 4.545816107775858
+    },
+    {
+      "span": "2021",
+      "cohort": "all_recorded",
+      "model": "role_draft",
+      "n": 175,
+      "mae": 55.801925157862925,
+      "rmse": 72.91793045630104,
+      "bias": 5.314398081263028
+    },
+    {
+      "span": "2021",
+      "cohort": "all_recorded",
+      "model": "role_all",
+      "n": 175,
+      "mae": 56.64837332072728,
+      "rmse": 73.65251745901459,
+      "bias": 4.876398860047621
+    },
+    {
+      "span": "2021",
+      "cohort": "all_recorded",
+      "model": "rookie_capital",
+      "n": 175,
+      "mae": 56.15102528576812,
+      "rmse": 72.99543546123802,
+      "bias": 5.640609497538176
+    },
+    {
+      "span": "2021",
+      "cohort": "all_recorded",
+      "model": "combined",
+      "n": 175,
+      "mae": 57.062453093673916,
+      "rmse": 73.99812585387677,
+      "bias": 5.41971156518799
+    },
+    {
+      "span": "2021",
+      "cohort": "prior_role",
+      "model": "market",
+      "n": 152,
+      "mae": 54.444980011055435,
+      "rmse": 70.64085682731438,
+      "bias": 3.3025155075155985
+    },
+    {
+      "span": "2021",
+      "cohort": "prior_role",
+      "model": "blend",
+      "n": 152,
+      "mae": 54.65326347102961,
+      "rmse": 70.12188352061833,
+      "bias": 6.99700587405775
+    },
+    {
+      "span": "2021",
+      "cohort": "prior_role",
+      "model": "ridge_history",
+      "n": 152,
+      "mae": 54.367269634691496,
+      "rmse": 70.74393817016218,
+      "bias": 3.972764642281574
+    },
+    {
+      "span": "2021",
+      "cohort": "prior_role",
+      "model": "role_trades",
+      "n": 152,
+      "mae": 55.42112907051921,
+      "rmse": 71.90112869701734,
+      "bias": 3.3378362224865676
+    },
+    {
+      "span": "2021",
+      "cohort": "prior_role",
+      "model": "role_draft",
+      "n": 152,
+      "mae": 54.44208172602208,
+      "rmse": 71.06641527403045,
+      "bias": 4.22271678406719
+    },
+    {
+      "span": "2021",
+      "cohort": "prior_role",
+      "model": "role_all",
+      "n": 152,
+      "mae": 55.416610860898814,
+      "rmse": 71.93327538230952,
+      "bias": 3.7184413649047143
+    },
+    {
+      "span": "2021",
+      "cohort": "prior_role",
+      "model": "rookie_capital",
+      "n": 152,
+      "mae": 54.367269634691496,
+      "rmse": 70.74393817016218,
+      "bias": 3.972764642281574
+    },
+    {
+      "span": "2021",
+      "cohort": "prior_role",
+      "model": "combined",
+      "n": 152,
+      "mae": 55.416610860898814,
+      "rmse": 71.93327538230952,
+      "bias": 3.7184413649047143
+    },
+    {
+      "span": "2021",
+      "cohort": "trade_exposed",
+      "model": "market",
+      "n": 21,
+      "mae": 67.63955696361056,
+      "rmse": 79.49262703341464,
+      "bias": 15.673374574354035
+    },
+    {
+      "span": "2021",
+      "cohort": "trade_exposed",
+      "model": "blend",
+      "n": 21,
+      "mae": 71.32496023499505,
+      "rmse": 83.1628850181436,
+      "bias": 17.890745216479814
+    },
+    {
+      "span": "2021",
+      "cohort": "trade_exposed",
+      "model": "ridge_history",
+      "n": 21,
+      "mae": 66.87067283018169,
+      "rmse": 79.16484314263273,
+      "bias": 17.8629511928525
+    },
+    {
+      "span": "2021",
+      "cohort": "trade_exposed",
+      "model": "role_trades",
+      "n": 21,
+      "mae": 75.23703820998165,
+      "rmse": 88.08221073277117,
+      "bias": 11.367524918945156
+    },
+    {
+      "span": "2021",
+      "cohort": "trade_exposed",
+      "model": "role_draft",
+      "n": 21,
+      "mae": 66.46102223213299,
+      "rmse": 79.01729618092813,
+      "bias": 18.60372841797047
+    },
+    {
+      "span": "2021",
+      "cohort": "trade_exposed",
+      "model": "role_all",
+      "n": 21,
+      "mae": 74.46897927221262,
+      "rmse": 86.78900613559162,
+      "bias": 13.237039653923018
+    },
+    {
+      "span": "2021",
+      "cohort": "trade_exposed",
+      "model": "rookie_capital",
+      "n": 21,
+      "mae": 66.87067283018169,
+      "rmse": 79.16484314263273,
+      "bias": 17.8629511928525
+    },
+    {
+      "span": "2021",
+      "cohort": "trade_exposed",
+      "model": "combined",
+      "n": 21,
+      "mae": 74.46897927221262,
+      "rmse": 86.78900613559162,
+      "bias": 13.237039653923018
+    },
+    {
+      "span": "2021",
+      "cohort": "own_trade",
+      "model": "market",
+      "n": 5,
+      "mae": 54.058291882216224,
+      "rmse": 66.96703517191632,
+      "bias": 11.79508521479811
+    },
+    {
+      "span": "2021",
+      "cohort": "own_trade",
+      "model": "blend",
+      "n": 5,
+      "mae": 53.143531411662174,
+      "rmse": 62.49461650552203,
+      "bias": 4.805251411098581
+    },
+    {
+      "span": "2021",
+      "cohort": "own_trade",
+      "model": "ridge_history",
+      "n": 5,
+      "mae": 53.36738033627919,
+      "rmse": 64.00295946778223,
+      "bias": 7.097905597836439
+    },
+    {
+      "span": "2021",
+      "cohort": "own_trade",
+      "model": "role_trades",
+      "n": 5,
+      "mae": 93.17110741970036,
+      "rmse": 104.31496674585024,
+      "bias": -11.553172250482962
+    },
+    {
+      "span": "2021",
+      "cohort": "own_trade",
+      "model": "role_draft",
+      "n": 5,
+      "mae": 52.84864438981456,
+      "rmse": 63.931094128050646,
+      "bias": 8.154107286680276
+    },
+    {
+      "span": "2021",
+      "cohort": "own_trade",
+      "model": "role_all",
+      "n": 5,
+      "mae": 88.92748123694332,
+      "rmse": 99.72203306096586,
+      "bias": -6.595386433432978
+    },
+    {
+      "span": "2021",
+      "cohort": "own_trade",
+      "model": "rookie_capital",
+      "n": 5,
+      "mae": 53.36738033627919,
+      "rmse": 64.00295946778223,
+      "bias": 7.097905597836439
+    },
+    {
+      "span": "2021",
+      "cohort": "own_trade",
+      "model": "combined",
+      "n": 5,
+      "mae": 88.92748123694332,
+      "rmse": 99.72203306096586,
+      "bias": -6.595386433432978
+    },
+    {
+      "span": "2021",
+      "cohort": "drafted_rookie",
+      "model": "market",
+      "n": 21,
+      "mae": 62.81728390717167,
+      "rmse": 83.14880391353627,
+      "bias": 5.580437848703236
+    },
+    {
+      "span": "2021",
+      "cohort": "drafted_rookie",
+      "model": "blend",
+      "n": 21,
+      "mae": 62.81728390717167,
+      "rmse": 83.14880391353627,
+      "bias": 5.580437848703236
+    },
+    {
+      "span": "2021",
+      "cohort": "drafted_rookie",
+      "model": "ridge_history",
+      "n": 21,
+      "mae": 62.81728390717167,
+      "rmse": 83.14880391353627,
+      "bias": 5.580437848703236
+    },
+    {
+      "span": "2021",
+      "cohort": "drafted_rookie",
+      "model": "role_trades",
+      "n": 21,
+      "mae": 62.81728390717167,
+      "rmse": 83.14880391353627,
+      "bias": 5.580437848703236
+    },
+    {
+      "span": "2021",
+      "cohort": "drafted_rookie",
+      "model": "role_draft",
+      "n": 21,
+      "mae": 62.81728390717167,
+      "rmse": 83.14880391353627,
+      "bias": 5.580437848703236
+    },
+    {
+      "span": "2021",
+      "cohort": "drafted_rookie",
+      "model": "role_all",
+      "n": 21,
+      "mae": 62.81728390717167,
+      "rmse": 83.14880391353627,
+      "bias": 5.580437848703236
+    },
+    {
+      "span": "2021",
+      "cohort": "drafted_rookie",
+      "model": "rookie_capital",
+      "n": 21,
+      "mae": 66.26794868172699,
+      "rmse": 85.66777558811818,
+      "bias": 10.108043724872974
+    },
+    {
+      "span": "2021",
+      "cohort": "drafted_rookie",
+      "model": "combined",
+      "n": 21,
+      "mae": 66.26794868172699,
+      "rmse": 85.66777558811818,
+      "bias": 10.108043724872974
+    },
+    {
+      "span": "2022",
+      "cohort": "all_recorded",
+      "model": "market",
+      "n": 141,
+      "mae": 55.13470864895857,
+      "rmse": 70.33196960656035,
+      "bias": 1.474559553973481
+    },
+    {
+      "span": "2022",
+      "cohort": "all_recorded",
+      "model": "blend",
+      "n": 141,
+      "mae": 53.829741961296946,
+      "rmse": 67.76676456719072,
+      "bias": 3.9690783190640606
+    },
+    {
+      "span": "2022",
+      "cohort": "all_recorded",
+      "model": "ridge_history",
+      "n": 141,
+      "mae": 54.40464172337648,
+      "rmse": 69.53690146566754,
+      "bias": 2.197575647875644
+    },
+    {
+      "span": "2022",
+      "cohort": "all_recorded",
+      "model": "role_trades",
+      "n": 141,
+      "mae": 54.39528776762108,
+      "rmse": 69.36702926656372,
+      "bias": 0.1378326606553741
+    },
+    {
+      "span": "2022",
+      "cohort": "all_recorded",
+      "model": "role_draft",
+      "n": 141,
+      "mae": 54.58897194697464,
+      "rmse": 69.71047425168285,
+      "bias": 2.529496158627696
+    },
+    {
+      "span": "2022",
+      "cohort": "all_recorded",
+      "model": "role_all",
+      "n": 141,
+      "mae": 54.535557032511946,
+      "rmse": 69.54379918765345,
+      "bias": 0.5943422980304465
+    },
+    {
+      "span": "2022",
+      "cohort": "all_recorded",
+      "model": "rookie_capital",
+      "n": 141,
+      "mae": 54.43158127123729,
+      "rmse": 69.62577357084324,
+      "bias": 2.549352735735651
+    },
+    {
+      "span": "2022",
+      "cohort": "all_recorded",
+      "model": "combined",
+      "n": 141,
+      "mae": 54.56249658037276,
+      "rmse": 69.63266248927327,
+      "bias": 0.9461193858904533
+    },
+    {
+      "span": "2022",
+      "cohort": "prior_role",
+      "model": "market",
+      "n": 124,
+      "mae": 56.493084219630596,
+      "rmse": 72.3979942758228,
+      "bias": 1.0188017458783265
+    },
+    {
+      "span": "2022",
+      "cohort": "prior_role",
+      "model": "blend",
+      "n": 124,
+      "mae": 55.00921080866053,
+      "rmse": 69.5604144538327,
+      "bias": 3.8553109868280995
+    },
+    {
+      "span": "2022",
+      "cohort": "prior_role",
+      "model": "ridge_history",
+      "n": 124,
+      "mae": 55.66292747360579,
+      "rmse": 71.51935686411939,
+      "bias": 1.8409410139444957
+    },
+    {
+      "span": "2022",
+      "cohort": "prior_role",
+      "model": "role_trades",
+      "n": 124,
+      "mae": 55.652291120690364,
+      "rmse": 71.33153276137782,
+      "bias": -0.5011860924914553
+    },
+    {
+      "span": "2022",
+      "cohort": "prior_role",
+      "model": "role_draft",
+      "n": 124,
+      "mae": 55.87252877624564,
+      "rmse": 71.71123711959645,
+      "bias": 2.2183667560093308
+    },
+    {
+      "span": "2022",
+      "cohort": "prior_role",
+      "model": "role_all",
+      "n": 124,
+      "mae": 55.81179084931629,
+      "rmse": 71.52698280148722,
+      "bias": 0.01790954355600642
+    },
+    {
+      "span": "2022",
+      "cohort": "prior_role",
+      "model": "rookie_capital",
+      "n": 124,
+      "mae": 55.66292747360579,
+      "rmse": 71.51935686411939,
+      "bias": 1.8409410139444957
+    },
+    {
+      "span": "2022",
+      "cohort": "prior_role",
+      "model": "combined",
+      "n": 124,
+      "mae": 55.81179084931629,
+      "rmse": 71.52698280148722,
+      "bias": 0.01790954355600642
+    },
+    {
+      "span": "2022",
+      "cohort": "trade_exposed",
+      "model": "market",
+      "n": 28,
+      "mae": 60.24323267857954,
+      "rmse": 70.99550422495862,
+      "bias": -15.608656777133685
+    },
+    {
+      "span": "2022",
+      "cohort": "trade_exposed",
+      "model": "blend",
+      "n": 28,
+      "mae": 55.088046587810695,
+      "rmse": 64.844144477626,
+      "bias": -9.939349725707407
+    },
+    {
+      "span": "2022",
+      "cohort": "trade_exposed",
+      "model": "ridge_history",
+      "n": 28,
+      "mae": 58.409272499470866,
+      "rmse": 68.67869991516979,
+      "bias": -14.676926585961658
+    },
+    {
+      "span": "2022",
+      "cohort": "trade_exposed",
+      "model": "role_trades",
+      "n": 28,
+      "mae": 58.51808487730161,
+      "rmse": 69.63570129229758,
+      "bias": -24.80164418140264
+    },
+    {
+      "span": "2022",
+      "cohort": "trade_exposed",
+      "model": "role_draft",
+      "n": 28,
+      "mae": 58.61229017018109,
+      "rmse": 68.9607599992028,
+      "bias": -14.726889781771549
+    },
+    {
+      "span": "2022",
+      "cohort": "trade_exposed",
+      "model": "role_all",
+      "n": 28,
+      "mae": 58.67235820613426,
+      "rmse": 70.03577395130557,
+      "bias": -24.107870020716796
+    },
+    {
+      "span": "2022",
+      "cohort": "trade_exposed",
+      "model": "rookie_capital",
+      "n": 28,
+      "mae": 58.409272499470866,
+      "rmse": 68.67869991516979,
+      "bias": -14.676926585961658
+    },
+    {
+      "span": "2022",
+      "cohort": "trade_exposed",
+      "model": "combined",
+      "n": 28,
+      "mae": 58.67235820613426,
+      "rmse": 70.03577395130557,
+      "bias": -24.107870020716796
+    },
+    {
+      "span": "2022",
+      "cohort": "own_trade",
+      "model": "market",
+      "n": 7,
+      "mae": 79.60995608043449,
+      "rmse": 84.30435975442009,
+      "bias": -29.151805196909084
+    },
+    {
+      "span": "2022",
+      "cohort": "own_trade",
+      "model": "blend",
+      "n": 7,
+      "mae": 69.82889563175445,
+      "rmse": 74.23088958435453,
+      "bias": -25.892425326253253
+    },
+    {
+      "span": "2022",
+      "cohort": "own_trade",
+      "model": "ridge_history",
+      "n": 7,
+      "mae": 77.36797818480873,
+      "rmse": 81.82237441393264,
+      "bias": -27.177353865493746
+    },
+    {
+      "span": "2022",
+      "cohort": "own_trade",
+      "model": "role_trades",
+      "n": 7,
+      "mae": 69.83341259869454,
+      "rmse": 75.54044029709297,
+      "bias": -28.96682131748126
+    },
+    {
+      "span": "2022",
+      "cohort": "own_trade",
+      "model": "role_draft",
+      "n": 7,
+      "mae": 78.74444549707566,
+      "rmse": 83.17218140076707,
+      "bias": -26.684668499532318
+    },
+    {
+      "span": "2022",
+      "cohort": "own_trade",
+      "model": "role_all",
+      "n": 7,
+      "mae": 72.08793224517139,
+      "rmse": 77.44348204283466,
+      "bias": -26.75631693538536
+    },
+    {
+      "span": "2022",
+      "cohort": "own_trade",
+      "model": "rookie_capital",
+      "n": 7,
+      "mae": 77.36797818480873,
+      "rmse": 81.82237441393264,
+      "bias": -27.177353865493746
+    },
+    {
+      "span": "2022",
+      "cohort": "own_trade",
+      "model": "combined",
+      "n": 7,
+      "mae": 72.08793224517139,
+      "rmse": 77.44348204283466,
+      "bias": -26.75631693538536
+    },
+    {
+      "span": "2022",
+      "cohort": "drafted_rookie",
+      "model": "market",
+      "n": 15,
+      "mae": 43.287918968212395,
+      "rmse": 50.2603704304096,
+      "bias": 0.7334145511810533
+    },
+    {
+      "span": "2022",
+      "cohort": "drafted_rookie",
+      "model": "blend",
+      "n": 15,
+      "mae": 43.287918968212395,
+      "rmse": 50.2603704304096,
+      "bias": 0.7334145511810533
+    },
+    {
+      "span": "2022",
+      "cohort": "drafted_rookie",
+      "model": "ridge_history",
+      "n": 15,
+      "mae": 43.287918968212395,
+      "rmse": 50.2603704304096,
+      "bias": 0.7334145511810533
+    },
+    {
+      "span": "2022",
+      "cohort": "drafted_rookie",
+      "model": "role_trades",
+      "n": 15,
+      "mae": 43.287918968212395,
+      "rmse": 50.2603704304096,
+      "bias": 0.7334145511810533
+    },
+    {
+      "span": "2022",
+      "cohort": "drafted_rookie",
+      "model": "role_draft",
+      "n": 15,
+      "mae": 43.287918968212395,
+      "rmse": 50.2603704304096,
+      "bias": 0.7334145511810533
+    },
+    {
+      "span": "2022",
+      "cohort": "drafted_rookie",
+      "model": "role_all",
+      "n": 15,
+      "mae": 43.287918968212395,
+      "rmse": 50.2603704304096,
+      "bias": 0.7334145511810533
+    },
+    {
+      "span": "2022",
+      "cohort": "drafted_rookie",
+      "model": "rookie_capital",
+      "n": 15,
+      "mae": 43.541150718104035,
+      "rmse": 51.40390089079158,
+      "bias": 4.040119177065108
+    },
+    {
+      "span": "2022",
+      "cohort": "drafted_rookie",
+      "model": "combined",
+      "n": 15,
+      "mae": 43.541150718104035,
+      "rmse": 51.40390089079158,
+      "bias": 4.040119177065108
+    },
+    {
+      "span": "2023",
+      "cohort": "all_recorded",
+      "model": "market",
+      "n": 174,
+      "mae": 59.312243452449636,
+      "rmse": 74.35112860421965,
+      "bias": 5.8007354594408564
+    },
+    {
+      "span": "2023",
+      "cohort": "all_recorded",
+      "model": "blend",
+      "n": 174,
+      "mae": 58.34400864141622,
+      "rmse": 73.47522583566719,
+      "bias": 6.221436632458949
+    },
+    {
+      "span": "2023",
+      "cohort": "all_recorded",
+      "model": "ridge_history",
+      "n": 174,
+      "mae": 58.30876059145486,
+      "rmse": 73.54098463844717,
+      "bias": 4.945374864346957
+    },
+    {
+      "span": "2023",
+      "cohort": "all_recorded",
+      "model": "role_trades",
+      "n": 174,
+      "mae": 57.606942804887936,
+      "rmse": 71.81569496866192,
+      "bias": 4.80886616698795
+    },
+    {
+      "span": "2023",
+      "cohort": "all_recorded",
+      "model": "role_draft",
+      "n": 174,
+      "mae": 58.30853970123882,
+      "rmse": 73.63449885648143,
+      "bias": 4.888860838192303
+    },
+    {
+      "span": "2023",
+      "cohort": "all_recorded",
+      "model": "role_all",
+      "n": 174,
+      "mae": 57.60691004830439,
+      "rmse": 71.87714937112236,
+      "bias": 4.798712796798532
+    },
+    {
+      "span": "2023",
+      "cohort": "all_recorded",
+      "model": "rookie_capital",
+      "n": 174,
+      "mae": 58.450919778382605,
+      "rmse": 73.26981378127311,
+      "bias": 5.197598015063034
+    },
+    {
+      "span": "2023",
+      "cohort": "all_recorded",
+      "model": "combined",
+      "n": 174,
+      "mae": 57.74906923523213,
+      "rmse": 71.59967731539543,
+      "bias": 5.050935947514609
+    },
+    {
+      "span": "2023",
+      "cohort": "prior_role",
+      "model": "market",
+      "n": 154,
+      "mae": 60.171555626318145,
+      "rmse": 75.27784215990043,
+      "bias": 5.340597295970179
+    },
+    {
+      "span": "2023",
+      "cohort": "prior_role",
+      "model": "blend",
+      "n": 154,
+      "mae": 59.07757603463103,
+      "rmse": 74.29977271975622,
+      "bias": 5.815934984964647
+    },
+    {
+      "span": "2023",
+      "cohort": "prior_role",
+      "model": "ridge_history",
+      "n": 154,
+      "mae": 59.03775031584353,
+      "rmse": 74.37324364287467,
+      "bias": 4.3741509093056425
+    },
+    {
+      "span": "2023",
+      "cohort": "prior_role",
+      "model": "role_trades",
+      "n": 154,
+      "mae": 58.244787362189975,
+      "rmse": 72.44327334013201,
+      "bias": 4.219913809692221
+    },
+    {
+      "span": "2023",
+      "cohort": "prior_role",
+      "model": "role_draft",
+      "n": 154,
+      "mae": 59.037500738586445,
+      "rmse": 74.47771326273035,
+      "bias": 4.3102973992348
+    },
+    {
+      "span": "2023",
+      "cohort": "prior_role",
+      "model": "role_all",
+      "n": 154,
+      "mae": 58.244750351504685,
+      "rmse": 72.512104064214,
+      "bias": 4.208441819997679
+    },
+    {
+      "span": "2023",
+      "cohort": "prior_role",
+      "model": "rookie_capital",
+      "n": 154,
+      "mae": 59.03775031584353,
+      "rmse": 74.37324364287467,
+      "bias": 4.3741509093056425
+    },
+    {
+      "span": "2023",
+      "cohort": "prior_role",
+      "model": "combined",
+      "n": 154,
+      "mae": 58.244750351504685,
+      "rmse": 72.512104064214,
+      "bias": 4.208441819997679
+    },
+    {
+      "span": "2023",
+      "cohort": "trade_exposed",
+      "model": "market",
+      "n": 30,
+      "mae": 76.84246026410733,
+      "rmse": 97.51102034257464,
+      "bias": 18.838309248789663
+    },
+    {
+      "span": "2023",
+      "cohort": "trade_exposed",
+      "model": "blend",
+      "n": 30,
+      "mae": 79.37981911218613,
+      "rmse": 101.46000333151794,
+      "bias": 13.93056526992558
+    },
+    {
+      "span": "2023",
+      "cohort": "trade_exposed",
+      "model": "ridge_history",
+      "n": 30,
+      "mae": 76.36211124996946,
+      "rmse": 98.19996624382824,
+      "bias": 14.175737230849263
+    },
+    {
+      "span": "2023",
+      "cohort": "trade_exposed",
+      "model": "role_trades",
+      "n": 30,
+      "mae": 72.22375154224139,
+      "rmse": 91.0538875566086,
+      "bias": 14.02362533836116
+    },
+    {
+      "span": "2023",
+      "cohort": "trade_exposed",
+      "model": "role_draft",
+      "n": 30,
+      "mae": 76.1610139754985,
+      "rmse": 98.27694412000406,
+      "bias": 13.933284603468731
+    },
+    {
+      "span": "2023",
+      "cohort": "trade_exposed",
+      "model": "role_all",
+      "n": 30,
+      "mae": 72.04180597538287,
+      "rmse": 91.08134974512255,
+      "bias": 14.035104272951571
+    },
+    {
+      "span": "2023",
+      "cohort": "trade_exposed",
+      "model": "rookie_capital",
+      "n": 30,
+      "mae": 76.36211124996946,
+      "rmse": 98.19996624382824,
+      "bias": 14.175737230849263
+    },
+    {
+      "span": "2023",
+      "cohort": "trade_exposed",
+      "model": "combined",
+      "n": 30,
+      "mae": 72.04180597538287,
+      "rmse": 91.08134974512255,
+      "bias": 14.035104272951571
+    },
+    {
+      "span": "2023",
+      "cohort": "own_trade",
+      "model": "market",
+      "n": 6,
+      "mae": 77.6200994731294,
+      "rmse": 115.446769779852,
+      "bias": 25.04673134465359
+    },
+    {
+      "span": "2023",
+      "cohort": "own_trade",
+      "model": "blend",
+      "n": 6,
+      "mae": 72.27334372795694,
+      "rmse": 111.96986300441941,
+      "bias": 20.60171517515686
+    },
+    {
+      "span": "2023",
+      "cohort": "own_trade",
+      "model": "ridge_history",
+      "n": 6,
+      "mae": 73.87669077856276,
+      "rmse": 114.46614805505997,
+      "bias": 19.36939130825908
+    },
+    {
+      "span": "2023",
+      "cohort": "own_trade",
+      "model": "role_trades",
+      "n": 6,
+      "mae": 60.56970572899567,
+      "rmse": 84.72337999246653,
+      "bias": 26.575398467905632
+    },
+    {
+      "span": "2023",
+      "cohort": "own_trade",
+      "model": "role_draft",
+      "n": 6,
+      "mae": 74.68400369814593,
+      "rmse": 115.50377306050662,
+      "bias": 19.370386417814345
+    },
+    {
+      "span": "2023",
+      "cohort": "own_trade",
+      "model": "role_all",
+      "n": 6,
+      "mae": 61.266094452860045,
+      "rmse": 86.09866860248708,
+      "bias": 26.96906299658957
+    },
+    {
+      "span": "2023",
+      "cohort": "own_trade",
+      "model": "rookie_capital",
+      "n": 6,
+      "mae": 73.87669077856276,
+      "rmse": 114.46614805505997,
+      "bias": 19.36939130825908
+    },
+    {
+      "span": "2023",
+      "cohort": "own_trade",
+      "model": "combined",
+      "n": 6,
+      "mae": 61.266094452860045,
+      "rmse": 86.09866860248708,
+      "bias": 26.96906299658957
+    },
+    {
+      "span": "2023",
+      "cohort": "drafted_rookie",
+      "model": "market",
+      "n": 17,
+      "mae": 53.67539856364392,
+      "rmse": 67.27630263583512,
+      "bias": 4.072709772090465
+    },
+    {
+      "span": "2023",
+      "cohort": "drafted_rookie",
+      "model": "blend",
+      "n": 17,
+      "mae": 53.67539856364392,
+      "rmse": 67.27630263583512,
+      "bias": 4.072709772090465
+    },
+    {
+      "span": "2023",
+      "cohort": "drafted_rookie",
+      "model": "ridge_history",
+      "n": 17,
+      "mae": 53.67539856364392,
+      "rmse": 67.27630263583512,
+      "bias": 4.072709772090465
+    },
+    {
+      "span": "2023",
+      "cohort": "drafted_rookie",
+      "model": "role_trades",
+      "n": 17,
+      "mae": 53.67539856364392,
+      "rmse": 67.27630263583512,
+      "bias": 4.072709772090465
+    },
+    {
+      "span": "2023",
+      "cohort": "drafted_rookie",
+      "model": "role_draft",
+      "n": 17,
+      "mae": 53.67539856364392,
+      "rmse": 67.27630263583512,
+      "bias": 4.072709772090465
+    },
+    {
+      "span": "2023",
+      "cohort": "drafted_rookie",
+      "model": "role_all",
+      "n": 17,
+      "mae": 53.67539856364392,
+      "rmse": 67.27630263583512,
+      "bias": 4.072709772090465
+    },
+    {
+      "span": "2023",
+      "cohort": "drafted_rookie",
+      "model": "rookie_capital",
+      "n": 17,
+      "mae": 55.13043965337491,
+      "rmse": 64.1765186530566,
+      "bias": 6.654287902949142
+    },
+    {
+      "span": "2023",
+      "cohort": "drafted_rookie",
+      "model": "combined",
+      "n": 17,
+      "mae": 55.13043965337491,
+      "rmse": 64.1765186530566,
+      "bias": 6.654287902949142
+    },
+    {
+      "span": "2024",
+      "cohort": "all_recorded",
+      "model": "market",
+      "n": 173,
+      "mae": 60.158949736800736,
+      "rmse": 73.24517112636889,
+      "bias": -1.8372426181025578
+    },
+    {
+      "span": "2024",
+      "cohort": "all_recorded",
+      "model": "blend",
+      "n": 173,
+      "mae": 60.92482155077579,
+      "rmse": 73.90827985413573,
+      "bias": 1.2904401188919956
+    },
+    {
+      "span": "2024",
+      "cohort": "all_recorded",
+      "model": "ridge_history",
+      "n": 173,
+      "mae": 60.15844205824138,
+      "rmse": 73.27399840329421,
+      "bias": -0.8400213869996299
+    },
+    {
+      "span": "2024",
+      "cohort": "all_recorded",
+      "model": "role_trades",
+      "n": 173,
+      "mae": 59.95774651729291,
+      "rmse": 73.41431736106638,
+      "bias": -0.5537821513694011
+    },
+    {
+      "span": "2024",
+      "cohort": "all_recorded",
+      "model": "role_draft",
+      "n": 173,
+      "mae": 60.120942547391266,
+      "rmse": 73.41231563728513,
+      "bias": -0.7159979775366232
+    },
+    {
+      "span": "2024",
+      "cohort": "all_recorded",
+      "model": "role_all",
+      "n": 173,
+      "mae": 59.95794080614309,
+      "rmse": 73.56665533417768,
+      "bias": -0.35212651087637
+    },
+    {
+      "span": "2024",
+      "cohort": "all_recorded",
+      "model": "rookie_capital",
+      "n": 173,
+      "mae": 60.6993610024098,
+      "rmse": 73.90865260769885,
+      "bias": -1.0708323297126687
+    },
+    {
+      "span": "2024",
+      "cohort": "all_recorded",
+      "model": "combined",
+      "n": 173,
+      "mae": 60.49885975031152,
+      "rmse": 74.19880636059614,
+      "bias": -0.5829374535894092
+    },
+    {
+      "span": "2024",
+      "cohort": "prior_role",
+      "model": "market",
+      "n": 150,
+      "mae": 58.278778643821255,
+      "rmse": 71.27588436136048,
+      "bias": -1.144643026668217
+    },
+    {
+      "span": "2024",
+      "cohort": "prior_role",
+      "model": "blend",
+      "n": 150,
+      "mae": 59.162084135939146,
+      "rmse": 72.0610331751428,
+      "bias": 2.462617729998836
+    },
+    {
+      "span": "2024",
+      "cohort": "prior_role",
+      "model": "ridge_history",
+      "n": 150,
+      "mae": 58.27819312121613,
+      "rmse": 71.3100489526716,
+      "bias": 0.005485459870491999
+    },
+    {
+      "span": "2024",
+      "cohort": "prior_role",
+      "model": "role_trades",
+      "n": 150,
+      "mae": 58.0467242639889,
+      "rmse": 71.47630597940079,
+      "bias": 0.33561471163068946
+    },
+    {
+      "span": "2024",
+      "cohort": "prior_role",
+      "model": "role_draft",
+      "n": 150,
+      "mae": 58.234943685369,
+      "rmse": 71.47393472067705,
+      "bias": 0.14852579211782693
+    },
+    {
+      "span": "2024",
+      "cohort": "prior_role",
+      "model": "role_all",
+      "n": 150,
+      "mae": 58.0469483437961,
+      "rmse": 71.65672580708723,
+      "bias": 0.5681908836659835
+    },
+    {
+      "span": "2024",
+      "cohort": "prior_role",
+      "model": "rookie_capital",
+      "n": 150,
+      "mae": 58.27819312121613,
+      "rmse": 71.3100489526716,
+      "bias": 0.005485459870491999
+    },
+    {
+      "span": "2024",
+      "cohort": "prior_role",
+      "model": "combined",
+      "n": 150,
+      "mae": 58.0469483437961,
+      "rmse": 71.65672580708723,
+      "bias": 0.5681908836659835
+    },
+    {
+      "span": "2024",
+      "cohort": "trade_exposed",
+      "model": "market",
+      "n": 39,
+      "mae": 52.964033018191785,
+      "rmse": 61.7008713754635,
+      "bias": 0.8611839236015513
+    },
+    {
+      "span": "2024",
+      "cohort": "trade_exposed",
+      "model": "blend",
+      "n": 39,
+      "mae": 55.86739222903931,
+      "rmse": 64.75077148004,
+      "bias": 3.374605891419112
+    },
+    {
+      "span": "2024",
+      "cohort": "trade_exposed",
+      "model": "ridge_history",
+      "n": 39,
+      "mae": 53.0949962235963,
+      "rmse": 62.521105618621895,
+      "bias": 1.4669573002818779
+    },
+    {
+      "span": "2024",
+      "cohort": "trade_exposed",
+      "model": "role_trades",
+      "n": 39,
+      "mae": 53.11592454874393,
+      "rmse": 64.47194407770223,
+      "bias": 2.7791401395454556
+    },
+    {
+      "span": "2024",
+      "cohort": "trade_exposed",
+      "model": "role_draft",
+      "n": 39,
+      "mae": 52.87390335962068,
+      "rmse": 62.39241664600907,
+      "bias": 2.4070897572976637
+    },
+    {
+      "span": "2024",
+      "cohort": "trade_exposed",
+      "model": "role_all",
+      "n": 39,
+      "mae": 53.016552522842126,
+      "rmse": 64.36688467978426,
+      "bias": 3.893109698820589
+    },
+    {
+      "span": "2024",
+      "cohort": "trade_exposed",
+      "model": "rookie_capital",
+      "n": 39,
+      "mae": 53.0949962235963,
+      "rmse": 62.521105618621895,
+      "bias": 1.4669573002818779
+    },
+    {
+      "span": "2024",
+      "cohort": "trade_exposed",
+      "model": "combined",
+      "n": 39,
+      "mae": 53.016552522842126,
+      "rmse": 64.36688467978426,
+      "bias": 3.893109698820589
+    },
+    {
+      "span": "2024",
+      "cohort": "own_trade",
+      "model": "market",
+      "n": 7,
+      "mae": 72.61823012704315,
+      "rmse": 79.15785922524957,
+      "bias": 20.01822546258456
+    },
+    {
+      "span": "2024",
+      "cohort": "own_trade",
+      "model": "blend",
+      "n": 7,
+      "mae": 72.17534103432851,
+      "rmse": 80.01544855366025,
+      "bias": 30.416526239795562
+    },
+    {
+      "span": "2024",
+      "cohort": "own_trade",
+      "model": "ridge_history",
+      "n": 7,
+      "mae": 70.02128807568555,
+      "rmse": 78.77803714695516,
+      "bias": 22.976116002378042
+    },
+    {
+      "span": "2024",
+      "cohort": "own_trade",
+      "model": "role_trades",
+      "n": 7,
+      "mae": 76.96139545258976,
+      "rmse": 83.11112575608108,
+      "bias": 42.5297592483753
+    },
+    {
+      "span": "2024",
+      "cohort": "own_trade",
+      "model": "role_draft",
+      "n": 7,
+      "mae": 71.37937777417466,
+      "rmse": 79.53862476639252,
+      "bias": 24.10340826710584
+    },
+    {
+      "span": "2024",
+      "cohort": "own_trade",
+      "model": "role_all",
+      "n": 7,
+      "mae": 78.63107304828391,
+      "rmse": 84.34915780722912,
+      "bias": 44.088363101982864
+    },
+    {
+      "span": "2024",
+      "cohort": "own_trade",
+      "model": "rookie_capital",
+      "n": 7,
+      "mae": 70.02128807568555,
+      "rmse": 78.77803714695516,
+      "bias": 22.976116002378042
+    },
+    {
+      "span": "2024",
+      "cohort": "own_trade",
+      "model": "combined",
+      "n": 7,
+      "mae": 78.63107304828391,
+      "rmse": 84.34915780722912,
+      "bias": 44.088363101982864
+    },
+    {
+      "span": "2024",
+      "cohort": "drafted_rookie",
+      "model": "market",
+      "n": 23,
+      "mae": 72.42093512579741,
+      "rmse": 84.97625689418469,
+      "bias": -6.354196475283035
+    },
+    {
+      "span": "2024",
+      "cohort": "drafted_rookie",
+      "model": "blend",
+      "n": 23,
+      "mae": 72.42093512579741,
+      "rmse": 84.97625689418469,
+      "bias": -6.354196475283035
+    },
+    {
+      "span": "2024",
+      "cohort": "drafted_rookie",
+      "model": "ridge_history",
+      "n": 23,
+      "mae": 72.42093512579741,
+      "rmse": 84.97625689418469,
+      "bias": -6.354196475283035
+    },
+    {
+      "span": "2024",
+      "cohort": "drafted_rookie",
+      "model": "role_trades",
+      "n": 23,
+      "mae": 72.42093512579741,
+      "rmse": 84.97625689418469,
+      "bias": -6.354196475283035
+    },
+    {
+      "span": "2024",
+      "cohort": "drafted_rookie",
+      "model": "role_draft",
+      "n": 23,
+      "mae": 72.42093512579741,
+      "rmse": 84.97625689418469,
+      "bias": -6.354196475283035
+    },
+    {
+      "span": "2024",
+      "cohort": "drafted_rookie",
+      "model": "role_all",
+      "n": 23,
+      "mae": 72.42093512579741,
+      "rmse": 84.97625689418469,
+      "bias": -6.354196475283035
+    },
+    {
+      "span": "2024",
+      "cohort": "drafted_rookie",
+      "model": "rookie_capital",
+      "n": 23,
+      "mae": 76.4895863145426,
+      "rmse": 89.01444013156585,
+      "bias": -8.090296174820235
+    },
+    {
+      "span": "2024",
+      "cohort": "drafted_rookie",
+      "model": "combined",
+      "n": 23,
+      "mae": 76.4895863145426,
+      "rmse": 89.01444013156585,
+      "bias": -8.090296174820235
+    },
+    {
+      "span": "2025",
+      "cohort": "all_recorded",
+      "model": "market",
+      "n": 197,
+      "mae": 54.78643115987965,
+      "rmse": 69.35135459989105,
+      "bias": 7.137921374779059
+    },
+    {
+      "span": "2025",
+      "cohort": "all_recorded",
+      "model": "blend",
+      "n": 197,
+      "mae": 54.32038536271509,
+      "rmse": 70.43553503340924,
+      "bias": 10.619128680380937
+    },
+    {
+      "span": "2025",
+      "cohort": "all_recorded",
+      "model": "ridge_history",
+      "n": 197,
+      "mae": 54.33662027892484,
+      "rmse": 69.54299549900523,
+      "bias": 7.388408143601213
+    },
+    {
+      "span": "2025",
+      "cohort": "all_recorded",
+      "model": "role_trades",
+      "n": 197,
+      "mae": 54.474904175132465,
+      "rmse": 69.96213246158939,
+      "bias": 7.214861816601558
+    },
+    {
+      "span": "2025",
+      "cohort": "all_recorded",
+      "model": "role_draft",
+      "n": 197,
+      "mae": 54.242689372960164,
+      "rmse": 69.55780967333695,
+      "bias": 7.391225316054635
+    },
+    {
+      "span": "2025",
+      "cohort": "all_recorded",
+      "model": "role_all",
+      "n": 197,
+      "mae": 54.41646592085249,
+      "rmse": 70.00712940716096,
+      "bias": 7.254809731160164
+    },
+    {
+      "span": "2025",
+      "cohort": "all_recorded",
+      "model": "rookie_capital",
+      "n": 197,
+      "mae": 54.088541814998784,
+      "rmse": 69.53145945597352,
+      "bias": 7.353553147318487
+    },
+    {
+      "span": "2025",
+      "cohort": "all_recorded",
+      "model": "combined",
+      "n": 197,
+      "mae": 54.16838745692642,
+      "rmse": 69.99566985845632,
+      "bias": 7.219954734877438
+    },
+    {
+      "span": "2025",
+      "cohort": "prior_role",
+      "model": "market",
+      "n": 164,
+      "mae": 57.16615489032755,
+      "rmse": 72.19095185423888,
+      "bias": 5.3798087999129205
+    },
+    {
+      "span": "2025",
+      "cohort": "prior_role",
+      "model": "blend",
+      "n": 164,
+      "mae": 56.606331585196955,
+      "rmse": 73.44101990408653,
+      "bias": 9.561502941398105
+    },
+    {
+      "span": "2025",
+      "cohort": "prior_role",
+      "model": "ridge_history",
+      "n": 164,
+      "mae": 56.62583328332697,
+      "rmse": 72.41206664749352,
+      "bias": 5.680698394168802
+    },
+    {
+      "span": "2025",
+      "cohort": "prior_role",
+      "model": "role_trades",
+      "n": 164,
+      "mae": 56.79194259767391,
+      "rmse": 72.89543751084871,
+      "bias": 5.47223115990702
+    },
+    {
+      "span": "2025",
+      "cohort": "prior_role",
+      "model": "role_draft",
+      "n": 164,
+      "mae": 56.513001646284025,
+      "rmse": 72.42915645966349,
+      "bias": 5.684082436689071
+    },
+    {
+      "span": "2025",
+      "cohort": "prior_role",
+      "model": "role_all",
+      "n": 164,
+      "mae": 56.72174542637419,
+      "rmse": 72.94731192940736,
+      "bias": 5.520217374346324
+    },
+    {
+      "span": "2025",
+      "cohort": "prior_role",
+      "model": "rookie_capital",
+      "n": 164,
+      "mae": 56.62583328332697,
+      "rmse": 72.41206664749352,
+      "bias": 5.680698394168802
+    },
+    {
+      "span": "2025",
+      "cohort": "prior_role",
+      "model": "combined",
+      "n": 164,
+      "mae": 56.72174542637419,
+      "rmse": 72.94731192940736,
+      "bias": 5.520217374346324
+    },
+    {
+      "span": "2025",
+      "cohort": "trade_exposed",
+      "model": "market",
+      "n": 35,
+      "mae": 54.17158147999637,
+      "rmse": 69.30338458673747,
+      "bias": -0.2431957272997977
+    },
+    {
+      "span": "2025",
+      "cohort": "trade_exposed",
+      "model": "blend",
+      "n": 35,
+      "mae": 59.29708789568667,
+      "rmse": 77.56133401326531,
+      "bias": -2.6781110811891318
+    },
+    {
+      "span": "2025",
+      "cohort": "trade_exposed",
+      "model": "ridge_history",
+      "n": 35,
+      "mae": 55.456706522088204,
+      "rmse": 71.9957571897882,
+      "bias": -2.9960112987375873
+    },
+    {
+      "span": "2025",
+      "cohort": "trade_exposed",
+      "model": "role_trades",
+      "n": 35,
+      "mae": 56.83402993042598,
+      "rmse": 74.3351661382525,
+      "bias": -5.142120957226551
+    },
+    {
+      "span": "2025",
+      "cohort": "trade_exposed",
+      "model": "role_draft",
+      "n": 35,
+      "mae": 55.38280377153353,
+      "rmse": 71.94689490813656,
+      "bias": -3.1624030156721874
+    },
+    {
+      "span": "2025",
+      "cohort": "trade_exposed",
+      "model": "role_all",
+      "n": 35,
+      "mae": 56.93183666101733,
+      "rmse": 74.45869441613023,
+      "bias": -5.231418122235233
+    },
+    {
+      "span": "2025",
+      "cohort": "trade_exposed",
+      "model": "rookie_capital",
+      "n": 35,
+      "mae": 55.456706522088204,
+      "rmse": 71.9957571897882,
+      "bias": -2.9960112987375873
+    },
+    {
+      "span": "2025",
+      "cohort": "trade_exposed",
+      "model": "combined",
+      "n": 35,
+      "mae": 56.93183666101733,
+      "rmse": 74.45869441613023,
+      "bias": -5.231418122235233
+    },
+    {
+      "span": "2025",
+      "cohort": "own_trade",
+      "model": "market",
+      "n": 8,
+      "mae": 47.58089769369167,
+      "rmse": 57.96491172526766,
+      "bias": 13.048103913210724
+    },
+    {
+      "span": "2025",
+      "cohort": "own_trade",
+      "model": "blend",
+      "n": 8,
+      "mae": 51.069996178349705,
+      "rmse": 61.68326913548655,
+      "bias": 15.082952934908043
+    },
+    {
+      "span": "2025",
+      "cohort": "own_trade",
+      "model": "ridge_history",
+      "n": 8,
+      "mae": 48.18453326770826,
+      "rmse": 58.97084129010565,
+      "bias": 11.458061733629531
+    },
+    {
+      "span": "2025",
+      "cohort": "own_trade",
+      "model": "role_trades",
+      "n": 8,
+      "mae": 55.06680183931377,
+      "rmse": 62.79162532643385,
+      "bias": 13.852251863036553
+    },
+    {
+      "span": "2025",
+      "cohort": "own_trade",
+      "model": "role_draft",
+      "n": 8,
+      "mae": 47.63099120150507,
+      "rmse": 58.767941445584285,
+      "bias": 10.61699767341074
+    },
+    {
+      "span": "2025",
+      "cohort": "own_trade",
+      "model": "role_all",
+      "n": 8,
+      "mae": 55.662089095883246,
+      "rmse": 63.44040538795457,
+      "bias": 13.291294781562577
+    },
+    {
+      "span": "2025",
+      "cohort": "own_trade",
+      "model": "rookie_capital",
+      "n": 8,
+      "mae": 48.18453326770826,
+      "rmse": 58.97084129010565,
+      "bias": 11.458061733629531
+    },
+    {
+      "span": "2025",
+      "cohort": "own_trade",
+      "model": "combined",
+      "n": 8,
+      "mae": 55.662089095883246,
+      "rmse": 63.44040538795457,
+      "bias": 13.291294781562577
+    },
+    {
+      "span": "2025",
+      "cohort": "drafted_rookie",
+      "model": "market",
+      "n": 31,
+      "mae": 40.422324845583105,
+      "rmse": 49.53477251170562,
+      "bias": 11.590206496008374
+    },
+    {
+      "span": "2025",
+      "cohort": "drafted_rookie",
+      "model": "blend",
+      "n": 31,
+      "mae": 40.422324845583105,
+      "rmse": 49.53477251170562,
+      "bias": 11.590206496008374
+    },
+    {
+      "span": "2025",
+      "cohort": "drafted_rookie",
+      "model": "ridge_history",
+      "n": 31,
+      "mae": 40.422324845583105,
+      "rmse": 49.53477251170562,
+      "bias": 11.590206496008374
+    },
+    {
+      "span": "2025",
+      "cohort": "drafted_rookie",
+      "model": "role_trades",
+      "n": 31,
+      "mae": 40.422324845583105,
+      "rmse": 49.53477251170562,
+      "bias": 11.590206496008374
+    },
+    {
+      "span": "2025",
+      "cohort": "drafted_rookie",
+      "model": "role_draft",
+      "n": 31,
+      "mae": 40.422324845583105,
+      "rmse": 49.53477251170562,
+      "bias": 11.590206496008374
+    },
+    {
+      "span": "2025",
+      "cohort": "drafted_rookie",
+      "model": "role_all",
+      "n": 31,
+      "mae": 40.422324845583105,
+      "rmse": 49.53477251170562,
+      "bias": 11.590206496008374
+    },
+    {
+      "span": "2025",
+      "cohort": "drafted_rookie",
+      "model": "rookie_capital",
+      "n": 31,
+      "mae": 38.84582621998838,
+      "rmse": 49.431752773044124,
+      "bias": 11.368708616405229
+    },
+    {
+      "span": "2025",
+      "cohort": "drafted_rookie",
+      "model": "combined",
+      "n": 31,
+      "mae": 38.84582621998838,
+      "rmse": 49.431752773044124,
+      "bias": 11.368708616405229
+    }
+  ],
+  "targets": [
+    {
+      "season": 2018,
+      "model": "blend",
+      "n": 10,
+      "resolved": 9,
+      "positive": 7,
+      "mean_realized": 53.93363341708778,
+      "mean_adp": 27.120000000000005
+    },
+    {
+      "season": 2018,
+      "model": "ridge_history",
+      "n": 10,
+      "resolved": 10,
+      "positive": 7,
+      "mean_realized": 9.333789012907848,
+      "mean_adp": 89.03
+    },
+    {
+      "season": 2018,
+      "model": "role_trades",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": 3.5569629641076745,
+      "mean_adp": 98.43
+    },
+    {
+      "season": 2018,
+      "model": "role_draft",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": 2.3731839066984124,
+      "mean_adp": 95.92
+    },
+    {
+      "season": 2018,
+      "model": "role_all",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": 20.110596371973013,
+      "mean_adp": 95.15
+    },
+    {
+      "season": 2018,
+      "model": "rookie_capital",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 25.755222788317543,
+      "mean_adp": 74.24
+    },
+    {
+      "season": 2018,
+      "model": "combined",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": 24.500137991442948,
+      "mean_adp": 94.38000000000001
+    },
+    {
+      "season": 2019,
+      "model": "blend",
+      "n": 10,
+      "resolved": 10,
+      "positive": 8,
+      "mean_realized": 59.27491424347509,
+      "mean_adp": 26.55
+    },
+    {
+      "season": 2019,
+      "model": "ridge_history",
+      "n": 10,
+      "resolved": 10,
+      "positive": 7,
+      "mean_realized": 51.381623972714976,
+      "mean_adp": 57.02
+    },
+    {
+      "season": 2019,
+      "model": "role_trades",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 32.27635515829654,
+      "mean_adp": 86.84
+    },
+    {
+      "season": 2019,
+      "model": "role_draft",
+      "n": 10,
+      "resolved": 10,
+      "positive": 7,
+      "mean_realized": 37.60163050567104,
+      "mean_adp": 86.53999999999999
+    },
+    {
+      "season": 2019,
+      "model": "role_all",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 28.757560035621815,
+      "mean_adp": 82.28999999999999
+    },
+    {
+      "season": 2019,
+      "model": "rookie_capital",
+      "n": 10,
+      "resolved": 10,
+      "positive": 8,
+      "mean_realized": 36.59372968001795,
+      "mean_adp": 69.71000000000001
+    },
+    {
+      "season": 2019,
+      "model": "combined",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 24.941861281691907,
+      "mean_adp": 90.03
+    },
+    {
+      "season": 2020,
+      "model": "blend",
+      "n": 10,
+      "resolved": 10,
+      "positive": 4,
+      "mean_realized": -12.907749077167884,
+      "mean_adp": 46.25
+    },
+    {
+      "season": 2020,
+      "model": "ridge_history",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": 5.005134710416239,
+      "mean_adp": 57.65
+    },
+    {
+      "season": 2020,
+      "model": "role_trades",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -8.578998052123524,
+      "mean_adp": 76.74
+    },
+    {
+      "season": 2020,
+      "model": "role_draft",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": -25.926598714847234,
+      "mean_adp": 85.13000000000001
+    },
+    {
+      "season": 2020,
+      "model": "role_all",
+      "n": 10,
+      "resolved": 10,
+      "positive": 4,
+      "mean_realized": -45.26893889176456,
+      "mean_adp": 92.08000000000001
+    },
+    {
+      "season": 2020,
+      "model": "rookie_capital",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -3.147655152935644,
+      "mean_adp": 80.68
+    },
+    {
+      "season": 2020,
+      "model": "combined",
+      "n": 10,
+      "resolved": 10,
+      "positive": 3,
+      "mean_realized": -56.77466073216074,
+      "mean_adp": 77.08
+    },
+    {
+      "season": 2021,
+      "model": "blend",
+      "n": 10,
+      "resolved": 9,
+      "positive": 7,
+      "mean_realized": 43.51993966889275,
+      "mean_adp": 47.769999999999996
+    },
+    {
+      "season": 2021,
+      "model": "ridge_history",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 8.784654371886745,
+      "mean_adp": 45.54
+    },
+    {
+      "season": 2021,
+      "model": "role_trades",
+      "n": 10,
+      "resolved": 10,
+      "positive": 4,
+      "mean_realized": -7.222031679787031,
+      "mean_adp": 68.44
+    },
+    {
+      "season": 2021,
+      "model": "role_draft",
+      "n": 10,
+      "resolved": 10,
+      "positive": 7,
+      "mean_realized": 27.69738736304863,
+      "mean_adp": 43.440000000000005
+    },
+    {
+      "season": 2021,
+      "model": "role_all",
+      "n": 10,
+      "resolved": 10,
+      "positive": 3,
+      "mean_realized": -24.229944453708033,
+      "mean_adp": 81.10999999999999
+    },
+    {
+      "season": 2021,
+      "model": "rookie_capital",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 16.356492615640697,
+      "mean_adp": 71.52000000000001
+    },
+    {
+      "season": 2021,
+      "model": "combined",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -1.7409600455097518,
+      "mean_adp": 95.58000000000001
+    },
+    {
+      "season": 2022,
+      "model": "blend",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 20.07822613838465,
+      "mean_adp": 48.99
+    },
+    {
+      "season": 2022,
+      "model": "ridge_history",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 26.939555022653813,
+      "mean_adp": 35.2
+    },
+    {
+      "season": 2022,
+      "model": "role_trades",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": 20.948284807692012,
+      "mean_adp": 38.19
+    },
+    {
+      "season": 2022,
+      "model": "role_draft",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": 13.830840191967031,
+      "mean_adp": 42.9
+    },
+    {
+      "season": 2022,
+      "model": "role_all",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 35.07983084274634,
+      "mean_adp": 44.96
+    },
+    {
+      "season": 2022,
+      "model": "rookie_capital",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 21.24008142216541,
+      "mean_adp": 58.02
+    },
+    {
+      "season": 2022,
+      "model": "combined",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 24.927942141140385,
+      "mean_adp": 67.81
+    },
+    {
+      "season": 2023,
+      "model": "blend",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": 21.555804395569925,
+      "mean_adp": 20.699999999999996
+    },
+    {
+      "season": 2023,
+      "model": "ridge_history",
+      "n": 10,
+      "resolved": 10,
+      "positive": 7,
+      "mean_realized": 44.62279483145367,
+      "mean_adp": 15.2
+    },
+    {
+      "season": 2023,
+      "model": "role_trades",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 25.84842418332429,
+      "mean_adp": 51.69000000000001
+    },
+    {
+      "season": 2023,
+      "model": "role_draft",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 24.20357129863549,
+      "mean_adp": 16.830000000000002
+    },
+    {
+      "season": 2023,
+      "model": "role_all",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 25.84842418332429,
+      "mean_adp": 51.69000000000001
+    },
+    {
+      "season": 2023,
+      "model": "rookie_capital",
+      "n": 10,
+      "resolved": 10,
+      "positive": 4,
+      "mean_realized": 6.508932217838796,
+      "mean_adp": 36.15
+    },
+    {
+      "season": 2023,
+      "model": "combined",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": 21.56189955988247,
+      "mean_adp": 53.79
+    },
+    {
+      "season": 2024,
+      "model": "blend",
+      "n": 10,
+      "resolved": 10,
+      "positive": 7,
+      "mean_realized": 3.3096423202936665,
+      "mean_adp": 62.89
+    },
+    {
+      "season": 2024,
+      "model": "ridge_history",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": -13.830484994794897,
+      "mean_adp": 43.12
+    },
+    {
+      "season": 2024,
+      "model": "role_trades",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -9.862931482442779,
+      "mean_adp": 84.96000000000001
+    },
+    {
+      "season": 2024,
+      "model": "role_draft",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": -15.630405526595132,
+      "mean_adp": 52.660000000000004
+    },
+    {
+      "season": 2024,
+      "model": "role_all",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -9.862931482442779,
+      "mean_adp": 84.96
+    },
+    {
+      "season": 2024,
+      "model": "rookie_capital",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -16.029175014763116,
+      "mean_adp": 49.75
+    },
+    {
+      "season": 2024,
+      "model": "combined",
+      "n": 10,
+      "resolved": 10,
+      "positive": 6,
+      "mean_realized": 1.5495684208394238,
+      "mean_adp": 76.92
+    },
+    {
+      "season": 2025,
+      "model": "blend",
+      "n": 10,
+      "resolved": 9,
+      "positive": 5,
+      "mean_realized": 30.692719088080814,
+      "mean_adp": 53.67999999999999
+    },
+    {
+      "season": 2025,
+      "model": "ridge_history",
+      "n": 10,
+      "resolved": 10,
+      "positive": 4,
+      "mean_realized": -18.35166489126646,
+      "mean_adp": 42.059999999999995
+    },
+    {
+      "season": 2025,
+      "model": "role_trades",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": -3.521249631284327,
+      "mean_adp": 52.339999999999996
+    },
+    {
+      "season": 2025,
+      "model": "role_draft",
+      "n": 10,
+      "resolved": 10,
+      "positive": 4,
+      "mean_realized": -18.351664891266466,
+      "mean_adp": 42.06
+    },
+    {
+      "season": 2025,
+      "model": "role_all",
+      "n": 10,
+      "resolved": 10,
+      "positive": 5,
+      "mean_realized": 12.084700260210935,
+      "mean_adp": 54.64
+    },
+    {
+      "season": 2025,
+      "model": "rookie_capital",
+      "n": 10,
+      "resolved": 10,
+      "positive": 7,
+      "mean_realized": 20.331156407324105,
+      "mean_adp": 59.129999999999995
+    },
+    {
+      "season": 2025,
+      "model": "combined",
+      "n": 10,
+      "resolved": 10,
+      "positive": 8,
+      "mean_realized": 21.995437122241253,
+      "mean_adp": 58.69
+    }
+  ],
+  "limits": [
+    "Historical trade event dates and NFL draft-day records; retrospective revised source, no actual publication timestamp.",
+    "Trade dates strictly after prior regular season and before ADP window starts; June 1 conservative draft-data gate.",
+    "Role context prior last recorded team plus consistent dated net trade chain is a proxy, not actual preseason roster; free agency and cuts not captured.",
+    "Departed and incoming opportunity based on prior-year recorded position, not guaranteed available workload. NFL draft competition is draft-day team only.",
+    "Draft records with unrecognized teams or conflicting year/pick keys excluded; rookie/competition coverage may be incomplete.",
+    "Rookies confirmed by same-year draft ID and position; undrafted/no-history candidates use market, no college or depth chart features.",
+    "Reused 2018\u201325 development years, shared historical market baseline, no prospective ESPN draft comparison or statistical superiority claims.",
+    "Missing final outcomes remain unknown; all errors conditional on recorded points."
+  ]
+}
