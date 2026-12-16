@@ -1,0 +1,71 @@
+name: FI draft player feature ablations
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_draft_features.py'
+      - '.github/workflows/fi-draft-features.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: fi-draft-features
+  cancel-in-progress: false
+jobs:
+  research:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - uses: actions/download-artifact@v4
+        with:
+          name: fi-draft-research
+          path: fi_draft_research
+          run-id: 49807230055
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Audit timeline and train-only scaling
+        env:
+          PYTHONPATH: research
+        run: |
+          python - <<'PY'
+          import pandas as pd
+          import numpy as np
+          import fi_draft_features as d
+          a=pd.DataFrame({"market":[10.,20.,30.],"previous_points":[10.,20.,None]})
+          b=pd.DataFrame({"market":[20.],"previous_points":[20.]})
+          xa,xb=d.design(a,b,d.BASE)
+          _,xb2=d.design(a,pd.concat([b,pd.DataFrame({"market":[99999.],"previous_points":[99999.]})]),d.BASE)
+          assert np.array_equal(xb,xb2[:1])
+          try: d.prior_features(pd.DataFrame({"season":[2021],"season_type":["REG"],"week":[1],"player_id":["p"],**{c:[0] for c in d.RAW}}),2022)
+          except ValueError as e: assert "Cross-season" in str(e)
+          else: raise AssertionError("Cross-season data accepted")
+          print("Feature season and train-only scaling tests passed")
+          PY
+      - name: Walk-forward draft feature tests
+        run: python research/fi_draft_features.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-draft-features
+          path: fi_draft_features/
+          retention-days: 90
+          if-no-files-found: warn
+      - name: Archive aggregate research results
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/fantasy-intelligence-v2
+          path="data/fi_draft_research/features-run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          test ! -e "$path"
+          cp fi_draft_features/summary.json "$path"
+          git config user.name "FI research archive"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$path"
+          test "$(git diff --cached --name-only)" = "$path"
+          git commit -m "Archive draft player feature ablations ${GITHUB_RUN_ID}"
+          git push origin HEAD:refs/heads/fantasy-intelligence-v2
