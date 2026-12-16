@@ -1,0 +1,13 @@
+{
+  "experiment": "FI-ACQ-002",
+  "created_at_utc": "2026-12-16T22:12:24.830052+00:00",
+  "source": {
+    "source_frozen_at_utc": "2026-12-16T21:10:44.834902+00:00",
+    "first_game_cutoff_utc": "2026-12-18T01:00:00+00:00",
+    "source_sha256": "528e1e737a17a4733b9c8655bcbed5a4d0984199daa12599b237cfa7f9a6ad63",
+    "eligible_skill_players": 331,
+    "verified_provider_ids": 330,
+    "unverified": 1
+  },
+  "status": "READY_FOR_USER_ROSTER"
+}
