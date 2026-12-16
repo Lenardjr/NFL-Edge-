@@ -1,0 +1,34 @@
+name: FI participation audit and injury capture
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_participation_audit.py'
+      - '.github/workflows/fi-participation-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - name: Audit participation and capture future injury status
+        env:
+          PYTHONPATH: fantasy_intelligence
+        run: python research/fi_participation_audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-participation-and-injury
+          retention-days: 90
+          path: |
+            fi_participation/report.json
+            fi_participation/participation_candidates.csv
+            fi_participation/capture/
+          if-no-files-found: error
