@@ -1,0 +1,1466 @@
+{
+  "experiment": "FI-WAIVER-002A",
+  "source_run": 49871121618,
+  "mode": "post_hoc_descriptive",
+  "summaries": [
+    {
+      "mode": "cooldown",
+      "model": "opportunity",
+      "first_clean_lead": 14,
+      "earlier_than_other": 8,
+      "earlier_with_known_late_adp": 0
+    },
+    {
+      "mode": "cooldown",
+      "model": "recent_points",
+      "first_clean_lead": 14,
+      "earlier_than_other": 5,
+      "earlier_with_known_late_adp": 2
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "opportunity",
+      "first_clean_lead": 16,
+      "earlier_than_other": 8,
+      "earlier_with_known_late_adp": 1
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "first_clean_lead": 25,
+      "earlier_than_other": 11,
+      "earlier_with_known_late_adp": 4
+    },
+    {
+      "mode": "late_cooldown",
+      "model": "opportunity",
+      "first_clean_lead": 5,
+      "earlier_than_other": 0,
+      "earlier_with_known_late_adp": 0
+    },
+    {
+      "mode": "late_cooldown",
+      "model": "recent_points",
+      "first_clean_lead": 9,
+      "earlier_than_other": 3,
+      "earlier_with_known_late_adp": 3
+    }
+  ],
+  "all_first_clean_lead_cases": [
+    {
+      "mode": "cooldown",
+      "model": "opportunity",
+      "position": "RB",
+      "name": "Tony Pollard",
+      "season": 2025,
+      "week": 13,
+      "adp": 56.8,
+      "recent_points": 6.85,
+      "weekly_scores": [
+        5.3,
+        28.1,
+        18.2
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "cooldown",
+      "model": "opportunity",
+      "position": "WR",
+      "name": "CeeDee Lamb",
+      "season": 2020,
+      "week": 14,
+      "adp": 93.2,
+      "recent_points": 8.85,
+      "weekly_scores": [
+        8.1,
+        19.5,
+        23.4
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "cooldown",
+      "model": "opportunity",
+      "position": "WR",
+      "name": "DeVonta Smith",
+      "season": 2023,
+      "week": 7,
+      "adp": 23.3,
+      "recent_points": 5.5,
+      "weekly_scores": [
+        8.9,
+        22.9,
+        14.1
+      ],
+      "other_first_week": 8,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "cooldown",
+      "model": "opportunity",
+      "position": "WR",
+      "name": "DK Metcalf",
+      "season": 2023,
+      "week": 9,
+      "adp": 30.8,
+      "recent_points": 5.85,
+      "weekly_scores": [
+        6,
+        16.8,
+        20.4
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "cooldown",
+      "model": "opportunity",
+      "position": "RB",
+      "name": "Emanuel Wilson",
+      "season": 2025,
+      "week": 10,
+      "adp": null,
+      "recent_points": 7.199999999999999,
+      "weekly_scores": [
+        1.4,
+        13.9,
+        26.5
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "cooldown",
+      "model": "opportunity",
+      "position": "TE",
+      "name": "Logan Thomas",
+      "season": 2020,
+      "week": 5,
+      "adp": null,
+      "recent_points": 4.45,
+      "weekly_scores": [
+        1.4,
+        13.2,
+        16
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "cooldown",
+      "model": "opportunity",
+      "position": "TE",
+      "name": "Juwan Johnson",
+      "season": 2023,
+      "week": 14,
+      "adp": null,
+      "recent_points": 4.25,
+      "weekly_scores": [
+        3,
+        11.8,
+        14.8
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "cooldown",
+      "model": "opportunity",
+      "position": "TE",
+      "name": "Dalton Schultz",
+      "season": 2021,
+      "week": 10,
+      "adp": null,
+      "recent_points": 6.25,
+      "weekly_scores": [
+        2.4,
+        11.3,
+        15.6
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "cooldown",
+      "model": "opportunity",
+      "position": "RB",
+      "name": "Tony Pollard",
+      "season": 2023,
+      "week": 10,
+      "adp": 15.2,
+      "recent_points": 7.9,
+      "weekly_scores": [
+        5.5,
+        18,
+        22.3
+      ],
+      "other_first_week": 10,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "cooldown",
+      "model": "opportunity",
+      "position": "RB",
+      "name": "Tyrone Tracy Jr.",
+      "season": 2025,
+      "week": 10,
+      "adp": 74.8,
+      "recent_points": 7,
+      "weekly_scores": [
+        8.1,
+        17.9,
+        16
+      ],
+      "other_first_week": 9,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "cooldown",
+      "model": "opportunity",
+      "position": "WR",
+      "name": "Zach Pascal",
+      "season": 2019,
+      "week": 12,
+      "adp": null,
+      "recent_points": 4.15,
+      "weekly_scores": [
+        0,
+        17.9,
+        20.4
+      ],
+      "other_first_week": 5,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "cooldown",
+      "model": "opportunity",
+      "position": "TE",
+      "name": "Juwan Johnson",
+      "season": 2025,
+      "week": 15,
+      "adp": null,
+      "recent_points": 8.35,
+      "weekly_scores": [
+        7,
+        16.9,
+        13.5
+      ],
+      "other_first_week": 15,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "cooldown",
+      "model": "opportunity",
+      "position": "WR",
+      "name": "Romeo Doubs",
+      "season": 2023,
+      "week": 9,
+      "adp": 127.7,
+      "recent_points": 11.4,
+      "weekly_scores": [
+        6.6,
+        12.1,
+        16.3
+      ],
+      "other_first_week": 9,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "cooldown",
+      "model": "opportunity",
+      "position": "TE",
+      "name": "Tyler Higbee",
+      "season": 2021,
+      "week": 8,
+      "adp": 95.8,
+      "recent_points": 9.1,
+      "weekly_scores": [
+        5.5,
+        10.1,
+        11
+      ],
+      "other_first_week": 6,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Mike Gesicki",
+      "season": 2020,
+      "week": 11,
+      "adp": 146.5,
+      "recent_points": 6.6,
+      "weekly_scores": [
+        8.3,
+        11.5,
+        23.8
+      ],
+      "other_first_week": 12,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Dan Arnold",
+      "season": 2020,
+      "week": 12,
+      "adp": null,
+      "recent_points": 7.4,
+      "weekly_scores": [
+        2.7,
+        20.1,
+        10.7
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Tucker Kraft",
+      "season": 2023,
+      "week": 13,
+      "adp": null,
+      "recent_points": 7.35,
+      "weekly_scores": [
+        6.7,
+        10.4,
+        15.7
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Hayden Hurst",
+      "season": 2020,
+      "week": 5,
+      "adp": 79.4,
+      "recent_points": 8.1,
+      "weekly_scores": [
+        2.8,
+        15.7,
+        12.8
+      ],
+      "other_first_week": 6,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "cooldown",
+      "model": "recent_points",
+      "position": "WR",
+      "name": "Isaac TeSlaa",
+      "season": 2025,
+      "week": 15,
+      "adp": 156.7,
+      "recent_points": 10.75,
+      "weekly_scores": [
+        0,
+        15.2,
+        13.9
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Jonnu Smith",
+      "season": 2024,
+      "week": 10,
+      "adp": null,
+      "recent_points": 7.8,
+      "weekly_scores": [
+        7.5,
+        28.1,
+        23.7
+      ],
+      "other_first_week": 6,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "cooldown",
+      "model": "recent_points",
+      "position": "RB",
+      "name": "Chuba Hubbard",
+      "season": 2023,
+      "week": 11,
+      "adp": 160.7,
+      "recent_points": 8.3,
+      "weekly_scores": [
+        8.5,
+        20.2,
+        22.4
+      ],
+      "other_first_week": 6,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "cooldown",
+      "model": "recent_points",
+      "position": "WR",
+      "name": "Xavier Worthy",
+      "season": 2024,
+      "week": 14,
+      "adp": 81.9,
+      "recent_points": 9.75,
+      "weekly_scores": [
+        9.6,
+        19.6,
+        20.5
+      ],
+      "other_first_week": 9,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "cooldown",
+      "model": "recent_points",
+      "position": "RB",
+      "name": "Chase Brown",
+      "season": 2025,
+      "week": 6,
+      "adp": 20.1,
+      "recent_points": 10.95,
+      "weekly_scores": [
+        8.9,
+        12,
+        25.5
+      ],
+      "other_first_week": 5,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "cooldown",
+      "model": "recent_points",
+      "position": "RB",
+      "name": "Tony Pollard",
+      "season": 2023,
+      "week": 10,
+      "adp": 15.2,
+      "recent_points": 7.9,
+      "weekly_scores": [
+        5.5,
+        18,
+        22.3
+      ],
+      "other_first_week": 10,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Juwan Johnson",
+      "season": 2025,
+      "week": 15,
+      "adp": null,
+      "recent_points": 8.35,
+      "weekly_scores": [
+        7,
+        16.9,
+        13.5
+      ],
+      "other_first_week": 15,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "cooldown",
+      "model": "recent_points",
+      "position": "WR",
+      "name": "Romeo Doubs",
+      "season": 2023,
+      "week": 9,
+      "adp": 127.7,
+      "recent_points": 11.4,
+      "weekly_scores": [
+        6.6,
+        12.1,
+        16.3
+      ],
+      "other_first_week": 9,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Evan Engram",
+      "season": 2020,
+      "week": 6,
+      "adp": 74.8,
+      "recent_points": 9.5,
+      "weekly_scores": [
+        5,
+        10.9,
+        12
+      ],
+      "other_first_week": 5,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Evan Engram",
+      "season": 2021,
+      "week": 6,
+      "adp": 150.9,
+      "recent_points": 8.45,
+      "weekly_scores": [
+        5.4,
+        10.4,
+        10.5
+      ],
+      "other_first_week": 5,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "opportunity",
+      "position": "RB",
+      "name": "Tony Pollard",
+      "season": 2025,
+      "week": 13,
+      "adp": 56.8,
+      "recent_points": 6.85,
+      "weekly_scores": [
+        5.3,
+        28.1,
+        18.2
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "opportunity",
+      "position": "WR",
+      "name": "DJ Moore",
+      "season": 2024,
+      "week": 10,
+      "adp": 43.7,
+      "recent_points": 6.35,
+      "weekly_scores": [
+        5.7,
+        13.7,
+        26.9
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "opportunity",
+      "position": "WR",
+      "name": "DeVonta Smith",
+      "season": 2023,
+      "week": 7,
+      "adp": 23.3,
+      "recent_points": 5.5,
+      "weekly_scores": [
+        8.9,
+        22.9,
+        14.1
+      ],
+      "other_first_week": 8,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "opportunity",
+      "position": "TE",
+      "name": "Mark Andrews",
+      "season": 2019,
+      "week": 9,
+      "adp": 142.1,
+      "recent_points": 2.95,
+      "weekly_scores": [
+        4.1,
+        23.3,
+        17.5
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "opportunity",
+      "position": "WR",
+      "name": "DK Metcalf",
+      "season": 2023,
+      "week": 9,
+      "adp": 30.8,
+      "recent_points": 5.85,
+      "weekly_scores": [
+        6,
+        16.8,
+        20.4
+      ],
+      "other_first_week": 10,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "opportunity",
+      "position": "WR",
+      "name": "Zach Pascal",
+      "season": 2019,
+      "week": 12,
+      "adp": null,
+      "recent_points": 4.15,
+      "weekly_scores": [
+        0,
+        17.9,
+        20.4
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "opportunity",
+      "position": "TE",
+      "name": "Logan Thomas",
+      "season": 2020,
+      "week": 5,
+      "adp": null,
+      "recent_points": 4.45,
+      "weekly_scores": [
+        1.4,
+        13.2,
+        16
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "opportunity",
+      "position": "TE",
+      "name": "Juwan Johnson",
+      "season": 2023,
+      "week": 14,
+      "adp": null,
+      "recent_points": 4.25,
+      "weekly_scores": [
+        3,
+        11.8,
+        14.8
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "opportunity",
+      "position": "TE",
+      "name": "Jonnu Smith",
+      "season": 2024,
+      "week": 10,
+      "adp": null,
+      "recent_points": 7.8,
+      "weekly_scores": [
+        7.5,
+        28.1,
+        23.7
+      ],
+      "other_first_week": 10,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "opportunity",
+      "position": "WR",
+      "name": "CeeDee Lamb",
+      "season": 2020,
+      "week": 14,
+      "adp": 93.2,
+      "recent_points": 8.85,
+      "weekly_scores": [
+        8.1,
+        19.5,
+        23.4
+      ],
+      "other_first_week": 14,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "opportunity",
+      "position": "RB",
+      "name": "Tony Pollard",
+      "season": 2023,
+      "week": 10,
+      "adp": 15.2,
+      "recent_points": 7.9,
+      "weekly_scores": [
+        5.5,
+        18,
+        22.3
+      ],
+      "other_first_week": 10,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "opportunity",
+      "position": "RB",
+      "name": "Tyrone Tracy Jr.",
+      "season": 2025,
+      "week": 10,
+      "adp": 74.8,
+      "recent_points": 7,
+      "weekly_scores": [
+        8.1,
+        17.9,
+        16
+      ],
+      "other_first_week": 9,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "opportunity",
+      "position": "RB",
+      "name": "Tyler Allgeier",
+      "season": 2022,
+      "week": 7,
+      "adp": 107.6,
+      "recent_points": 4.8,
+      "weekly_scores": [
+        11,
+        17.5,
+        13.3
+      ],
+      "other_first_week": 5,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "opportunity",
+      "position": "WR",
+      "name": "Romeo Doubs",
+      "season": 2023,
+      "week": 9,
+      "adp": 127.7,
+      "recent_points": 11.4,
+      "weekly_scores": [
+        6.6,
+        12.1,
+        16.3
+      ],
+      "other_first_week": 9,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "opportunity",
+      "position": "RB",
+      "name": "Patrick Laird",
+      "season": 2019,
+      "week": 12,
+      "adp": null,
+      "recent_points": 7.85,
+      "weekly_scores": [
+        2,
+        16.8,
+        12.6
+      ],
+      "other_first_week": 12,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "opportunity",
+      "position": "TE",
+      "name": "Tyler Higbee",
+      "season": 2021,
+      "week": 8,
+      "adp": 95.8,
+      "recent_points": 9.1,
+      "weekly_scores": [
+        5.5,
+        10.1,
+        11
+      ],
+      "other_first_week": 6,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "RB",
+      "name": "Latavius Murray",
+      "season": 2018,
+      "week": 5,
+      "adp": 123.1,
+      "recent_points": 6.949999999999999,
+      "weekly_scores": [
+        7.6,
+        22.8,
+        22.3
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "RB",
+      "name": "James White",
+      "season": 2019,
+      "week": 12,
+      "adp": 48.1,
+      "recent_points": 4.8,
+      "weekly_scores": [
+        0.9,
+        37.7,
+        12.4
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "WR",
+      "name": "Xavier Worthy",
+      "season": 2024,
+      "week": 14,
+      "adp": 81.9,
+      "recent_points": 9.75,
+      "weekly_scores": [
+        9.6,
+        19.6,
+        20.5
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "WR",
+      "name": "Amon-Ra St. Brown",
+      "season": 2021,
+      "week": 12,
+      "adp": 158.5,
+      "recent_points": 7.949999999999999,
+      "weekly_scores": [
+        6.3,
+        24.8,
+        15.3
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Mike Gesicki",
+      "season": 2020,
+      "week": 11,
+      "adp": 146.5,
+      "recent_points": 6.6,
+      "weekly_scores": [
+        8.3,
+        11.5,
+        23.8
+      ],
+      "other_first_week": 12,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "WR",
+      "name": "Rashard Higgins",
+      "season": 2020,
+      "week": 12,
+      "adp": null,
+      "recent_points": 8.65,
+      "weekly_scores": [
+        2.5,
+        21.5,
+        18.8
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "WR",
+      "name": "Tim Patrick",
+      "season": 2024,
+      "week": 13,
+      "adp": null,
+      "recent_points": 7.55,
+      "weekly_scores": [
+        6.8,
+        22.3,
+        13
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Dan Arnold",
+      "season": 2020,
+      "week": 12,
+      "adp": null,
+      "recent_points": 7.4,
+      "weekly_scores": [
+        2.7,
+        20.1,
+        10.7
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Tucker Kraft",
+      "season": 2023,
+      "week": 13,
+      "adp": null,
+      "recent_points": 7.35,
+      "weekly_scores": [
+        6.7,
+        10.4,
+        15.7
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Hayden Hurst",
+      "season": 2020,
+      "week": 5,
+      "adp": 79.4,
+      "recent_points": 8.1,
+      "weekly_scores": [
+        2.8,
+        15.7,
+        12.8
+      ],
+      "other_first_week": 6,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "WR",
+      "name": "Isaac TeSlaa",
+      "season": 2025,
+      "week": 15,
+      "adp": 156.7,
+      "recent_points": 10.75,
+      "weekly_scores": [
+        0,
+        15.2,
+        13.9
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Jonnu Smith",
+      "season": 2024,
+      "week": 10,
+      "adp": null,
+      "recent_points": 7.8,
+      "weekly_scores": [
+        7.5,
+        28.1,
+        23.7
+      ],
+      "other_first_week": 10,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "RB",
+      "name": "Melvin Gordon",
+      "season": 2019,
+      "week": 8,
+      "adp": 42,
+      "recent_points": 8.35,
+      "weekly_scores": [
+        11.4,
+        25.9,
+        20.3
+      ],
+      "other_first_week": 7,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "WR",
+      "name": "Keenan Allen",
+      "season": 2024,
+      "week": 11,
+      "adp": 63.5,
+      "recent_points": 8.5,
+      "weekly_scores": [
+        8.1,
+        23.6,
+        24.3
+      ],
+      "other_first_week": 10,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "WR",
+      "name": "CeeDee Lamb",
+      "season": 2020,
+      "week": 14,
+      "adp": 93.2,
+      "recent_points": 8.85,
+      "weekly_scores": [
+        8.1,
+        19.5,
+        23.4
+      ],
+      "other_first_week": 14,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "RB",
+      "name": "Chase Brown",
+      "season": 2025,
+      "week": 6,
+      "adp": 20.1,
+      "recent_points": 10.95,
+      "weekly_scores": [
+        8.9,
+        12,
+        25.5
+      ],
+      "other_first_week": 5,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "RB",
+      "name": "Tony Pollard",
+      "season": 2023,
+      "week": 10,
+      "adp": 15.2,
+      "recent_points": 7.9,
+      "weekly_scores": [
+        5.5,
+        18,
+        22.3
+      ],
+      "other_first_week": 10,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Harold Fannin Jr.",
+      "season": 2025,
+      "week": 12,
+      "adp": null,
+      "recent_points": 6.5,
+      "weekly_scores": [
+        8.4,
+        11.3,
+        25.4
+      ],
+      "other_first_week": 5,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "RB",
+      "name": "Emanuel Wilson",
+      "season": 2025,
+      "week": 10,
+      "adp": null,
+      "recent_points": 7.199999999999999,
+      "weekly_scores": [
+        1.4,
+        13.9,
+        26.5
+      ],
+      "other_first_week": 9,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Juwan Johnson",
+      "season": 2025,
+      "week": 15,
+      "adp": null,
+      "recent_points": 8.35,
+      "weekly_scores": [
+        7,
+        16.9,
+        13.5
+      ],
+      "other_first_week": 7,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Hunter Henry",
+      "season": 2020,
+      "week": 9,
+      "adp": 98,
+      "recent_points": 6.3,
+      "weekly_scores": [
+        7.3,
+        13,
+        14.8
+      ],
+      "other_first_week": 8,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "WR",
+      "name": "Romeo Doubs",
+      "season": 2023,
+      "week": 9,
+      "adp": 127.7,
+      "recent_points": 11.4,
+      "weekly_scores": [
+        6.6,
+        12.1,
+        16.3
+      ],
+      "other_first_week": 9,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "RB",
+      "name": "Patrick Laird",
+      "season": 2019,
+      "week": 12,
+      "adp": null,
+      "recent_points": 7.85,
+      "weekly_scores": [
+        2,
+        16.8,
+        12.6
+      ],
+      "other_first_week": 12,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Tyler Eifert",
+      "season": 2020,
+      "week": 11,
+      "adp": null,
+      "recent_points": 6.15,
+      "weekly_scores": [
+        5.2,
+        10.6,
+        10.5
+      ],
+      "other_first_week": 5,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "quiet_cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Evan Engram",
+      "season": 2021,
+      "week": 6,
+      "adp": 150.9,
+      "recent_points": 8.45,
+      "weekly_scores": [
+        5.4,
+        10.4,
+        10.5
+      ],
+      "other_first_week": 5,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "late_cooldown",
+      "model": "opportunity",
+      "position": "WR",
+      "name": "Kenny Golladay",
+      "season": 2018,
+      "week": 9,
+      "adp": 131.9,
+      "recent_points": 3.95,
+      "weekly_scores": [
+        8.4,
+        19.8,
+        25.3
+      ],
+      "other_first_week": 8,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "late_cooldown",
+      "model": "opportunity",
+      "position": "TE",
+      "name": "Sam LaPorta",
+      "season": 2023,
+      "week": 11,
+      "adp": 152.9,
+      "recent_points": 4,
+      "weekly_scores": [
+        6.8,
+        17.7,
+        29
+      ],
+      "other_first_week": 11,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "late_cooldown",
+      "model": "opportunity",
+      "position": "RB",
+      "name": "Ronald Jones",
+      "season": 2019,
+      "week": 8,
+      "adp": 158.1,
+      "recent_points": 3.5,
+      "weekly_scores": [
+        6.2,
+        16.2,
+        22.6
+      ],
+      "other_first_week": 8,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "late_cooldown",
+      "model": "opportunity",
+      "position": "TE",
+      "name": "Mark Andrews",
+      "season": 2019,
+      "week": 9,
+      "adp": 142.1,
+      "recent_points": 2.95,
+      "weekly_scores": [
+        4.1,
+        23.3,
+        17.5
+      ],
+      "other_first_week": 9,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "late_cooldown",
+      "model": "opportunity",
+      "position": "WR",
+      "name": "Romeo Doubs",
+      "season": 2023,
+      "week": 9,
+      "adp": 127.7,
+      "recent_points": 11.4,
+      "weekly_scores": [
+        6.6,
+        12.1,
+        16.3
+      ],
+      "other_first_week": 9,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "late_cooldown",
+      "model": "recent_points",
+      "position": "RB",
+      "name": "Latavius Murray",
+      "season": 2018,
+      "week": 5,
+      "adp": 123.1,
+      "recent_points": 6.949999999999999,
+      "weekly_scores": [
+        7.6,
+        22.8,
+        22.3
+      ],
+      "other_first_week": 6,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "late_cooldown",
+      "model": "recent_points",
+      "position": "WR",
+      "name": "Xavier Legette",
+      "season": 2024,
+      "week": 7,
+      "adp": 141.3,
+      "recent_points": 6.550000000000001,
+      "weekly_scores": [
+        2.9,
+        13.4,
+        13.9
+      ],
+      "other_first_week": 8,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "late_cooldown",
+      "model": "recent_points",
+      "position": "WR",
+      "name": "Isaac TeSlaa",
+      "season": 2025,
+      "week": 15,
+      "adp": 156.7,
+      "recent_points": 10.75,
+      "weekly_scores": [
+        0,
+        15.2,
+        13.9
+      ],
+      "other_first_week": null,
+      "earlier_than_other": true
+    },
+    {
+      "mode": "late_cooldown",
+      "model": "recent_points",
+      "position": "RB",
+      "name": "Gus Edwards",
+      "season": 2023,
+      "week": 6,
+      "adp": 160.6,
+      "recent_points": 5.85,
+      "weekly_scores": [
+        6.3,
+        21.4,
+        29.4
+      ],
+      "other_first_week": 5,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "late_cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Sam LaPorta",
+      "season": 2023,
+      "week": 11,
+      "adp": 152.9,
+      "recent_points": 4,
+      "weekly_scores": [
+        6.8,
+        17.7,
+        29
+      ],
+      "other_first_week": 11,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "late_cooldown",
+      "model": "recent_points",
+      "position": "RB",
+      "name": "Ronald Jones",
+      "season": 2019,
+      "week": 8,
+      "adp": 158.1,
+      "recent_points": 3.5,
+      "weekly_scores": [
+        6.2,
+        16.2,
+        22.6
+      ],
+      "other_first_week": 8,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "late_cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Mark Andrews",
+      "season": 2019,
+      "week": 9,
+      "adp": 142.1,
+      "recent_points": 2.95,
+      "weekly_scores": [
+        4.1,
+        23.3,
+        17.5
+      ],
+      "other_first_week": 9,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "late_cooldown",
+      "model": "recent_points",
+      "position": "WR",
+      "name": "Romeo Doubs",
+      "season": 2023,
+      "week": 9,
+      "adp": 127.7,
+      "recent_points": 11.4,
+      "weekly_scores": [
+        6.6,
+        12.1,
+        16.3
+      ],
+      "other_first_week": 9,
+      "earlier_than_other": false
+    },
+    {
+      "mode": "late_cooldown",
+      "model": "recent_points",
+      "position": "TE",
+      "name": "Evan Engram",
+      "season": 2021,
+      "week": 6,
+      "adp": 150.9,
+      "recent_points": 8.45,
+      "weekly_scores": [
+        5.4,
+        10.4,
+        10.5
+      ],
+      "other_first_week": 5,
+      "earlier_than_other": false
+    }
+  ],
+  "limitations": [
+    "Earlier means first alert before the comparator first alert, or no comparator alert during evaluation weeks; not before real-world waiver pickup.",
+    "A clean first lead includes observed subthreshold alert-week scoring, then two starter-level weeks; not necessarily player career breakout."
+  ]
+}
