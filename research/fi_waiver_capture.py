@@ -60,14 +60,14 @@ def schedule_gate(schedule,season,week,end,asof):
     if not 5<=week<=end<=18 or end-week+1 not in (2,3):raise ValueError("Invalid 2-3 week target")
     s=schedule[schedule.season.eq(season)&schedule.game_type.eq("REG")].copy()
     date=s.gameday.astype(str)+" "+s.gametime.astype(str)
-    s["kickoff_utc"]=pd.to_datetime(date,format="%Y-%m-%d %H:%M",errors="raise").dt.tz_localize("America/New_York",ambiguous="raise",nonexistent="raise").dt.tz_convert("UTC")
+    s["kickoff_utc"]=pd.to_datetime(date,format="%Y-%m-%d %H:%M",errors="coerce").dt.tz_localize("America/New_York",ambiguous="raise",nonexistent="raise").dt.tz_convert("UTC")
     prior=s[s.week.between(week-4,week-1)]
     for j in range(week-4,week):
         g=prior[prior.week.eq(j)]
-        if g.empty or g[["home_score","away_score"]].isna().any().any():raise ValueError(f"Incomplete prior NFL week {j}")
+        if g.empty or g.kickoff_utc.isna().any() or g[["home_score","away_score"]].isna().any().any():raise ValueError(f"Incomplete prior NFL week {j}")
     if utc(asof)<prior.kickoff_utc.max()+pd.Timedelta(hours=12):raise ValueError("Prior-week scoring freshness buffer not met")
     games=s[s.week.eq(week)]
-    if games.empty or games[["home_score","away_score"]].notna().any().any():raise ValueError("Target week already started or absent")
+    if games.empty or games.kickoff_utc.isna().any() or games[["home_score","away_score"]].notna().any().any():raise ValueError("Target week already started or absent")
     cutoff=games.kickoff_utc.min()-LEAD
     if utc(asof)>=cutoff:raise ValueError("No freeze: first target-week kickoff too close or past")
     for j in range(week,end+1):
