@@ -1,0 +1,50 @@
+name: FI trade and retention research
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_trade.py'
+      - '.github/workflows/fi-trade.yml'
+permissions:
+  contents: write
+concurrency:
+  group: fi-trade
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - name: Run trade and retention comparisons
+        run: python research/fi_trade.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-trade
+          path: |
+            fi_trade/summary.json
+            fi_trade/scenarios.csv
+            fi_trade/decisions.csv
+          retention-days: 90
+          if-no-files-found: warn
+      - name: Archive trade research
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/fantasy-intelligence-v2
+          mkdir -p data/fi_trade_research
+          path="data/fi_trade_research/run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          test ! -e "$path"
+          cp fi_trade/summary.json "$path"
+          git config user.name "FI research archive"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$path"
+          test "$(git diff --cached --name-only)" = "$path"
+          git commit -m "Archive trade retention decision replay ${GITHUB_RUN_ID}"
+          git push origin HEAD:refs/heads/fantasy-intelligence-v2
