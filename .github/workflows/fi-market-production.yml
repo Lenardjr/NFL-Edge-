@@ -1,0 +1,48 @@
+name: FI market and production checkpoint
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - '.github/workflows/fi-market-production.yml'
+permissions:
+  contents: write
+concurrency:
+  group: fi-market-production
+  cancel-in-progress: false
+jobs:
+  evaluate:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - name: Check readiness and evaluate completed horizons only
+        env:
+          PYTHONPATH: fantasy_intelligence
+        run: python research/fi_market_production.py --out fi_market_production/report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-market-production
+          retention-days: 90
+          path: fi_market_production/
+          if-no-files-found: error
+      - name: Append immutable checkpoint or readiness report
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = "refs/heads/fantasy-intelligence-v2"
+          path="data/fi_market_production/run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          test ! -e "$path"
+          mkdir -p "$(dirname "$path")"
+          cp fi_market_production/report.json "$path"
+          git config user.name "FI research archive"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$path"
+          test "$(git diff --cached --name-only)" = "$path"
+          git commit -m "Archive FI market production run ${GITHUB_RUN_ID}"
+          git push origin HEAD:refs/heads/fantasy-intelligence-v2
