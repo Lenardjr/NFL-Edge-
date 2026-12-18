@@ -1,0 +1,536 @@
+{
+  "experiment": "FI-SEASON-001",
+  "status": "EXPLORATORY_REUSED_SEASONS",
+  "weeks": 14,
+  "seasons": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "scenarios": 160,
+  "draft_replication_checks": 224,
+  "invariance_test": true,
+  "weekly_policy": "three-game prior shrinkage; last four calendar weeks observed; no pregame availability; one focal waiver after two recorded games, more than two projected utility points",
+  "arms": {
+    "adp_static": [
+      "adp",
+      false,
+      false
+    ],
+    "adp_weekly": [
+      "adp",
+      true,
+      false
+    ],
+    "adaptive_weekly": [
+      "adaptive",
+      true,
+      false
+    ],
+    "adp_waiver": [
+      "adp",
+      true,
+      true
+    ],
+    "adaptive_waiver": [
+      "adaptive",
+      true,
+      true
+    ]
+  },
+  "comparisons": [
+    {
+      "format": "12_standard",
+      "arm": "adaptive_waiver",
+      "reference": "adaptive_weekly",
+      "attempts": 1344,
+      "resolved": 582,
+      "resolved_changed": 371,
+      "changed": 1133,
+      "mean_delta": 0.12030927835051533,
+      "mean_changed_delta": 0.18873315363881396,
+      "higher_rate": 0.31958762886597936,
+      "lower_rate": 0.3161512027491409,
+      "positive_years": 4,
+      "by_year": {
+        "2018": 4.507368421052631,
+        "2019": 1.4853658536585368,
+        "2020": 0.3870731707317073,
+        "2021": 1.6261290322580648,
+        "2022": -1.408831168831169,
+        "2023": -2.679090909090909,
+        "2024": -0.5769411764705882,
+        "2025": -1.5059154929577467
+      },
+      "complete_scenarios": 0,
+      "attempted_scenarios": 96,
+      "complete_mean_delta": null
+    },
+    {
+      "format": "12_standard",
+      "arm": "adaptive_waiver",
+      "reference": "adp_static",
+      "attempts": 1344,
+      "resolved": 261,
+      "resolved_changed": 261,
+      "changed": 1344,
+      "mean_delta": 2.2209961685823756,
+      "mean_changed_delta": 2.2209961685823756,
+      "higher_rate": 0.5593869731800766,
+      "lower_rate": 0.44061302681992337,
+      "positive_years": 6,
+      "by_year": {
+        "2018": -0.3021428571428554,
+        "2019": 4.365263157894738,
+        "2020": 5.964444444444445,
+        "2021": 1.4623999999999981,
+        "2022": 2.0261538461538464,
+        "2023": -5.362222222222221,
+        "2024": 1.257837837837841,
+        "2025": 8.645499999999998
+      },
+      "complete_scenarios": 0,
+      "attempted_scenarios": 96,
+      "complete_mean_delta": null
+    },
+    {
+      "format": "12_standard",
+      "arm": "adaptive_waiver",
+      "reference": "adp_waiver",
+      "attempts": 1344,
+      "resolved": 458,
+      "resolved_changed": 450,
+      "changed": 1336,
+      "mean_delta": -0.37882096069868965,
+      "mean_changed_delta": -0.38555555555555543,
+      "higher_rate": 0.49344978165938863,
+      "lower_rate": 0.4890829694323144,
+      "positive_years": 4,
+      "by_year": {
+        "2018": -6.015151515151516,
+        "2019": 2.755357142857144,
+        "2020": 4.845789473684209,
+        "2021": -1.2609375000000018,
+        "2022": -0.7498113207547156,
+        "2023": -7.893636363636364,
+        "2024": 0.6319298245614052,
+        "2025": 8.456206896551723
+      },
+      "complete_scenarios": 0,
+      "attempted_scenarios": 96,
+      "complete_mean_delta": null
+    },
+    {
+      "format": "12_standard",
+      "arm": "adaptive_weekly",
+      "reference": "adp_weekly",
+      "attempts": 1344,
+      "resolved": 299,
+      "resolved_changed": 299,
+      "changed": 1344,
+      "mean_delta": 1.7247491638795989,
+      "mean_changed_delta": 1.7247491638795989,
+      "higher_rate": 0.5484949832775919,
+      "lower_rate": 0.44816053511705684,
+      "positive_years": 6,
+      "by_year": {
+        "2018": -9.149032258064516,
+        "2019": 0.6587878787878801,
+        "2020": 7.574400000000001,
+        "2021": 4.523181818181817,
+        "2022": 1.0750000000000004,
+        "2023": -0.6635897435897454,
+        "2024": 2.3237837837837856,
+        "2025": 6.607142857142857
+      },
+      "complete_scenarios": 0,
+      "attempted_scenarios": 96,
+      "complete_mean_delta": null
+    },
+    {
+      "format": "12_standard",
+      "arm": "adp_waiver",
+      "reference": "adp_weekly",
+      "attempts": 1344,
+      "resolved": 596,
+      "resolved_changed": 395,
+      "changed": 1143,
+      "mean_delta": 1.5500671140939597,
+      "mean_changed_delta": 2.3388354430379743,
+      "higher_rate": 0.35906040268456374,
+      "lower_rate": 0.30201342281879195,
+      "positive_years": 6,
+      "by_year": {
+        "2018": 5.49090909090909,
+        "2019": 2.0072093023255815,
+        "2020": 1.7479411764705883,
+        "2021": 0.43323076923076964,
+        "2022": 0.5856756756756759,
+        "2023": 4.145599999999999,
+        "2024": -1.1995294117647064,
+        "2025": -0.13636363636363635
+      },
+      "complete_scenarios": 0,
+      "attempted_scenarios": 96,
+      "complete_mean_delta": null
+    },
+    {
+      "format": "12_standard",
+      "arm": "adp_weekly",
+      "reference": "adp_static",
+      "attempts": 1344,
+      "resolved": 893,
+      "resolved_changed": 373,
+      "changed": 824,
+      "mean_delta": 0.4399552071668532,
+      "mean_changed_delta": 1.0532975871313672,
+      "higher_rate": 0.21724524076147816,
+      "lower_rate": 0.19932810750279956,
+      "positive_years": 6,
+      "by_year": {
+        "2018": 0.848,
+        "2019": -0.2177952755905511,
+        "2020": 0.13692307692307687,
+        "2021": 0.2817204301075269,
+        "2022": 1.12811320754717,
+        "2023": 0.5646875,
+        "2024": 0.7908333333333332,
+        "2025": -0.061481481481481505
+      },
+      "complete_scenarios": 8,
+      "attempted_scenarios": 96,
+      "complete_mean_delta": -3.884999999999999
+    },
+    {
+      "format": "8_combined",
+      "arm": "adaptive_waiver",
+      "reference": "adaptive_weekly",
+      "attempts": 896,
+      "resolved": 409,
+      "resolved_changed": 259,
+      "changed": 746,
+      "mean_delta": 0.35286063569682163,
+      "mean_changed_delta": 0.5572200772200769,
+      "higher_rate": 0.33007334963325186,
+      "lower_rate": 0.30317848410757947,
+      "positive_years": 5,
+      "by_year": {
+        "2018": -3.4942857142857147,
+        "2019": 0.7499999999999982,
+        "2020": 1.018947368421053,
+        "2021": 0.3524137931034487,
+        "2022": 3.1838461538461544,
+        "2023": -1.6226229508196715,
+        "2024": 2.9950000000000006,
+        "2025": -0.7855813953488372
+      },
+      "complete_scenarios": 0,
+      "attempted_scenarios": 64,
+      "complete_mean_delta": null
+    },
+    {
+      "format": "8_combined",
+      "arm": "adaptive_waiver",
+      "reference": "adp_static",
+      "attempts": 896,
+      "resolved": 202,
+      "resolved_changed": 202,
+      "changed": 896,
+      "mean_delta": 2.805544554455445,
+      "mean_changed_delta": 2.805544554455445,
+      "higher_rate": 0.5594059405940595,
+      "lower_rate": 0.4405940594059406,
+      "positive_years": 6,
+      "by_year": {
+        "2018": 7.406666666666669,
+        "2019": 13.598260869565218,
+        "2020": 5.719999999999999,
+        "2021": -1.8787096774193528,
+        "2022": 4.009565217391305,
+        "2023": -9.300000000000002,
+        "2024": 8.058571428571428,
+        "2025": 5.162962962962962
+      },
+      "complete_scenarios": 0,
+      "attempted_scenarios": 64,
+      "complete_mean_delta": null
+    },
+    {
+      "format": "8_combined",
+      "arm": "adaptive_waiver",
+      "reference": "adp_waiver",
+      "attempts": 896,
+      "resolved": 410,
+      "resolved_changed": 398,
+      "changed": 884,
+      "mean_delta": 0.6871707317073171,
+      "mean_changed_delta": 0.707889447236181,
+      "higher_rate": 0.4975609756097561,
+      "lower_rate": 0.47317073170731705,
+      "positive_years": 5,
+      "by_year": {
+        "2018": -1.69892857142857,
+        "2019": 7.941666666666666,
+        "2020": 1.7744186046511634,
+        "2021": 0.31107142857142966,
+        "2022": -1.2948148148148149,
+        "2023": -7.671147540983608,
+        "2024": 3.424150943396227,
+        "2025": 6.934117647058821
+      },
+      "complete_scenarios": 0,
+      "attempted_scenarios": 64,
+      "complete_mean_delta": null
+    },
+    {
+      "format": "8_combined",
+      "arm": "adaptive_weekly",
+      "reference": "adp_weekly",
+      "attempts": 896,
+      "resolved": 258,
+      "resolved_changed": 258,
+      "changed": 896,
+      "mean_delta": 3.204496124031008,
+      "mean_changed_delta": 3.204496124031008,
+      "higher_rate": 0.5697674418604651,
+      "lower_rate": 0.4263565891472868,
+      "positive_years": 6,
+      "by_year": {
+        "2018": 6.848387096774194,
+        "2019": 13.055384615384614,
+        "2020": 10.53304347826087,
+        "2021": 1.2069565217391316,
+        "2022": -2.8241176470588227,
+        "2023": -2.156595744680852,
+        "2024": 3.947428571428572,
+        "2025": 7.109655172413792
+      },
+      "complete_scenarios": 0,
+      "attempted_scenarios": 64,
+      "complete_mean_delta": null
+    },
+    {
+      "format": "8_combined",
+      "arm": "adp_waiver",
+      "reference": "adp_weekly",
+      "attempts": 896,
+      "resolved": 410,
+      "resolved_changed": 267,
+      "changed": 753,
+      "mean_delta": 1.3356585365853655,
+      "mean_changed_delta": 2.051011235955056,
+      "higher_rate": 0.348780487804878,
+      "lower_rate": 0.3024390243902439,
+      "positive_years": 7,
+      "by_year": {
+        "2018": 3.468095238095238,
+        "2019": 2.141052631578946,
+        "2020": 0.35260869565217406,
+        "2021": 3.497391304347826,
+        "2022": 0.3906666666666667,
+        "2023": 0.6476923076923075,
+        "2024": 2.3096774193548386,
+        "2025": -2.1289361702127656
+      },
+      "complete_scenarios": 0,
+      "attempted_scenarios": 64,
+      "complete_mean_delta": null
+    },
+    {
+      "format": "8_combined",
+      "arm": "adp_weekly",
+      "reference": "adp_static",
+      "attempts": 896,
+      "resolved": 541,
+      "resolved_changed": 262,
+      "changed": 617,
+      "mean_delta": 0.30329020332717177,
+      "mean_changed_delta": 0.6262595419847328,
+      "higher_rate": 0.25508317929759705,
+      "lower_rate": 0.2255083179297597,
+      "positive_years": 4,
+      "by_year": {
+        "2018": 0.22916666666666652,
+        "2019": -0.27882352941176475,
+        "2020": -1.8644444444444446,
+        "2021": -0.9879411764705881,
+        "2022": 1.766233766233766,
+        "2023": 0.8709302325581396,
+        "2024": -0.01839999999999996,
+        "2025": 2.076140350877193
+      },
+      "complete_scenarios": 3,
+      "attempted_scenarios": 64,
+      "complete_mean_delta": 1.0666666666666653
+    }
+  ],
+  "common_weeks": [
+    {
+      "format": "8_combined",
+      "n": 152,
+      "mean_delta": [
+        {
+          "arm": "adp_weekly",
+          "reference": "adp_static",
+          "mean": -0.30828947368421067
+        },
+        {
+          "arm": "adaptive_weekly",
+          "reference": "adp_weekly",
+          "mean": 3.203157894736842
+        },
+        {
+          "arm": "adp_waiver",
+          "reference": "adp_weekly",
+          "mean": -0.06592105263157882
+        },
+        {
+          "arm": "adaptive_waiver",
+          "reference": "adaptive_weekly",
+          "mean": -1.4044736842105263
+        },
+        {
+          "arm": "adaptive_waiver",
+          "reference": "adp_static",
+          "mean": 1.490394736842105
+        },
+        {
+          "arm": "adaptive_waiver",
+          "reference": "adp_waiver",
+          "mean": 1.8646052631578949
+        }
+      ]
+    },
+    {
+      "format": "12_standard",
+      "n": 189,
+      "mean_delta": [
+        {
+          "arm": "adp_weekly",
+          "reference": "adp_static",
+          "mean": 0.3282539682539682
+        },
+        {
+          "arm": "adaptive_weekly",
+          "reference": "adp_weekly",
+          "mean": 1.2980952380952377
+        },
+        {
+          "arm": "adp_waiver",
+          "reference": "adp_weekly",
+          "mean": 0.14201058201058187
+        },
+        {
+          "arm": "adaptive_waiver",
+          "reference": "adaptive_weekly",
+          "mean": -0.5969312169312171
+        },
+        {
+          "arm": "adaptive_waiver",
+          "reference": "adp_static",
+          "mean": 1.0294179894179893
+        },
+        {
+          "arm": "adaptive_waiver",
+          "reference": "adp_waiver",
+          "mean": 0.5591534391534392
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "format": "12_standard",
+      "arm": "adaptive_waiver",
+      "attempts": 1344,
+      "full_actual": 489,
+      "moves": 937,
+      "missing_starters": 1427
+    },
+    {
+      "format": "12_standard",
+      "arm": "adaptive_weekly",
+      "attempts": 1344,
+      "full_actual": 360,
+      "moves": 0,
+      "missing_starters": 1827
+    },
+    {
+      "format": "12_standard",
+      "arm": "adp_static",
+      "attempts": 1344,
+      "full_actual": 300,
+      "moves": 0,
+      "missing_starters": 2090
+    },
+    {
+      "format": "12_standard",
+      "arm": "adp_waiver",
+      "attempts": 1344,
+      "full_actual": 423,
+      "moves": 968,
+      "missing_starters": 1533
+    },
+    {
+      "format": "12_standard",
+      "arm": "adp_weekly",
+      "attempts": 1344,
+      "full_actual": 326,
+      "moves": 0,
+      "missing_starters": 1891
+    },
+    {
+      "format": "8_combined",
+      "arm": "adaptive_waiver",
+      "attempts": 896,
+      "full_actual": 368,
+      "moves": 641,
+      "missing_starters": 792
+    },
+    {
+      "format": "8_combined",
+      "arm": "adaptive_weekly",
+      "attempts": 896,
+      "full_actual": 281,
+      "moves": 0,
+      "missing_starters": 1022
+    },
+    {
+      "format": "8_combined",
+      "arm": "adp_static",
+      "attempts": 896,
+      "full_actual": 251,
+      "moves": 0,
+      "missing_starters": 1183
+    },
+    {
+      "format": "8_combined",
+      "arm": "adp_waiver",
+      "attempts": 896,
+      "full_actual": 357,
+      "moves": 649,
+      "missing_starters": 813
+    },
+    {
+      "format": "8_combined",
+      "arm": "adp_weekly",
+      "attempts": 896,
+      "full_actual": 315,
+      "moves": 0,
+      "missing_starters": 980
+    }
+  ],
+  "limits": [
+    "Synthetic rooms and ADP source from 12-team mock drafts; shallow benches; no K/DST.",
+    "Weeks 1\u201314 only; no playoffs or championship claims; no opponent waivers/trades.",
+    "Earlier weeks only, but archived stats and mapping are retrospective, not point-in-time feeds.",
+    "No pregame injury/bye inputs; unknown outcomes not zeros; pairwise missing contrasts unresolved.",
+    "Simple exploratory weekly and waiver rules, not the exact prior acquisition/lineup models.",
+    "Reuse of historical seasons; no independent production or ESPN validation."
+  ]
+}
