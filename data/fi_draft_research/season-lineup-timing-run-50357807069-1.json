@@ -1,0 +1,2370 @@
+{
+  "experiment": "FI-SEASON-004",
+  "status": "EXPLORATORY_TIMING_AWARE_FIXED_ROSTERS",
+  "source_run": 50346430938,
+  "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "source_frozen_roster_weeks": 3920,
+  "blind_lineup_exact_replays": 3920,
+  "prior_evidence_exact_replays": 6480,
+  "historical_team_guess_coverage": 0.9140068818224965,
+  "team_conflict_weeks_excluded": 3,
+  "tests_passed": true,
+  "comparisons": [
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_baseline",
+      "reference": "week_lock",
+      "attempts": 1176,
+      "resolved": 997,
+      "changed_resolved": 0,
+      "mean_delta": 0.0,
+      "changed_mean": null,
+      "wins": 0,
+      "losses": 0,
+      "years_positive": 0,
+      "years": 7,
+      "by_year": {
+        "2018": 0.0,
+        "2019": 0.0,
+        "2020": 0.0,
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "complete_scenarios": 15,
+      "complete_mean_delta": 0.0
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_component",
+      "reference": "blind",
+      "attempts": 1176,
+      "resolved": 908,
+      "changed_resolved": 418,
+      "mean_delta": 3.629559471365639,
+      "changed_mean": 7.884306220095694,
+      "wins": 255,
+      "losses": 60,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 6.336480000000001,
+        "2019": 2.5571653543307087,
+        "2020": 3.982877697841727,
+        "2021": 3.019830508474576,
+        "2022": 3.6183941605839416,
+        "2023": 1.943065693430657,
+        "2024": 4.05552
+      },
+      "complete_scenarios": 6,
+      "complete_mean_delta": 40.63333333333333
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_component",
+      "reference": "rolling_baseline",
+      "attempts": 1176,
+      "resolved": 1130,
+      "changed_resolved": 152,
+      "mean_delta": -0.25550442477876106,
+      "changed_mean": -1.8994736842105264,
+      "wins": 63,
+      "losses": 89,
+      "years_positive": 2,
+      "years": 7,
+      "by_year": {
+        "2018": 1.0083333333333333,
+        "2019": 0.16628930817610058,
+        "2020": -0.4952147239263804,
+        "2021": -0.3424050632911392,
+        "2022": -0.2628395061728394,
+        "2023": -1.0691025641025642,
+        "2024": -0.8559756097560975
+      },
+      "complete_scenarios": 57,
+      "complete_mean_delta": -0.06140350877193007
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "arm": "week_lock",
+      "reference": "blind",
+      "attempts": 1176,
+      "resolved": 1108,
+      "changed_resolved": 378,
+      "mean_delta": 3.7122021660649818,
+      "changed_mean": 10.881269841269843,
+      "wins": 246,
+      "losses": 0,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 4.201410256410256,
+        "2019": 2.8396129032258064,
+        "2020": 4.4874534161490685,
+        "2021": 3.300886075949367,
+        "2022": 3.4706832298136643,
+        "2023": 2.815403726708075,
+        "2024": 4.881282051282051
+      },
+      "complete_scenarios": 37,
+      "complete_mean_delta": 54.12432432432431
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_baseline",
+      "reference": "week_lock",
+      "attempts": 1176,
+      "resolved": 988,
+      "changed_resolved": 0,
+      "mean_delta": 0.0,
+      "changed_mean": null,
+      "wins": 0,
+      "losses": 0,
+      "years_positive": 0,
+      "years": 7,
+      "by_year": {
+        "2018": 0.0,
+        "2019": 0.0,
+        "2020": 0.0,
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "complete_scenarios": 10,
+      "complete_mean_delta": 0.0
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_component",
+      "reference": "blind",
+      "attempts": 1176,
+      "resolved": 913,
+      "changed_resolved": 436,
+      "mean_delta": 3.9927272727272722,
+      "changed_mean": 8.36091743119266,
+      "wins": 285,
+      "losses": 54,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 6.227407407407408,
+        "2019": 3.772605042016807,
+        "2020": 3.353333333333333,
+        "2021": 2.7970967741935486,
+        "2022": 4.00388489208633,
+        "2023": 2.9555244755244754,
+        "2024": 4.686470588235294
+      },
+      "complete_scenarios": 6,
+      "complete_mean_delta": 57.46666666666667
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_component",
+      "reference": "rolling_baseline",
+      "attempts": 1176,
+      "resolved": 1144,
+      "changed_resolved": 151,
+      "mean_delta": -0.042814685314685366,
+      "changed_mean": -0.3243708609271527,
+      "wins": 72,
+      "losses": 78,
+      "years_positive": 2,
+      "years": 7,
+      "by_year": {
+        "2018": 1.2716363636363637,
+        "2019": -0.14156626506024098,
+        "2020": -0.6460377358490567,
+        "2021": -0.42085365853658535,
+        "2022": 0.08271604938271607,
+        "2023": -0.18223602484472057,
+        "2024": -0.2851497005988024
+      },
+      "complete_scenarios": 59,
+      "complete_mean_delta": 0.9989830508474574
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "arm": "week_lock",
+      "reference": "blind",
+      "attempts": 1176,
+      "resolved": 1103,
+      "changed_resolved": 402,
+      "mean_delta": 3.7979147778785136,
+      "changed_mean": 10.420646766169154,
+      "wins": 263,
+      "losses": 1,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 4.392129032258064,
+        "2019": 4.282692307692308,
+        "2020": 4.015066666666667,
+        "2021": 2.7415286624203823,
+        "2022": 3.61320987654321,
+        "2023": 2.8085714285714287,
+        "2024": 4.75320987654321
+      },
+      "complete_scenarios": 41,
+      "complete_mean_delta": 54.70926829268293
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_baseline",
+      "reference": "week_lock",
+      "attempts": 784,
+      "resolved": 689,
+      "changed_resolved": 0,
+      "mean_delta": 0.0,
+      "changed_mean": null,
+      "wins": 0,
+      "losses": 0,
+      "years_positive": 0,
+      "years": 7,
+      "by_year": {
+        "2018": 0.0,
+        "2019": 0.0,
+        "2020": 0.0,
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "complete_scenarios": 11,
+      "complete_mean_delta": 0.0
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_component",
+      "reference": "blind",
+      "attempts": 784,
+      "resolved": 633,
+      "changed_resolved": 278,
+      "mean_delta": 4.296461295418641,
+      "changed_mean": 9.782949640287772,
+      "wins": 186,
+      "losses": 46,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 6.686516853932584,
+        "2019": 3.0520454545454543,
+        "2020": 3.0535483870967743,
+        "2021": 4.920952380952381,
+        "2022": 4.737802197802198,
+        "2023": 3.0353846153846153,
+        "2024": 4.902619047619048
+      },
+      "complete_scenarios": 5,
+      "complete_mean_delta": 46.483999999999995
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_component",
+      "reference": "rolling_baseline",
+      "attempts": 784,
+      "resolved": 752,
+      "changed_resolved": 112,
+      "mean_delta": -0.09683510638297875,
+      "changed_mean": -0.6501785714285714,
+      "wins": 45,
+      "losses": 67,
+      "years_positive": 3,
+      "years": 7,
+      "by_year": {
+        "2018": 1.7774074074074073,
+        "2019": 0.06095238095238089,
+        "2020": 0.037678571428571436,
+        "2021": -0.3494339622641508,
+        "2022": -0.8887272727272727,
+        "2023": -0.558909090909091,
+        "2024": -0.7833663366336634
+      },
+      "complete_scenarios": 35,
+      "complete_mean_delta": -0.2422857142857138
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "arm": "week_lock",
+      "reference": "blind",
+      "attempts": 784,
+      "resolved": 737,
+      "changed_resolved": 223,
+      "mean_delta": 4.167734056987788,
+      "changed_mean": 13.774080717488788,
+      "wins": 168,
+      "losses": 0,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 4.003396226415094,
+        "2019": 3.1261386138613863,
+        "2020": 3.6921904761904765,
+        "2021": 4.953018867924528,
+        "2022": 5.146915887850468,
+        "2023": 3.592,
+        "2024": 4.588224299065421
+      },
+      "complete_scenarios": 24,
+      "complete_mean_delta": 67.45916666666666
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_baseline",
+      "reference": "week_lock",
+      "attempts": 784,
+      "resolved": 671,
+      "changed_resolved": 0,
+      "mean_delta": 0.0,
+      "changed_mean": null,
+      "wins": 0,
+      "losses": 0,
+      "years_positive": 0,
+      "years": 7,
+      "by_year": {
+        "2018": 0.0,
+        "2019": 0.0,
+        "2020": 0.0,
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "complete_scenarios": 9,
+      "complete_mean_delta": 0.0
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_component",
+      "reference": "blind",
+      "attempts": 784,
+      "resolved": 636,
+      "changed_resolved": 289,
+      "mean_delta": 4.47,
+      "changed_mean": 9.837093425605536,
+      "wins": 188,
+      "losses": 51,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 7.384285714285714,
+        "2019": 2.5942857142857143,
+        "2020": 4.7336708860759495,
+        "2021": 5.164943820224719,
+        "2022": 4.341935483870968,
+        "2023": 3.5677777777777777,
+        "2024": 3.9543478260869565
+      },
+      "complete_scenarios": 5,
+      "complete_mean_delta": 53.82000000000001
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_component",
+      "reference": "rolling_baseline",
+      "attempts": 784,
+      "resolved": 763,
+      "changed_resolved": 107,
+      "mean_delta": -0.04508519003931845,
+      "changed_mean": -0.32149532710280393,
+      "wins": 46,
+      "losses": 61,
+      "years_positive": 3,
+      "years": 7,
+      "by_year": {
+        "2018": 1.1377981651376146,
+        "2019": 0.14545454545454545,
+        "2020": 1.2579245283018867,
+        "2021": -0.6831192660550459,
+        "2022": -0.7491891891891892,
+        "2023": -0.6646846846846847,
+        "2024": -0.7136448598130841
+      },
+      "complete_scenarios": 42,
+      "complete_mean_delta": -2.5538095238095244
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "arm": "week_lock",
+      "reference": "blind",
+      "attempts": 784,
+      "resolved": 748,
+      "changed_resolved": 234,
+      "mean_delta": 4.466978609625668,
+      "changed_mean": 14.279059829059829,
+      "wins": 174,
+      "losses": 0,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 4.833846153846154,
+        "2019": 2.344190476190476,
+        "2020": 4.109622641509434,
+        "2021": 6.794444444444444,
+        "2022": 4.7551851851851845,
+        "2023": 4.173636363636364,
+        "2024": 4.208971962616823
+      },
+      "complete_scenarios": 30,
+      "complete_mean_delta": 63.192666666666675
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_baseline",
+      "reference": "week_lock",
+      "attempts": 1176,
+      "resolved": 1134,
+      "changed_resolved": 137,
+      "mean_delta": 0.40506172839506177,
+      "changed_mean": 3.3528467153284676,
+      "wins": 33,
+      "losses": 0,
+      "years_positive": 6,
+      "years": 7,
+      "by_year": {
+        "2018": 0.0,
+        "2019": 0.09999999999999999,
+        "2020": 0.3410714285714286,
+        "2021": 1.209156626506024,
+        "2022": 0.38349397590361445,
+        "2023": 0.3444047619047619,
+        "2024": 0.38083832335329343
+      },
+      "complete_scenarios": 63,
+      "complete_mean_delta": 6.18
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_component",
+      "reference": "blind",
+      "attempts": 1176,
+      "resolved": 1056,
+      "changed_resolved": 566,
+      "mean_delta": 4.376685606060605,
+      "changed_mean": 8.165689045936396,
+      "wins": 342,
+      "losses": 72,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 6.336480000000001,
+        "2019": 3.650135135135135,
+        "2020": 4.711358024691358,
+        "2021": 5.204313725490196,
+        "2022": 3.7900645161290325,
+        "2023": 2.5038709677419355,
+        "2024": 4.774936708860759
+      },
+      "complete_scenarios": 33,
+      "complete_mean_delta": 59.53999999999999
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_component",
+      "reference": "rolling_baseline",
+      "attempts": 1176,
+      "resolved": 1131,
+      "changed_resolved": 153,
+      "mean_delta": -0.27727674624226345,
+      "changed_mean": -2.0496732026143794,
+      "wins": 63,
+      "losses": 90,
+      "years_positive": 2,
+      "years": 7,
+      "by_year": {
+        "2018": 1.0083333333333333,
+        "2019": 0.16628930817610058,
+        "2020": -0.4952147239263804,
+        "2021": -0.3424050632911392,
+        "2022": -0.2628395061728394,
+        "2023": -1.220764331210191,
+        "2024": -0.8559756097560975
+      },
+      "complete_scenarios": 57,
+      "complete_mean_delta": -0.06140350877193007
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "arm": "week_lock",
+      "reference": "blind",
+      "attempts": 1176,
+      "resolved": 1143,
+      "changed_resolved": 413,
+      "mean_delta": 3.975905511811024,
+      "changed_mean": 11.003535108958838,
+      "wins": 271,
+      "losses": 0,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 4.201410256410256,
+        "2019": 3.302699386503068,
+        "2020": 4.710538922155688,
+        "2021": 3.937212121212121,
+        "2022": 3.449570552147239,
+        "2023": 3.25,
+        "2024": 4.985398773006135
+      },
+      "complete_scenarios": 59,
+      "complete_mean_delta": 57.85423728813559
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_baseline",
+      "reference": "week_lock",
+      "attempts": 1176,
+      "resolved": 1144,
+      "changed_resolved": 156,
+      "mean_delta": 0.7286538461538461,
+      "changed_mean": 5.343461538461539,
+      "wins": 56,
+      "losses": 0,
+      "years_positive": 6,
+      "years": 7,
+      "by_year": {
+        "2018": 0.0,
+        "2019": 1.1147500000000001,
+        "2020": 0.7714285714285714,
+        "2021": 1.0465060240963855,
+        "2022": 0.9700000000000001,
+        "2023": 0.3771428571428571,
+        "2024": 0.7635928143712575
+      },
+      "complete_scenarios": 61,
+      "complete_mean_delta": 11.935737704918031
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_component",
+      "reference": "blind",
+      "attempts": 1176,
+      "resolved": 1071,
+      "changed_resolved": 594,
+      "mean_delta": 4.679626517273575,
+      "changed_mean": 8.437508417508418,
+      "wins": 374,
+      "losses": 64,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 6.227407407407408,
+        "2019": 5.708104575163399,
+        "2020": 4.042567567567567,
+        "2021": 3.7054777070063696,
+        "2022": 4.800379746835444,
+        "2023": 3.2063694267515923,
+        "2024": 5.251042944785276
+      },
+      "complete_scenarios": 29,
+      "complete_mean_delta": 60.98413793103448
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_component",
+      "reference": "rolling_baseline",
+      "attempts": 1176,
+      "resolved": 1145,
+      "changed_resolved": 152,
+      "mean_delta": -0.04749344978165943,
+      "changed_mean": -0.3577631578947371,
+      "wins": 72,
+      "losses": 79,
+      "years_positive": 2,
+      "years": 7,
+      "by_year": {
+        "2018": 1.2716363636363637,
+        "2019": -0.14156626506024098,
+        "2020": -0.6460377358490567,
+        "2021": -0.42085365853658535,
+        "2022": 0.049079754601227,
+        "2023": -0.18223602484472057,
+        "2024": -0.2851497005988024
+      },
+      "complete_scenarios": 59,
+      "complete_mean_delta": 0.9989830508474574
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "arm": "week_lock",
+      "reference": "blind",
+      "attempts": 1176,
+      "resolved": 1130,
+      "changed_resolved": 429,
+      "mean_delta": 3.826088495575221,
+      "changed_mean": 10.07804195804196,
+      "wins": 274,
+      "losses": 1,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 4.392129032258064,
+        "2019": 4.457668711656442,
+        "2020": 3.841146496815287,
+        "2021": 2.9588957055214724,
+        "2022": 3.591042944785276,
+        "2023": 2.862073170731707,
+        "2024": 4.703151515151515
+      },
+      "complete_scenarios": 50,
+      "complete_mean_delta": 55.211999999999996
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_baseline",
+      "reference": "week_lock",
+      "attempts": 784,
+      "resolved": 767,
+      "changed_resolved": 78,
+      "mean_delta": 0.6226857887874837,
+      "changed_mean": 6.1230769230769235,
+      "wins": 28,
+      "losses": 0,
+      "years_positive": 5,
+      "years": 7,
+      "by_year": {
+        "2018": 0.0,
+        "2019": 0.4035714285714286,
+        "2020": 0.26339285714285715,
+        "2021": 1.0071428571428571,
+        "2022": 1.1901785714285715,
+        "2023": 0.0,
+        "2024": 1.4254545454545455
+      },
+      "complete_scenarios": 46,
+      "complete_mean_delta": 9.610869565217392
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_component",
+      "reference": "blind",
+      "attempts": 784,
+      "resolved": 710,
+      "changed_resolved": 355,
+      "mean_delta": 5.000281690140845,
+      "changed_mean": 10.00056338028169,
+      "wins": 238,
+      "losses": 48,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 6.686516853932584,
+        "2019": 3.768125,
+        "2020": 3.9600000000000004,
+        "2021": 5.921568627450981,
+        "2022": 5.6033644859813085,
+        "2023": 3.5374311926605504,
+        "2024": 5.862061855670103
+      },
+      "complete_scenarios": 21,
+      "complete_mean_delta": 64.75238095238095
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_component",
+      "reference": "rolling_baseline",
+      "attempts": 784,
+      "resolved": 752,
+      "changed_resolved": 112,
+      "mean_delta": -0.09683510638297875,
+      "changed_mean": -0.6501785714285714,
+      "wins": 45,
+      "losses": 67,
+      "years_positive": 3,
+      "years": 7,
+      "by_year": {
+        "2018": 1.7774074074074073,
+        "2019": 0.06095238095238089,
+        "2020": 0.037678571428571436,
+        "2021": -0.3494339622641508,
+        "2022": -0.8887272727272727,
+        "2023": -0.558909090909091,
+        "2024": -0.7833663366336634
+      },
+      "complete_scenarios": 35,
+      "complete_mean_delta": -0.2422857142857138
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "arm": "week_lock",
+      "reference": "blind",
+      "attempts": 784,
+      "resolved": 757,
+      "changed_resolved": 243,
+      "mean_delta": 4.210726552179657,
+      "changed_mean": 13.11736625514403,
+      "wins": 175,
+      "losses": 0,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 4.003396226415094,
+        "2019": 3.2450485436893204,
+        "2020": 3.6534545454545455,
+        "2021": 4.861296296296296,
+        "2022": 5.174495412844037,
+        "2023": 4.0275675675675675,
+        "2024": 4.463090909090909
+      },
+      "complete_scenarios": 34,
+      "complete_mean_delta": 64.01588235294118
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_baseline",
+      "reference": "week_lock",
+      "attempts": 784,
+      "resolved": 758,
+      "changed_resolved": 87,
+      "mean_delta": 0.6967810026385225,
+      "changed_mean": 6.070804597701149,
+      "wins": 34,
+      "losses": 0,
+      "years_positive": 5,
+      "years": 7,
+      "by_year": {
+        "2018": 0.0,
+        "2019": 1.3788990825688074,
+        "2020": 0.22972972972972974,
+        "2021": 1.0232142857142856,
+        "2022": 1.1290909090909091,
+        "2023": 0.0,
+        "2024": 1.0139285714285715
+      },
+      "complete_scenarios": 41,
+      "complete_mean_delta": 10.325853658536586
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_component",
+      "reference": "blind",
+      "attempts": 784,
+      "resolved": 722,
+      "changed_resolved": 375,
+      "mean_delta": 5.471994459833795,
+      "changed_mean": 10.535413333333333,
+      "wins": 250,
+      "losses": 51,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 7.384285714285714,
+        "2019": 4.27188679245283,
+        "2020": 6.007450980392157,
+        "2021": 7.50785046728972,
+        "2022": 4.911009174311927,
+        "2023": 3.8101818181818183,
+        "2024": 4.876538461538462
+      },
+      "complete_scenarios": 28,
+      "complete_mean_delta": 71.50500000000001
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_component",
+      "reference": "rolling_baseline",
+      "attempts": 784,
+      "resolved": 763,
+      "changed_resolved": 107,
+      "mean_delta": -0.04508519003931845,
+      "changed_mean": -0.32149532710280393,
+      "wins": 46,
+      "losses": 61,
+      "years_positive": 3,
+      "years": 7,
+      "by_year": {
+        "2018": 1.1377981651376146,
+        "2019": 0.14545454545454545,
+        "2020": 1.2579245283018867,
+        "2021": -0.6831192660550459,
+        "2022": -0.7491891891891892,
+        "2023": -0.6646846846846847,
+        "2024": -0.7136448598130841
+      },
+      "complete_scenarios": 42,
+      "complete_mean_delta": -2.5538095238095244
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "arm": "week_lock",
+      "reference": "blind",
+      "attempts": 784,
+      "resolved": 763,
+      "changed_resolved": 249,
+      "mean_delta": 4.548466579292268,
+      "changed_mean": 13.937670682730921,
+      "wins": 183,
+      "losses": 0,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 4.833846153846154,
+        "2019": 2.581261261261261,
+        "2020": 4.164403669724771,
+        "2021": 6.9381818181818184,
+        "2022": 4.735090909090909,
+        "2023": 4.400892857142858,
+        "2024": 4.208971962616823
+      },
+      "complete_scenarios": 40,
+      "complete_mean_delta": 64.0155
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_baseline",
+      "reference": "week_lock",
+      "attempts": 1176,
+      "resolved": 1175,
+      "changed_resolved": 178,
+      "mean_delta": 0.5844595744680852,
+      "changed_mean": 3.8580898876404497,
+      "wins": 50,
+      "losses": 0,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 1.1535714285714287,
+        "2019": 0.29642857142857143,
+        "2020": 0.3410714285714286,
+        "2021": 1.2019161676646706,
+        "2022": 0.3789285714285714,
+        "2023": 0.3444047619047619,
+        "2024": 0.37857142857142856
+      },
+      "complete_scenarios": 83,
+      "complete_mean_delta": 7.84867469879518
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_component",
+      "reference": "blind",
+      "attempts": 1176,
+      "resolved": 1145,
+      "changed_resolved": 655,
+      "mean_delta": 4.251056768558952,
+      "changed_mean": 7.431236641221374,
+      "wins": 377,
+      "losses": 92,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 6.8475949367088615,
+        "2019": 3.72687898089172,
+        "2020": 4.861547619047619,
+        "2021": 4.804121212121212,
+        "2022": 3.682360248447205,
+        "2023": 1.5675000000000001,
+        "2024": 4.373809523809523
+      },
+      "complete_scenarios": 70,
+      "complete_mean_delta": 56.36971428571429
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_component",
+      "reference": "rolling_baseline",
+      "attempts": 1176,
+      "resolved": 1160,
+      "changed_resolved": 182,
+      "mean_delta": -0.38581034482758625,
+      "changed_mean": -2.4590109890109892,
+      "wins": 70,
+      "losses": 109,
+      "years_positive": 2,
+      "years": 7,
+      "by_year": {
+        "2018": 1.0083333333333333,
+        "2019": 0.16628930817610058,
+        "2020": -0.16202380952380957,
+        "2021": -0.3879041916167665,
+        "2022": -0.2628395061728394,
+        "2023": -2.0798809523809525,
+        "2024": -0.9486904761904762
+      },
+      "complete_scenarios": 77,
+      "complete_mean_delta": -5.402077922077922
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "arm": "week_lock",
+      "reference": "blind",
+      "attempts": 1176,
+      "resolved": 1162,
+      "changed_resolved": 432,
+      "mean_delta": 4.00750430292599,
+      "changed_mean": 10.779444444444444,
+      "wins": 278,
+      "losses": 0,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 4.471012658227848,
+        "2019": 3.3110843373493974,
+        "2020": 4.6825,
+        "2021": 3.9325748502994013,
+        "2022": 3.423832335329341,
+        "2023": 3.3029761904761905,
+        "2024": 4.943928571428571
+      },
+      "complete_scenarios": 74,
+      "complete_mean_delta": 56.36216216216215
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_baseline",
+      "reference": "week_lock",
+      "attempts": 1176,
+      "resolved": 1175,
+      "changed_resolved": 187,
+      "mean_delta": 0.8034723404255318,
+      "changed_mean": 5.04855614973262,
+      "wins": 66,
+      "losses": 0,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 0.3172619047619048,
+        "2019": 1.4021428571428571,
+        "2020": 0.7714285714285714,
+        "2021": 1.034047619047619,
+        "2022": 0.9641916167664671,
+        "2023": 0.3771428571428571,
+        "2024": 0.759047619047619
+      },
+      "complete_scenarios": 83,
+      "complete_mean_delta": 11.374457831325302
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_component",
+      "reference": "blind",
+      "attempts": 1176,
+      "resolved": 1162,
+      "changed_resolved": 685,
+      "mean_delta": 4.522616179001722,
+      "changed_mean": 7.671941605839415,
+      "wins": 405,
+      "losses": 83,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 5.99275,
+        "2019": 5.688848484848485,
+        "2020": 4.401204819277108,
+        "2021": 3.4327380952380957,
+        "2022": 4.244071856287425,
+        "2023": 2.8208333333333333,
+        "2024": 5.1655952380952375
+      },
+      "complete_scenarios": 74,
+      "complete_mean_delta": 62.41351351351353
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_component",
+      "reference": "rolling_baseline",
+      "attempts": 1176,
+      "resolved": 1170,
+      "changed_resolved": 177,
+      "mean_delta": -0.06690598290598296,
+      "changed_mean": -0.4422598870056499,
+      "wins": 82,
+      "losses": 94,
+      "years_positive": 2,
+      "years": 7,
+      "by_year": {
+        "2018": 1.32,
+        "2019": -0.14156626506024098,
+        "2020": 0.12982035928143704,
+        "2021": -0.4911904761904762,
+        "2022": -0.4251497005988024,
+        "2023": -0.435952380952381,
+        "2024": -0.4096428571428572
+      },
+      "complete_scenarios": 80,
+      "complete_mean_delta": -1.0375000000000003
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "arm": "week_lock",
+      "reference": "blind",
+      "attempts": 1176,
+      "resolved": 1167,
+      "changed_resolved": 466,
+      "mean_delta": 3.8030334190231367,
+      "changed_mean": 9.523905579399143,
+      "wins": 282,
+      "losses": 1,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 4.277654320987654,
+        "2019": 4.3508982035928145,
+        "2020": 3.721077844311377,
+        "2021": 2.8898809523809526,
+        "2022": 3.7050299401197604,
+        "2023": 2.879642857142857,
+        "2024": 4.816190476190476
+      },
+      "complete_scenarios": 76,
+      "complete_mean_delta": 52.59815789473684
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_baseline",
+      "reference": "week_lock",
+      "attempts": 784,
+      "resolved": 784,
+      "changed_resolved": 95,
+      "mean_delta": 0.7420918367346939,
+      "changed_mean": 6.124210526315789,
+      "wins": 34,
+      "losses": 0,
+      "years_positive": 6,
+      "years": 7,
+      "by_year": {
+        "2018": 0.9303571428571429,
+        "2019": 0.4035714285714286,
+        "2020": 0.26339285714285715,
+        "2021": 1.0071428571428571,
+        "2022": 1.1901785714285715,
+        "2023": 0.0,
+        "2024": 1.4000000000000001
+      },
+      "complete_scenarios": 56,
+      "complete_mean_delta": 10.389285714285714
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_component",
+      "reference": "blind",
+      "attempts": 784,
+      "resolved": 760,
+      "changed_resolved": 405,
+      "mean_delta": 4.610315789473685,
+      "changed_mean": 8.651456790123458,
+      "wins": 255,
+      "losses": 65,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 6.939238095238095,
+        "2019": 3.57469387755102,
+        "2020": 3.8892857142857147,
+        "2021": 5.788214285714285,
+        "2022": 5.6133944954128445,
+        "2023": 3.4167857142857145,
+        "2024": 3.093571428571429
+      },
+      "complete_scenarios": 46,
+      "complete_mean_delta": 65.03391304347826
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_component",
+      "reference": "rolling_baseline",
+      "attempts": 784,
+      "resolved": 771,
+      "changed_resolved": 131,
+      "mean_delta": -0.3746562905317769,
+      "changed_mean": -2.2050381679389313,
+      "wins": 50,
+      "losses": 81,
+      "years_positive": 4,
+      "years": 7,
+      "by_year": {
+        "2018": 1.7774074074074073,
+        "2019": 0.06095238095238089,
+        "2020": 0.037678571428571436,
+        "2021": 0.09339285714285728,
+        "2022": -0.8887272727272727,
+        "2023": -0.7435714285714287,
+        "2024": -2.8648214285714286
+      },
+      "complete_scenarios": 48,
+      "complete_mean_delta": -6.579166666666667
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "arm": "week_lock",
+      "reference": "blind",
+      "attempts": 784,
+      "resolved": 773,
+      "changed_resolved": 259,
+      "mean_delta": 4.199767141009056,
+      "changed_mean": 12.534440154440155,
+      "wins": 180,
+      "losses": 0,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 3.9675229357798165,
+        "2019": 3.1832380952380954,
+        "2020": 3.588214285714286,
+        "2021": 4.687678571428571,
+        "2022": 5.192072072072072,
+        "2023": 4.160357142857142,
+        "2024": 4.558392857142858
+      },
+      "complete_scenarios": 49,
+      "complete_mean_delta": 59.69632653061224
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_baseline",
+      "reference": "week_lock",
+      "attempts": 784,
+      "resolved": 782,
+      "changed_resolved": 111,
+      "mean_delta": 0.8542966751918157,
+      "changed_mean": 6.018558558558558,
+      "wins": 42,
+      "losses": 0,
+      "years_positive": 6,
+      "years": 7,
+      "by_year": {
+        "2018": 1.2603603603603601,
+        "2019": 1.3419642857142857,
+        "2020": 0.22767857142857142,
+        "2021": 1.0232142857142856,
+        "2022": 1.118918918918919,
+        "2023": 0.0,
+        "2024": 1.0139285714285715
+      },
+      "complete_scenarios": 54,
+      "complete_mean_delta": 12.10296296296296
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_component",
+      "reference": "blind",
+      "attempts": 784,
+      "resolved": 773,
+      "changed_resolved": 426,
+      "mean_delta": 5.339896507115135,
+      "changed_mean": 9.689530516431924,
+      "wins": 269,
+      "losses": 57,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 7.189158878504673,
+        "2019": 4.184864864864864,
+        "2020": 5.8190740740740745,
+        "2021": 7.307142857142857,
+        "2022": 5.062162162162162,
+        "2023": 3.8332142857142855,
+        "2024": 4.070535714285714
+      },
+      "complete_scenarios": 49,
+      "complete_mean_delta": 74.20489795918367
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_component",
+      "reference": "rolling_baseline",
+      "attempts": 784,
+      "resolved": 777,
+      "changed_resolved": 121,
+      "mean_delta": -0.047747747747747704,
+      "changed_mean": -0.3066115702479338,
+      "wins": 55,
+      "losses": 66,
+      "years_positive": 3,
+      "years": 7,
+      "by_year": {
+        "2018": 1.151090909090909,
+        "2019": 0.24954954954954955,
+        "2020": 1.3673394495412845,
+        "2021": -0.7651785714285714,
+        "2022": -0.7491891891891892,
+        "2023": -0.5676785714285715,
+        "2024": -0.9644642857142857
+      },
+      "complete_scenarios": 50,
+      "complete_mean_delta": -3.3244000000000007
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "arm": "week_lock",
+      "reference": "blind",
+      "attempts": 784,
+      "resolved": 778,
+      "changed_resolved": 264,
+      "mean_delta": 4.494575835475578,
+      "changed_mean": 13.245378787878787,
+      "wins": 184,
+      "losses": 0,
+      "years_positive": 7,
+      "years": 7,
+      "by_year": {
+        "2018": 4.654814814814815,
+        "2019": 2.5582142857142856,
+        "2020": 4.089369369369369,
+        "2021": 7.049107142857143,
+        "2022": 4.692432432432432,
+        "2023": 4.400892857142858,
+        "2024": 4.021071428571429
+      },
+      "complete_scenarios": 51,
+      "complete_mean_delta": 64.08274509803923
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_baseline",
+      "reference": "week_lock",
+      "attempts": 1176,
+      "resolved": 997,
+      "changed_resolved": 0,
+      "mean_delta": 0.0,
+      "changed_mean": null,
+      "wins": 0,
+      "losses": 0,
+      "years_positive": 0,
+      "years": 7,
+      "by_year": {
+        "2018": 0.0,
+        "2019": 0.0,
+        "2020": 0.0,
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "complete_scenarios": 15,
+      "complete_mean_delta": 0.0
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_component",
+      "reference": "blind",
+      "attempts": 1176,
+      "resolved": 576,
+      "changed_resolved": 86,
+      "mean_delta": 0.09534722222222225,
+      "changed_mean": 0.6386046511627911,
+      "wins": 42,
+      "losses": 44,
+      "years_positive": 4,
+      "years": 7,
+      "by_year": {
+        "2018": 2.4226470588235296,
+        "2019": 0.2783908045977011,
+        "2020": 0.29642857142857143,
+        "2021": 0.022739726027397263,
+        "2022": -0.18373626373626367,
+        "2023": -0.9840449438202247,
+        "2024": -0.6702380952380952
+      },
+      "complete_scenarios": 0,
+      "complete_mean_delta": null
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_component",
+      "reference": "rolling_baseline",
+      "attempts": 1176,
+      "resolved": 1127,
+      "changed_resolved": 149,
+      "mean_delta": -0.19334516415261757,
+      "changed_mean": -1.4624161073825508,
+      "wins": 63,
+      "losses": 86,
+      "years_positive": 2,
+      "years": 7,
+      "by_year": {
+        "2018": 1.0083333333333333,
+        "2019": 0.16628930817610058,
+        "2020": -0.061875000000000034,
+        "2021": -0.3424050632911392,
+        "2022": -0.2628395061728394,
+        "2023": -1.0691025641025642,
+        "2024": -0.8559756097560975
+      },
+      "complete_scenarios": 55,
+      "complete_mean_delta": 0.5025454545454542
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "arm": "week_lock",
+      "reference": "blind",
+      "attempts": 1176,
+      "resolved": 730,
+      "changed_resolved": 0,
+      "mean_delta": 0.0,
+      "changed_mean": null,
+      "wins": 0,
+      "losses": 0,
+      "years_positive": 0,
+      "years": 7,
+      "by_year": {
+        "2018": 0.0,
+        "2019": 0.0,
+        "2020": 0.0,
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "complete_scenarios": 0,
+      "complete_mean_delta": null
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_baseline",
+      "reference": "week_lock",
+      "attempts": 1176,
+      "resolved": 988,
+      "changed_resolved": 0,
+      "mean_delta": 0.0,
+      "changed_mean": null,
+      "wins": 0,
+      "losses": 0,
+      "years_positive": 0,
+      "years": 7,
+      "by_year": {
+        "2018": 0.0,
+        "2019": 0.0,
+        "2020": 0.0,
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "complete_scenarios": 10,
+      "complete_mean_delta": 0.0
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_component",
+      "reference": "blind",
+      "attempts": 1176,
+      "resolved": 554,
+      "changed_resolved": 77,
+      "mean_delta": 0.10335740072202164,
+      "changed_mean": 0.7436363636363635,
+      "wins": 38,
+      "losses": 39,
+      "years_positive": 2,
+      "years": 7,
+      "by_year": {
+        "2018": 2.219154929577465,
+        "2019": -0.2118918918918919,
+        "2020": -0.7400000000000001,
+        "2021": -0.16582278481012652,
+        "2022": 0.23529411764705888,
+        "2023": -0.20674157303370796,
+        "2024": -0.264494382022472
+      },
+      "complete_scenarios": 0,
+      "complete_mean_delta": null
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_component",
+      "reference": "rolling_baseline",
+      "attempts": 1176,
+      "resolved": 1142,
+      "changed_resolved": 149,
+      "mean_delta": -0.01504378283712789,
+      "changed_mean": -0.11530201342281902,
+      "wins": 72,
+      "losses": 76,
+      "years_positive": 2,
+      "years": 7,
+      "by_year": {
+        "2018": 1.2716363636363637,
+        "2019": -0.14156626506024098,
+        "2020": -0.45171974522293,
+        "2021": -0.42085365853658535,
+        "2022": 0.08271604938271607,
+        "2023": -0.18223602484472057,
+        "2024": -0.2851497005988024
+      },
+      "complete_scenarios": 59,
+      "complete_mean_delta": 0.9989830508474574
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "arm": "week_lock",
+      "reference": "blind",
+      "attempts": 1176,
+      "resolved": 701,
+      "changed_resolved": 0,
+      "mean_delta": 0.0,
+      "changed_mean": null,
+      "wins": 0,
+      "losses": 0,
+      "years_positive": 0,
+      "years": 7,
+      "by_year": {
+        "2018": 0.0,
+        "2019": 0.0,
+        "2020": 0.0,
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "complete_scenarios": 0,
+      "complete_mean_delta": null
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_baseline",
+      "reference": "week_lock",
+      "attempts": 784,
+      "resolved": 689,
+      "changed_resolved": 0,
+      "mean_delta": 0.0,
+      "changed_mean": null,
+      "wins": 0,
+      "losses": 0,
+      "years_positive": 0,
+      "years": 7,
+      "by_year": {
+        "2018": 0.0,
+        "2019": 0.0,
+        "2020": 0.0,
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "complete_scenarios": 11,
+      "complete_mean_delta": 0.0
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_component",
+      "reference": "blind",
+      "attempts": 784,
+      "resolved": 424,
+      "changed_resolved": 69,
+      "mean_delta": 0.07825471698113196,
+      "changed_mean": 0.48086956521739077,
+      "wins": 32,
+      "losses": 37,
+      "years_positive": 4,
+      "years": 7,
+      "by_year": {
+        "2018": 2.7871186440677964,
+        "2019": 0.4806060606060606,
+        "2020": 0.20492753623188406,
+        "2021": 0.14000000000000015,
+        "2022": -0.9649122807017544,
+        "2023": -0.7844117647058825,
+        "2024": -1.3778181818181818
+      },
+      "complete_scenarios": 0,
+      "complete_mean_delta": null
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "arm": "rolling_component",
+      "reference": "rolling_baseline",
+      "attempts": 784,
+      "resolved": 752,
+      "changed_resolved": 112,
+      "mean_delta": -0.09683510638297875,
+      "changed_mean": -0.6501785714285714,
+      "wins": 45,
+      "losses": 67,
+      "years_positive": 3,
+      "years": 7,
+      "by_year": {
+        "2018": 1.7774074074074073,
+        "2019": 0.06095238095238089,
+        "2020": 0.037678571428571436,
+        "2021": -0.3494339622641508,
+        "2022": -0.8887272727272727,
+        "2023": -0.558909090909091,
+        "2024": -0.7833663366336634
+      },
+      "complete_scenarios": 35,
+      "complete_mean_delta": -0.2422857142857138
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "arm": "week_lock",
+      "reference": "blind",
+      "attempts": 784,
+      "resolved": 514,
+      "changed_resolved": 0,
+      "mean_delta": 0.0,
+      "changed_mean": null,
+      "wins": 0,
+      "losses": 0,
+      "years_positive": 0,
+      "years": 7,
+      "by_year": {
+        "2018": 0.0,
+        "2019": 0.0,
+        "2020": 0.0,
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "complete_scenarios": 0,
+      "complete_mean_delta": null
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_baseline",
+      "reference": "week_lock",
+      "attempts": 784,
+      "resolved": 671,
+      "changed_resolved": 0,
+      "mean_delta": 0.0,
+      "changed_mean": null,
+      "wins": 0,
+      "losses": 0,
+      "years_positive": 0,
+      "years": 7,
+      "by_year": {
+        "2018": 0.0,
+        "2019": 0.0,
+        "2020": 0.0,
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "complete_scenarios": 9,
+      "complete_mean_delta": 0.0
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_component",
+      "reference": "blind",
+      "attempts": 784,
+      "resolved": 424,
+      "changed_resolved": 77,
+      "mean_delta": -0.11632075471698111,
+      "changed_mean": -0.6405194805194809,
+      "wins": 33,
+      "losses": 44,
+      "years_positive": 2,
+      "years": 7,
+      "by_year": {
+        "2018": 1.4938181818181815,
+        "2019": -0.0833846153846154,
+        "2020": 1.9803448275862072,
+        "2021": -1.5049122807017543,
+        "2022": -0.692982456140351,
+        "2023": -0.7740000000000001,
+        "2024": -0.9912903225806451
+      },
+      "complete_scenarios": 0,
+      "complete_mean_delta": null
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "arm": "rolling_component",
+      "reference": "rolling_baseline",
+      "attempts": 784,
+      "resolved": 763,
+      "changed_resolved": 107,
+      "mean_delta": -0.04508519003931845,
+      "changed_mean": -0.32149532710280393,
+      "wins": 46,
+      "losses": 61,
+      "years_positive": 3,
+      "years": 7,
+      "by_year": {
+        "2018": 1.1377981651376146,
+        "2019": 0.14545454545454545,
+        "2020": 1.2579245283018867,
+        "2021": -0.6831192660550459,
+        "2022": -0.7491891891891892,
+        "2023": -0.6646846846846847,
+        "2024": -0.7136448598130841
+      },
+      "complete_scenarios": 42,
+      "complete_mean_delta": -2.5538095238095244
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "arm": "week_lock",
+      "reference": "blind",
+      "attempts": 784,
+      "resolved": 514,
+      "changed_resolved": 0,
+      "mean_delta": 0.0,
+      "changed_mean": null,
+      "wins": 0,
+      "losses": 0,
+      "years_positive": 0,
+      "years": 7,
+      "by_year": {
+        "2018": 0.0,
+        "2019": 0.0,
+        "2020": 0.0,
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "complete_scenarios": 0,
+      "complete_mean_delta": null
+    }
+  ],
+  "common": [
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "n": 904,
+      "means": [
+        {
+          "arm": "week_lock",
+          "reference": "blind",
+          "mean": 3.742389380530973
+        },
+        {
+          "arm": "rolling_baseline",
+          "reference": "week_lock",
+          "mean": 0.0
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "rolling_baseline",
+          "mean": -0.13499999999999995
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "blind",
+          "mean": 3.6073893805309734
+        }
+      ]
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "n": 908,
+      "means": [
+        {
+          "arm": "week_lock",
+          "reference": "blind",
+          "mean": 3.958590308370044
+        },
+        {
+          "arm": "rolling_baseline",
+          "reference": "week_lock",
+          "mean": 0.0
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "rolling_baseline",
+          "mean": 0.036431718061673966
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "blind",
+          "mean": 3.995022026431718
+        }
+      ]
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "n": 624,
+      "means": [
+        {
+          "arm": "week_lock",
+          "reference": "blind",
+          "mean": 4.480192307692308
+        },
+        {
+          "arm": "rolling_baseline",
+          "reference": "week_lock",
+          "mean": 0.0
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "rolling_baseline",
+          "mean": -0.12176282051282054
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "blind",
+          "mean": 4.358429487179487
+        }
+      ]
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "n": 630,
+      "means": [
+        {
+          "arm": "week_lock",
+          "reference": "blind",
+          "mean": 4.617936507936508
+        },
+        {
+          "arm": "rolling_baseline",
+          "reference": "week_lock",
+          "mean": 0.0
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "rolling_baseline",
+          "mean": -0.16057142857142856
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "blind",
+          "mean": 4.457365079365079
+        }
+      ]
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "n": 1056,
+      "means": [
+        {
+          "arm": "week_lock",
+          "reference": "blind",
+          "mean": 4.200757575757576
+        },
+        {
+          "arm": "rolling_baseline",
+          "reference": "week_lock",
+          "mean": 0.4262689393939394
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "rolling_baseline",
+          "mean": -0.250340909090909
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "blind",
+          "mean": 4.376685606060606
+        }
+      ]
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "n": 1071,
+      "means": [
+        {
+          "arm": "week_lock",
+          "reference": "blind",
+          "mean": 3.9446685340802987
+        },
+        {
+          "arm": "rolling_baseline",
+          "reference": "week_lock",
+          "mean": 0.7674883286647993
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "rolling_baseline",
+          "mean": -0.03253034547152195
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "blind",
+          "mean": 4.679626517273576
+        }
+      ]
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "n": 709,
+      "means": [
+        {
+          "arm": "week_lock",
+          "reference": "blind",
+          "mean": 4.442454160789844
+        },
+        {
+          "arm": "rolling_baseline",
+          "reference": "week_lock",
+          "mean": 0.6736248236953456
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "rolling_baseline",
+          "mean": -0.1087447108603667
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "blind",
+          "mean": 5.007334273624824
+        }
+      ]
+    },
+    {
+      "tier": "dual_report_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "n": 721,
+      "means": [
+        {
+          "arm": "week_lock",
+          "reference": "blind",
+          "mean": 4.761830790568654
+        },
+        {
+          "arm": "rolling_baseline",
+          "reference": "week_lock",
+          "mean": 0.7325381414701804
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "rolling_baseline",
+          "mean": -0.04196948682385574
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "blind",
+          "mean": 5.452399445214978
+        }
+      ]
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "n": 1145,
+      "means": [
+        {
+          "arm": "week_lock",
+          "reference": "blind",
+          "mean": 4.039441048034935
+        },
+        {
+          "arm": "rolling_baseline",
+          "reference": "week_lock",
+          "mean": 0.5917379912663755
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "rolling_baseline",
+          "mean": -0.3801222707423581
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "blind",
+          "mean": 4.251056768558952
+        }
+      ]
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "n": 1162,
+      "means": [
+        {
+          "arm": "week_lock",
+          "reference": "blind",
+          "mean": 3.7831669535283985
+        },
+        {
+          "arm": "rolling_baseline",
+          "reference": "week_lock",
+          "mean": 0.8124612736660929
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "rolling_baseline",
+          "mean": -0.07301204819277111
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "blind",
+          "mean": 4.522616179001722
+        }
+      ]
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "n": 760,
+      "means": [
+        {
+          "arm": "week_lock",
+          "reference": "blind",
+          "mean": 4.224868421052631
+        },
+        {
+          "arm": "rolling_baseline",
+          "reference": "week_lock",
+          "mean": 0.7655263157894736
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "rolling_baseline",
+          "mean": -0.38007894736842107
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "blind",
+          "mean": 4.610315789473685
+        }
+      ]
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "n": 773,
+      "means": [
+        {
+          "arm": "week_lock",
+          "reference": "blind",
+          "mean": 4.523648124191462
+        },
+        {
+          "arm": "rolling_baseline",
+          "reference": "week_lock",
+          "mean": 0.8642432082794307
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "rolling_baseline",
+          "mean": -0.04799482535575675
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "blind",
+          "mean": 5.339896507115135
+        }
+      ]
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "n": 576,
+      "means": [
+        {
+          "arm": "week_lock",
+          "reference": "blind",
+          "mean": 0.0
+        },
+        {
+          "arm": "rolling_baseline",
+          "reference": "week_lock",
+          "mean": 0.0
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "rolling_baseline",
+          "mean": 0.09534722222222215
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "blind",
+          "mean": 0.09534722222222215
+        }
+      ]
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "n": 554,
+      "means": [
+        {
+          "arm": "week_lock",
+          "reference": "blind",
+          "mean": 0.0
+        },
+        {
+          "arm": "rolling_baseline",
+          "reference": "week_lock",
+          "mean": 0.0
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "rolling_baseline",
+          "mean": 0.10335740072202163
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "blind",
+          "mean": 0.10335740072202163
+        }
+      ]
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "n": 424,
+      "means": [
+        {
+          "arm": "week_lock",
+          "reference": "blind",
+          "mean": 0.0
+        },
+        {
+          "arm": "rolling_baseline",
+          "reference": "week_lock",
+          "mean": 0.0
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "rolling_baseline",
+          "mean": 0.07825471698113196
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "blind",
+          "mean": 0.07825471698113196
+        }
+      ]
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "n": 424,
+      "means": [
+        {
+          "arm": "week_lock",
+          "reference": "blind",
+          "mean": 0.0
+        },
+        {
+          "arm": "rolling_baseline",
+          "reference": "week_lock",
+          "mean": 0.0
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "rolling_baseline",
+          "mean": -0.11632075471698118
+        },
+        {
+          "arm": "rolling_component",
+          "reference": "blind",
+          "mean": -0.11632075471698118
+        }
+      ]
+    }
+  ],
+  "lineup_diagnostics": [
+    {
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "policy": "blind",
+      "weeks": 1176,
+      "empty": 0,
+      "late_swaps": 0,
+      "bye_flags": 0,
+      "dated_out_flags": 0
+    },
+    {
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "policy": "rolling_baseline",
+      "weeks": 1176,
+      "empty": 470,
+      "late_swaps": 193,
+      "bye_flags": 812,
+      "dated_out_flags": 315
+    },
+    {
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "policy": "rolling_component",
+      "weeks": 1176,
+      "empty": 472,
+      "late_swaps": 201,
+      "bye_flags": 812,
+      "dated_out_flags": 315
+    },
+    {
+      "format": "12_standard",
+      "roster_arm": "adaptive_waiver",
+      "policy": "week_lock",
+      "weeks": 1176,
+      "empty": 333,
+      "late_swaps": 0,
+      "bye_flags": 812,
+      "dated_out_flags": 43
+    },
+    {
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "policy": "blind",
+      "weeks": 1176,
+      "empty": 0,
+      "late_swaps": 0,
+      "bye_flags": 0,
+      "dated_out_flags": 0
+    },
+    {
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "policy": "rolling_baseline",
+      "weeks": 1176,
+      "empty": 460,
+      "late_swaps": 209,
+      "bye_flags": 823,
+      "dated_out_flags": 297
+    },
+    {
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "policy": "rolling_component",
+      "weeks": 1176,
+      "empty": 458,
+      "late_swaps": 206,
+      "bye_flags": 823,
+      "dated_out_flags": 297
+    },
+    {
+      "format": "12_standard",
+      "roster_arm": "adp_waiver",
+      "policy": "week_lock",
+      "weeks": 1176,
+      "empty": 327,
+      "late_swaps": 0,
+      "bye_flags": 823,
+      "dated_out_flags": 28
+    },
+    {
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "policy": "blind",
+      "weeks": 784,
+      "empty": 0,
+      "late_swaps": 0,
+      "bye_flags": 0,
+      "dated_out_flags": 0
+    },
+    {
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "policy": "rolling_baseline",
+      "weeks": 784,
+      "empty": 197,
+      "late_swaps": 100,
+      "bye_flags": 457,
+      "dated_out_flags": 148
+    },
+    {
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "policy": "rolling_component",
+      "weeks": 784,
+      "empty": 198,
+      "late_swaps": 100,
+      "bye_flags": 457,
+      "dated_out_flags": 148
+    },
+    {
+      "format": "8_combined",
+      "roster_arm": "adaptive_waiver",
+      "policy": "week_lock",
+      "weeks": 784,
+      "empty": 135,
+      "late_swaps": 0,
+      "bye_flags": 457,
+      "dated_out_flags": 21
+    },
+    {
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "policy": "blind",
+      "weeks": 784,
+      "empty": 0,
+      "late_swaps": 0,
+      "bye_flags": 0,
+      "dated_out_flags": 0
+    },
+    {
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "policy": "rolling_baseline",
+      "weeks": 784,
+      "empty": 200,
+      "late_swaps": 114,
+      "bye_flags": 464,
+      "dated_out_flags": 166
+    },
+    {
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "policy": "rolling_component",
+      "weeks": 784,
+      "empty": 200,
+      "late_swaps": 116,
+      "bye_flags": 464,
+      "dated_out_flags": 166
+    },
+    {
+      "format": "8_combined",
+      "roster_arm": "adp_waiver",
+      "policy": "week_lock",
+      "weeks": 784,
+      "empty": 138,
+      "late_swaps": 0,
+      "bye_flags": 464,
+      "dated_out_flags": 16
+    }
+  ],
+  "limits": [
+    "2018\u201324 only; 2025 excluded because report timestamps absent. Retrospective modified times not independently certified publication.",
+    "Same frozen managed rosters across paired lineup policies; no new waiver or trade decisions. Historical synthetic shallow rosters, no opponent transactions.",
+    "Team guess previous completed-week roster/record, dated current report before first kickoff, earlier recorded team across bye; unknown locks at first kickoff. Conflicting current team diagnosed afterwards and excluded from comparisons.",
+    "All participants in same kickoff group lock simultaneously. No same-week results used for forecasts. Explicit unfilled slots score zero; unrecorded player outcomes remain unresolved except declared evidence tiers.",
+    "Opportunity model fixed historical FI-LINEUP-002 components with 50/50 baseline blend; reused seasons, no independent or production/ESPN validation.",
+    "Continuity and injury outcome reconciliation is retrospective, sensitivity tiers not officially verified inactive lists. Common sample may be selected by outcome coverage."
+  ]
+}
