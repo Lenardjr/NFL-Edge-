@@ -1,0 +1,22 @@
+# FI-BENCH-003 — Locked prospective Week 16 protocol
+
+Preregistered Dec 18, 2026, before Week 16 kickoff and before consulting Week 15 player outcomes. No change to production. Model source and comparator source files SHA-256 locked; calibration probabilities for all 8 position/rank strata are loaded from the original Week 15 frozen archive, verified by its exact SHA. Recompute baseline and component inputs from newly completed historical weeks only, multiply component by locked role probability, keep hard exclusion semantics (no validated official inactive reports). No retrospective tuning.
+
+## Capture contract
+
+- Exact season 2026, Week 16, all 16 games / 32 distinct teams; no rolling window.
+- Gate first on official schedule-derived recorded scores and 24 hours after latest Week 15 kickoff. Also require previous 4 weeks complete. Refuse target window once 15 minutes before first Week 16 kickoff or if any target game score exists.
+- Only then acquire player, snap, depth, injury, and player-ID master files. Filter player/snap histories strictly below Week 16 before any feature validation/ranking; require team/game coverage for all 32 teams in prior-week stats and snaps; depth coverage required for every team.
+- Same anonymous ESPN projection parser/scoring and strict ID/team/position matching; source receipts; before first target kickoff and within 60 minutes of FI freeze. Separate ESPN global ownership capture using existing waiver endpoint; require complete ranking inputs on the common <=30% pool, no imputation. Same top 3 per position per strategy (opportunity, recent PPR, current ownership, provider-reported ownership change); rank frozen at capture.
+- Refetch schedule at end of capture and refuse if target signature changes or cutoff passed. Preserve compact bundle + raw evidence in run artifact. Only first successful primary archive accepted; pending reports not considered a freeze. SHA-256 section digests, locked script/source digests and immutable run-ID names. No overwrite.
+- Projection grade after Week 16 completed plus 24h; common-component actual score, MAE/RMSE/bias and close-pair regret (both ESPN-close and baseline-close). Market grade after Weeks 16–18 completed plus 24h; same two-of-three starter thresholds. Week 18 is intentionally included for equal 3-week research horizon but rest/last-week usage may differ and it is often outside fantasy playoffs. No cross-cohort claim without context.
+- Global ownership not individual league availability; provider percent-change period not verified. ESPN-derived PPR not verified UI score. No official inactive extractor validated; advisory injury info only. Missing outcomes are unresolved, not zeros. Overlapping pair and roster observations dependent. No claim of beating ESPN.
+
+## Tests and readiness
+
+Local synthetic checks passed: before-ready, after-cutoff, completed-prior fixture, frozen role strata and future row exclusion; historical Week 15 fixture generated 199 forecast candidates using synthetic depth reconstructed from prior archive, 238 market candidates and 36 four-strategy selections, 194 low-ownership and 172 matched projection pairs in archive validation; mutation of future score did not alter features or selection; altered forecast/digest and late freeze rejected. These are fixtures, not actual new Week 16 forecasts.
+
+Successful workflow https://github.com/Lenardjr/NFL-Edge-/actions/runs/50307892248 stored data/fi_week16_protocol/capture-50307892248-1.json. Schedule receipt Dec 18 8:45 AM Eastern: 1/16 Week 15 games had final scores; 16 Week 16 games scheduled. PENDING_PRIOR_WEEK; zero Week 16 predictions, zero scored outcomes; no player data retrieved. Earliest capture Dec 22 8:15 PM EST (Dec 23 01:15 UTC); cutoff Dec 24 8 PM EST (Dec 25 01:00 UTC), conditional on schedule and data completeness. Capture requires manual workflow_dispatch (operation=capture) on research branch within valid window, or a future explicitly authorized automation. No scheduled default-branch change. Grade requires operation=grade and exact successful capture path. The full live data path has not yet run; failure conditions remain possible.
+
+Code commit 8b0a8b7e38600e9f603c222119b3057abe6b9274; workflow commit 47bffa867c6f7bfc17455cf75acebd6af4b19a4a.
+Next: ownership follow-up across the original Week 15 low-ownership cohort including players no longer eligible in Week 16; compare observed percentage-point change at comparable receipt times, distinguish market attention from fantasy production and avoid survivorship bias.
