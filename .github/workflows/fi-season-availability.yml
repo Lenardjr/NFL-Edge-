@@ -1,0 +1,68 @@
+name: FI season availability evidence
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_season_availability.py'
+      - '.github/workflows/fi-season-availability.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: fi-season-availability
+  cancel-in-progress: false
+jobs:
+  simulated:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17003184561
+          merge-multiple: true
+          path: fi_draft_research
+          run-id: 49807230055
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027615967
+          merge-multiple: true
+          path: fi_draft_expanded
+          run-id: 49856068945
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17246398173
+          merge-multiple: true
+          path: fi_season_replay
+          run-id: 50342360996
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Validate frozen season outcomes
+        run: python research/fi_season_availability.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-season-availability
+          path: fi_season_availability/
+          retention-days: 90
+          if-no-files-found: warn
+      - name: Archive aggregate simulation evidence
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/fantasy-intelligence-v2
+          path="data/fi_draft_research/season-availability-run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          test ! -e "$path"
+          cp fi_season_availability/summary.json "$path"
+          git config user.name "FI research archive"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$path"
+          test "$(git diff --cached --name-only)" = "$path"
+          git commit -m "Archive paired season availability evidence ${GITHUB_RUN_ID}"
+          git push origin HEAD:refs/heads/fantasy-intelligence-v2
