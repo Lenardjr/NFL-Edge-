@@ -1,0 +1,70 @@
+name: FI Week 16 fixed prospective benchmark
+on:
+  workflow_dispatch:
+    inputs:
+      operation:
+        type: choice
+        options: [capture, grade]
+        default: capture
+      archive:
+        description: Existing capture JSON path (grade only)
+        type: string
+        required: false
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - '.github/workflows/fi-week16-protocol.yml'
+permissions:
+  contents: write
+concurrency:
+  group: fi-week16-protocol
+  cancel-in-progress: false
+jobs:
+  run:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - name: Capture or grade under locked protocol
+        env:
+          PYTHONPATH: fantasy_intelligence
+          MODE: ${{ inputs.operation || 'capture' }}
+          ARCHIVE: ${{ inputs.archive || '' }}
+        run: |
+          set -euo pipefail
+          if [ "$MODE" = "capture" ]; then
+            python research/fi_week16_protocol.py capture --out fi_week16/report.json
+          elif [ "$MODE" = "grade" ]; then
+            [[ "$ARCHIVE" =~ ^data/fi_week16_protocol/capture-[0-9]+-[0-9]+\.json$ ]]
+            python research/fi_week16_protocol.py grade --archive "$ARCHIVE" --out fi_week16/report.json
+          else
+            exit 1
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-week16-protocol
+          retention-days: 90
+          path: fi_week16/
+          if-no-files-found: error
+      - name: Append result to research branch
+        env:
+          MODE: ${{ inputs.operation || 'capture' }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = "refs/heads/fantasy-intelligence-v2"
+          path="data/fi_week16_protocol/${MODE}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          test ! -e "$path"
+          mkdir -p "$(dirname "$path")"
+          cp fi_week16/report.json "$path"
+          git config user.name "FI research archive"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$path"
+          test "$(git diff --cached --name-only)" = "$path"
+          git commit -m "Archive FI Week 16 protocol ${MODE} run ${GITHUB_RUN_ID}"
+          git push origin HEAD:refs/heads/fantasy-intelligence-v2
