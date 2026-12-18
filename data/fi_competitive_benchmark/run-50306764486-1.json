@@ -1,0 +1,491 @@
+{
+  "experiment": "FI-BENCH-002",
+  "archive_hashes": {
+    "projection": "caf1ffbf9cad2508a6d8590ace3eb4da3456db869553f5855ec01985b8e360c0",
+    "fi": "e079c903ed3e2174714324293db95faf08c28aa48662c6cb8dcb050bfeb4c016",
+    "waiver": "528e1e737a17a4733b9c8655bcbed5a4d0984199daa12599b237cfa7f9a6ad63"
+  },
+  "audit": {
+    "projection_rows": [
+      {
+        "group": "ALL",
+        "n": 172,
+        "mean_absolute_disagreement": 2.0049708563656976,
+        "fi_higher_3_plus": 1,
+        "espn_higher_3_plus": 39
+      },
+      {
+        "group": "QB",
+        "n": 25,
+        "mean_absolute_disagreement": 3.3105756472825205,
+        "fi_higher_3_plus": 0,
+        "espn_higher_3_plus": 7
+      },
+      {
+        "group": "RB",
+        "n": 44,
+        "mean_absolute_disagreement": 2.5048657699267047,
+        "fi_higher_3_plus": 1,
+        "espn_higher_3_plus": 18
+      },
+      {
+        "group": "TE",
+        "n": 38,
+        "mean_absolute_disagreement": 0.9350188613548948,
+        "fi_higher_3_plus": 0,
+        "espn_higher_3_plus": 1
+      },
+      {
+        "group": "WR",
+        "n": 65,
+        "mean_absolute_disagreement": 1.789935161608862,
+        "fi_higher_3_plus": 0,
+        "espn_higher_3_plus": 13
+      },
+      {
+        "group": "FLEX",
+        "n": 147,
+        "mean_absolute_disagreement": 1.7829292252573947,
+        "fi_higher_3_plus": 1,
+        "espn_higher_3_plus": 32
+      }
+    ],
+    "close_pair_disagreement": [
+      {
+        "group": "QB",
+        "close_on": "espn_ppr",
+        "pairs": 233,
+        "strict_reversals": 83
+      },
+      {
+        "group": "QB",
+        "close_on": "baseline",
+        "pairs": 206,
+        "strict_reversals": 73
+      },
+      {
+        "group": "RB",
+        "close_on": "espn_ppr",
+        "pairs": 457,
+        "strict_reversals": 123
+      },
+      {
+        "group": "RB",
+        "close_on": "baseline",
+        "pairs": 565,
+        "strict_reversals": 123
+      },
+      {
+        "group": "TE",
+        "close_on": "espn_ppr",
+        "pairs": 518,
+        "strict_reversals": 82
+      },
+      {
+        "group": "TE",
+        "close_on": "baseline",
+        "pairs": 519,
+        "strict_reversals": 82
+      },
+      {
+        "group": "WR",
+        "close_on": "espn_ppr",
+        "pairs": 1239,
+        "strict_reversals": 250
+      },
+      {
+        "group": "WR",
+        "close_on": "baseline",
+        "pairs": 1304,
+        "strict_reversals": 249
+      },
+      {
+        "group": "FLEX",
+        "close_on": "espn_ppr",
+        "pairs": 5629,
+        "strict_reversals": 1273
+      },
+      {
+        "group": "FLEX",
+        "close_on": "baseline",
+        "pairs": 6335,
+        "strict_reversals": 1288
+      }
+    ],
+    "market_candidates_by_position": {
+      "RB": 47,
+      "TE": 62,
+      "WR": 85
+    },
+    "market_shortlist_overlap": {
+      "opportunity": 9,
+      "recent_points": 5,
+      "percent_owned": 2,
+      "percent_change": 3
+    },
+    "opportunity_only_vs_both_market_signals": [
+      "00-0033555",
+      "00-0039874",
+      "00-0040522",
+      "00-0041525"
+    ],
+    "shortlist": [
+      {
+        "model": "opportunity",
+        "rank": 1,
+        "position": "RB",
+        "player_id": "00-0038797",
+        "name": "Emanuel Wilson",
+        "percent_owned": 29.05,
+        "percent_change": -0.87
+      },
+      {
+        "model": "opportunity",
+        "rank": 2,
+        "position": "RB",
+        "player_id": "00-0039874",
+        "name": "Jaylen Wright",
+        "percent_owned": 24.09,
+        "percent_change": -3.62
+      },
+      {
+        "model": "opportunity",
+        "rank": 3,
+        "position": "RB",
+        "player_id": "00-0041096",
+        "name": "Kaytron Allen",
+        "percent_owned": 1.03,
+        "percent_change": 0.08
+      },
+      {
+        "model": "recent_points",
+        "rank": 1,
+        "position": "RB",
+        "player_id": "00-0038797",
+        "name": "Emanuel Wilson",
+        "percent_owned": 29.05,
+        "percent_change": -0.87
+      },
+      {
+        "model": "recent_points",
+        "rank": 2,
+        "position": "RB",
+        "player_id": "00-0039344",
+        "name": "Jonathon Brooks",
+        "percent_owned": 24.94,
+        "percent_change": 0.41
+      },
+      {
+        "model": "recent_points",
+        "rank": 3,
+        "position": "RB",
+        "player_id": "00-0039874",
+        "name": "Jaylen Wright",
+        "percent_owned": 24.09,
+        "percent_change": -3.62
+      },
+      {
+        "model": "percent_owned",
+        "rank": 1,
+        "position": "RB",
+        "player_id": "00-0038797",
+        "name": "Emanuel Wilson",
+        "percent_owned": 29.05,
+        "percent_change": -0.87
+      },
+      {
+        "model": "percent_owned",
+        "rank": 2,
+        "position": "RB",
+        "player_id": "00-0033526",
+        "name": "Samaje Perine",
+        "percent_owned": 27.35,
+        "percent_change": -0.89
+      },
+      {
+        "model": "percent_owned",
+        "rank": 3,
+        "position": "RB",
+        "player_id": "00-0039344",
+        "name": "Jonathon Brooks",
+        "percent_owned": 24.94,
+        "percent_change": 0.41
+      },
+      {
+        "model": "percent_change",
+        "rank": 1,
+        "position": "RB",
+        "player_id": "00-0040429",
+        "name": "Josh Williams",
+        "percent_owned": 4.51,
+        "percent_change": 4.42
+      },
+      {
+        "model": "percent_change",
+        "rank": 2,
+        "position": "RB",
+        "player_id": "00-0039344",
+        "name": "Jonathon Brooks",
+        "percent_owned": 24.94,
+        "percent_change": 0.41
+      },
+      {
+        "model": "percent_change",
+        "rank": 3,
+        "position": "RB",
+        "player_id": "00-0041096",
+        "name": "Kaytron Allen",
+        "percent_owned": 1.03,
+        "percent_change": 0.08
+      },
+      {
+        "model": "opportunity",
+        "rank": 1,
+        "position": "TE",
+        "player_id": "00-0033110",
+        "name": "Tyler Higbee",
+        "percent_owned": 10.79,
+        "percent_change": 3.01
+      },
+      {
+        "model": "opportunity",
+        "rank": 2,
+        "position": "TE",
+        "player_id": "00-0036244",
+        "name": "Colby Parkinson",
+        "percent_owned": 6.72,
+        "percent_change": 0.15
+      },
+      {
+        "model": "opportunity",
+        "rank": 3,
+        "position": "TE",
+        "player_id": "00-0034383",
+        "name": "Dalton Schultz",
+        "percent_owned": 27.18,
+        "percent_change": -0.98
+      },
+      {
+        "model": "recent_points",
+        "rank": 1,
+        "position": "TE",
+        "player_id": "00-0036244",
+        "name": "Colby Parkinson",
+        "percent_owned": 6.72,
+        "percent_change": 0.15
+      },
+      {
+        "model": "recent_points",
+        "rank": 2,
+        "position": "TE",
+        "player_id": "00-0033885",
+        "name": "David Njoku",
+        "percent_owned": 1.02,
+        "percent_change": -0.12
+      },
+      {
+        "model": "recent_points",
+        "rank": 3,
+        "position": "TE",
+        "player_id": "00-0033110",
+        "name": "Tyler Higbee",
+        "percent_owned": 10.79,
+        "percent_change": 3.01
+      },
+      {
+        "model": "percent_owned",
+        "rank": 1,
+        "position": "TE",
+        "player_id": "00-0034383",
+        "name": "Dalton Schultz",
+        "percent_owned": 27.18,
+        "percent_change": -0.98
+      },
+      {
+        "model": "percent_owned",
+        "rank": 2,
+        "position": "TE",
+        "player_id": "00-0039066",
+        "name": "Michael Mayer",
+        "percent_owned": 20.4,
+        "percent_change": -1.21
+      },
+      {
+        "model": "percent_owned",
+        "rank": 3,
+        "position": "TE",
+        "player_id": "00-0041032",
+        "name": "Kenyon Sadiq",
+        "percent_owned": 12.57,
+        "percent_change": -0.1
+      },
+      {
+        "model": "percent_change",
+        "rank": 1,
+        "position": "TE",
+        "player_id": "00-0033110",
+        "name": "Tyler Higbee",
+        "percent_owned": 10.79,
+        "percent_change": 3.01
+      },
+      {
+        "model": "percent_change",
+        "rank": 2,
+        "position": "TE",
+        "player_id": "00-0040736",
+        "name": "Mason Taylor",
+        "percent_owned": 3.32,
+        "percent_change": 0.37
+      },
+      {
+        "model": "percent_change",
+        "rank": 3,
+        "position": "TE",
+        "player_id": "00-0036244",
+        "name": "Colby Parkinson",
+        "percent_owned": 6.72,
+        "percent_change": 0.15
+      },
+      {
+        "model": "opportunity",
+        "rank": 1,
+        "position": "WR",
+        "player_id": "00-0033555",
+        "name": "Mack Hollins",
+        "percent_owned": 14.07,
+        "percent_change": -0.86
+      },
+      {
+        "model": "opportunity",
+        "rank": 2,
+        "position": "WR",
+        "player_id": "00-0041525",
+        "name": "Chris Bell",
+        "percent_owned": 1.02,
+        "percent_change": 0.02
+      },
+      {
+        "model": "opportunity",
+        "rank": 3,
+        "position": "WR",
+        "player_id": "00-0040522",
+        "name": "Xavier Restrepo",
+        "percent_owned": 1.04,
+        "percent_change": -0.49
+      },
+      {
+        "model": "recent_points",
+        "rank": 1,
+        "position": "WR",
+        "player_id": "00-0040170",
+        "name": "Elic Ayomanor",
+        "percent_owned": 10.54,
+        "percent_change": -0.86
+      },
+      {
+        "model": "recent_points",
+        "rank": 2,
+        "position": "WR",
+        "player_id": "00-0040522",
+        "name": "Xavier Restrepo",
+        "percent_owned": 1.04,
+        "percent_change": -0.49
+      },
+      {
+        "model": "recent_points",
+        "rank": 3,
+        "position": "WR",
+        "player_id": "00-0040590",
+        "name": "Konata Mumpfield",
+        "percent_owned": 24.34,
+        "percent_change": 2.22
+      },
+      {
+        "model": "percent_owned",
+        "rank": 1,
+        "position": "WR",
+        "player_id": "00-0036252",
+        "name": "Michael Pittman",
+        "percent_owned": 29.69,
+        "percent_change": -0.49
+      },
+      {
+        "model": "percent_owned",
+        "rank": 2,
+        "position": "WR",
+        "player_id": "00-0041489",
+        "name": "Germie Bernard",
+        "percent_owned": 25.65,
+        "percent_change": -1.17
+      },
+      {
+        "model": "percent_owned",
+        "rank": 3,
+        "position": "WR",
+        "player_id": "00-0041100",
+        "name": "Josh Cameron",
+        "percent_owned": 25.16,
+        "percent_change": -3.51
+      },
+      {
+        "model": "percent_change",
+        "rank": 1,
+        "position": "WR",
+        "player_id": "00-0040590",
+        "name": "Konata Mumpfield",
+        "percent_owned": 24.34,
+        "percent_change": 2.22
+      },
+      {
+        "model": "percent_change",
+        "rank": 2,
+        "position": "WR",
+        "player_id": "00-0039816",
+        "name": "Anthony Gould",
+        "percent_owned": 0.38,
+        "percent_change": 0.26
+      },
+      {
+        "model": "percent_change",
+        "rank": 3,
+        "position": "WR",
+        "player_id": "00-0032951",
+        "name": "Laquon Treadwell",
+        "percent_owned": 0.56,
+        "percent_change": 0.06
+      }
+    ]
+  },
+  "protocol_caveat": "Week 15 inputs frozen before kickoff, additional evaluation protocol defined after first kickoff without consulting outcomes. Descriptive, not a preregistered prospective performance protocol.",
+  "limitations": [
+    "ESPN raw stats rescored, not verified UI projection; global market fields, not league availability.",
+    "Overlapping pairs and selection sets are dependent; no win-rate or statistical significance claim.",
+    "Missing outcomes remain unresolved; projection scoring and waiver PPR differ.",
+    "Three-point disagreement and five-point close gap are descriptive fixed thresholds."
+  ],
+  "projection_grade": {
+    "status": "PENDING_FULL_WEEK",
+    "matched": 172,
+    "graded": 0
+  },
+  "market_grade": {
+    "status": "PENDING_FULL_HORIZON",
+    "complete_weeks": [],
+    "expected_weeks": [
+      15,
+      16,
+      17
+    ],
+    "graded": 0
+  },
+  "receipts": {
+    "schedule": {
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+      "started_at": "2026-12-18T13:38:30.687155+00:00",
+      "received_at": "2026-12-18T13:38:31.159944+00:00",
+      "sha256": "dbc304047b89be37ea072455e14cf630490ffcd77e3ebf7d986f5e9dae7afe8c",
+      "bytes": 2196010
+    },
+    "player_stats": null
+  }
+}
