@@ -1,0 +1,46 @@
+name: FI fixed-cohort market follow-up
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - '.github/workflows/fi-market-followup.yml'
+permissions:
+  contents: write
+concurrency:
+  group: fi-market-followup
+  cancel-in-progress: false
+jobs:
+  observe:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - name: Observe original market cohort
+        run: python research/fi_market_followup.py --out fi_market_followup/report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-market-followup
+          retention-days: 90
+          path: fi_market_followup/
+          if-no-files-found: error
+      - name: Append market observation to research branch
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = "refs/heads/fantasy-intelligence-v2"
+          path="data/fi_market_followup/observe-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          test ! -e "$path"
+          mkdir -p "$(dirname "$path")"
+          cp fi_market_followup/report.json "$path"
+          git config user.name "FI research archive"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$path"
+          test "$(git diff --cached --name-only)" = "$path"
+          git commit -m "Archive FI fixed market cohort observation ${GITHUB_RUN_ID}"
+          git push origin HEAD:refs/heads/fantasy-intelligence-v2
