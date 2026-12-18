@@ -1,0 +1,33 @@
+{
+  "protocol": "FI-BENCH-003-v1",
+  "status": "PENDING_PRIOR_WEEK",
+  "season": 2026,
+  "week": 16,
+  "end_week": 18,
+  "asof_utc": "2026-12-18T13:45:11.597850+00:00",
+  "earliest_capture_utc": "2026-12-23T01:15:00+00:00",
+  "cutoff_utc": "2026-12-25T01:00:00+00:00",
+  "prior_final_games": 1,
+  "prior_games": 16,
+  "target_games": 16,
+  "schedule_receipt": {
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+    "started_at": "2026-12-18T13:45:11.548524+00:00",
+    "received_at": "2026-12-18T13:45:11.597850+00:00",
+    "sha256": "dbc304047b89be37ea072455e14cf630490ffcd77e3ebf7d986f5e9dae7afe8c",
+    "bytes": 2196010
+  },
+  "source_hashes": {
+    "research/fi_forward_archive.py": "56f78369abb5ab09872329b330a04447417bf8a0d88e6771f93ffe9ba4cd2cf5",
+    "research/fi_benchmark_capture.py": "55697421f14c90f00c33a6afc1f4ba9cbfcba8f1feb70c098165f2685c477150",
+    "research/fi_waiver_capture.py": "87c194151c6bf391c2ada1afdbc96224785f3a6c563bf159305634c1943d580f",
+    "research/fi_waiver_breakouts.py": "f631044aca79efed490aa86bb1a37029203f803abdbcf78cb20edd89bdad78ce",
+    "research/fi_competitive_benchmark.py": "ef8d8745458dcc7045bd85adbe368cf3f5f2bd0ec822eb4ee574d946951b1b33",
+    "research/fi_participation_audit.py": "012968dd9fb5c2fc263ee53b66950bd6320bb993a1f8d08563156c910de5351c",
+    "research/fi_pregame_replication.py": "4540186393ec606cfd7d78b69a196880535317ef00956e27c6d9893a07324885",
+    "fantasy_intelligence/pregame_availability_replay.py": "5be09ec64a31757bf2acff307d0cb4f0703ddb9514ba64f66d54d9f0c38d5526",
+    "protocol_script": "56c3460e5834a93f1579afa377756fd79492ea7bfbcf80638a8fc757bbe4fec6"
+  },
+  "predictions_frozen": 0,
+  "outcomes_graded": 0
+}
