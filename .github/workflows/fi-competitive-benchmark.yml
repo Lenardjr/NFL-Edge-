@@ -1,0 +1,49 @@
+name: FI competitive benchmark
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_competitive_benchmark.py'
+      - '.github/workflows/fi-competitive-benchmark.yml'
+permissions:
+  contents: write
+concurrency:
+  group: fi-competitive-benchmark
+  cancel-in-progress: false
+jobs:
+  grade:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - name: Verify frozen archives and evaluate completed horizons only
+        env:
+          PYTHONPATH: fantasy_intelligence
+        run: python research/fi_competitive_benchmark.py --grade --out fi_competitive_benchmark/report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-competitive-benchmark
+          retention-days: 90
+          path: fi_competitive_benchmark/
+          if-no-files-found: error
+      - name: Append immutable evaluation report
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = "refs/heads/fantasy-intelligence-v2"
+          path="data/fi_competitive_benchmark/run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          test ! -e "$path"
+          mkdir -p "$(dirname "$path")"
+          cp fi_competitive_benchmark/report.json "$path"
+          git config user.name "FI research archive"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$path"
+          test "$(git diff --cached --name-only)" = "$path"
+          git commit -m "Archive FI competitive benchmark run ${GITHUB_RUN_ID}"
+          git push origin HEAD:refs/heads/fantasy-intelligence-v2
