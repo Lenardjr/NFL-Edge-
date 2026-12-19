@@ -1,0 +1,56 @@
+name: FI early warning and near-term alert frontier
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_season_early_frontier.py'
+      - '.github/workflows/fi-season-early-frontier.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: fi-season-early-frontier
+  cancel-in-progress: false
+jobs:
+  simulated:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6 scikit-learn==1.8.0
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17256612198
+          merge-multiple: true
+          path: fi_season_breakout
+          run-id: 50362758316
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Grade fixed early and near-term alert frontiers
+        run: |
+          test -f data/fi_draft_research/season-breakout-run-50362758316-1.json
+          python research/fi_season_early_frontier.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-season-early-frontier
+          path: fi_season_early_frontier/
+          retention-days: 90
+          if-no-files-found: warn
+      - name: Archive aggregate simulation evidence
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/fantasy-intelligence-v2
+          path="data/fi_draft_research/season-early-frontier-run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          test ! -e "$path"
+          cp fi_season_early_frontier/summary.json "$path"
+          git config user.name "FI research archive"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$path"
+          test "$(git diff --cached --name-only)" = "$path"
+          git commit -m "Archive early alert frontier research ${GITHUB_RUN_ID}"
+          git push origin HEAD:refs/heads/fantasy-intelligence-v2
