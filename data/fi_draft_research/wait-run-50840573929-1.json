@@ -1,0 +1,399 @@
+{
+  "experiment": "FI-DRAFT-007",
+  "status": "EXPLORATORY_REUSED_SEASONS",
+  "seed": 20261221,
+  "inner_draws": 24,
+  "reps_per_seat": 2,
+  "source_role_run": 49859236730,
+  "policies": [
+    "greedy_rb",
+    "two_pick_rb",
+    "adp_rb"
+  ],
+  "attempted_states": 320,
+  "excluded_no_rb": [],
+  "coverage": [
+    {
+      "format": "12_standard",
+      "states": 192,
+      "common": 177,
+      "changed": 1,
+      "split_agreement": 1,
+      "multiple_rb_options": 192,
+      "complete_by_policy": {
+        "greedy_rb": 177,
+        "two_pick_rb": 177,
+        "adp_rb": 177
+      }
+    },
+    {
+      "format": "8_combined",
+      "states": 128,
+      "common": 118,
+      "changed": 8,
+      "split_agreement": 0.984375,
+      "multiple_rb_options": 128,
+      "complete_by_policy": {
+        "greedy_rb": 118,
+        "two_pick_rb": 118,
+        "adp_rb": 118
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "format": "12_standard",
+      "reference": "greedy_rb",
+      "sample": "common",
+      "n": 177,
+      "mean_edge": 0.3703954802259884,
+      "median_edge": 0,
+      "win_rate": 0.005649717514124294,
+      "tie_rate": 0.9943502824858758,
+      "projection_edge": -0.008373201399214752,
+      "positive_years": 1,
+      "years": 8,
+      "by_year": {
+        "2018": 0,
+        "2019": 0,
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 2.8504347826086933,
+        "2024": 0,
+        "2025": 0
+      }
+    },
+    {
+      "format": "12_standard",
+      "reference": "greedy_rb",
+      "sample": "pairwise",
+      "n": 177,
+      "mean_edge": 0.3703954802259884,
+      "median_edge": 0,
+      "win_rate": 0.005649717514124294,
+      "tie_rate": 0.9943502824858758,
+      "projection_edge": -0.008373201399214752,
+      "positive_years": 1,
+      "years": 8,
+      "by_year": {
+        "2018": 0,
+        "2019": 0,
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 2.8504347826086933,
+        "2024": 0,
+        "2025": 0
+      }
+    },
+    {
+      "format": "12_standard",
+      "reference": "greedy_rb",
+      "sample": "changed_pairwise",
+      "n": 1,
+      "mean_edge": 65.55999999999995,
+      "median_edge": 65.55999999999995,
+      "win_rate": 1,
+      "tie_rate": 0,
+      "projection_edge": -1.482056647661011,
+      "positive_years": 1,
+      "years": 1,
+      "by_year": {
+        "2023": 65.55999999999995
+      }
+    },
+    {
+      "format": "12_standard",
+      "reference": "adp_rb",
+      "sample": "common",
+      "n": 177,
+      "mean_edge": -4.238234463276844,
+      "median_edge": 0,
+      "win_rate": 0.2598870056497175,
+      "tie_rate": 0.3333333333333333,
+      "projection_edge": 7.647770724304816,
+      "positive_years": 4,
+      "years": 8,
+      "by_year": {
+        "2018": 30.134523809523703,
+        "2019": -19.160416666666652,
+        "2020": 42.1877173913043,
+        "2021": 9.420833333333368,
+        "2022": -8.383333333333317,
+        "2023": -31.446086956521714,
+        "2024": -62.42916666666667,
+        "2025": 21.657142857142844
+      }
+    },
+    {
+      "format": "12_standard",
+      "reference": "adp_rb",
+      "sample": "pairwise",
+      "n": 177,
+      "mean_edge": -4.238234463276844,
+      "median_edge": 0,
+      "win_rate": 0.2598870056497175,
+      "tie_rate": 0.3333333333333333,
+      "projection_edge": 7.647770724304816,
+      "positive_years": 4,
+      "years": 8,
+      "by_year": {
+        "2018": 30.134523809523703,
+        "2019": -19.160416666666652,
+        "2020": 42.1877173913043,
+        "2021": 9.420833333333368,
+        "2022": -8.383333333333317,
+        "2023": -31.446086956521714,
+        "2024": -62.42916666666667,
+        "2025": 21.657142857142844
+      }
+    },
+    {
+      "format": "12_standard",
+      "reference": "adp_rb",
+      "sample": "changed_pairwise",
+      "n": 118,
+      "mean_edge": -6.357351694915266,
+      "median_edge": -31.66249999999991,
+      "win_rate": 0.3898305084745763,
+      "tie_rate": 0,
+      "projection_edge": 11.471656086457225,
+      "positive_years": 4,
+      "years": 8,
+      "by_year": {
+        "2018": 30.134523809523703,
+        "2019": -24.20263157894735,
+        "2020": 69.30839285714276,
+        "2021": 12.561111111111156,
+        "2022": -16.766666666666634,
+        "2023": -72.32599999999994,
+        "2024": -74.91499999999999,
+        "2025": 75.79999999999995
+      }
+    },
+    {
+      "format": "8_combined",
+      "reference": "greedy_rb",
+      "sample": "common",
+      "n": 118,
+      "mean_edge": -7.893220338983057,
+      "median_edge": 0,
+      "win_rate": 0,
+      "tie_rate": 0.9322033898305084,
+      "projection_edge": 0.342635079183472,
+      "positive_years": 0,
+      "years": 8,
+      "by_year": {
+        "2018": 0,
+        "2019": 0,
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": -58.21250000000005,
+        "2024": 0,
+        "2025": 0
+      }
+    },
+    {
+      "format": "8_combined",
+      "reference": "greedy_rb",
+      "sample": "pairwise",
+      "n": 118,
+      "mean_edge": -7.893220338983057,
+      "median_edge": 0,
+      "win_rate": 0,
+      "tie_rate": 0.9322033898305084,
+      "projection_edge": 0.342635079183472,
+      "positive_years": 0,
+      "years": 8,
+      "by_year": {
+        "2018": 0,
+        "2019": 0,
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": -58.21250000000005,
+        "2024": 0,
+        "2025": 0
+      }
+    },
+    {
+      "format": "8_combined",
+      "reference": "greedy_rb",
+      "sample": "changed_pairwise",
+      "n": 8,
+      "mean_edge": -116.4250000000001,
+      "median_edge": -112.95000000000016,
+      "win_rate": 0,
+      "tie_rate": 0,
+      "projection_edge": 5.053867417956212,
+      "positive_years": 0,
+      "years": 1,
+      "by_year": {
+        "2023": -116.4250000000001
+      }
+    },
+    {
+      "format": "8_combined",
+      "reference": "adp_rb",
+      "sample": "common",
+      "n": 118,
+      "mean_edge": -8.666588983050845,
+      "median_edge": 0,
+      "win_rate": 0.2711864406779661,
+      "tie_rate": 0.3898305084745763,
+      "projection_edge": 10.793932451421028,
+      "positive_years": 5,
+      "years": 8,
+      "by_year": {
+        "2018": 12.914204545454574,
+        "2019": -33.815833333333316,
+        "2020": 41.20773437499996,
+        "2021": 62.17375000000003,
+        "2022": 4.791666666666667,
+        "2023": -16.924999999999983,
+        "2024": -133.47375000000002,
+        "2025": 2.331249999999997
+      }
+    },
+    {
+      "format": "8_combined",
+      "reference": "adp_rb",
+      "sample": "pairwise",
+      "n": 118,
+      "mean_edge": -8.666588983050845,
+      "median_edge": 0,
+      "win_rate": 0.2711864406779661,
+      "tie_rate": 0.3898305084745763,
+      "projection_edge": 10.793932451421028,
+      "positive_years": 5,
+      "years": 8,
+      "by_year": {
+        "2018": 12.914204545454574,
+        "2019": -33.815833333333316,
+        "2020": 41.20773437499996,
+        "2021": 62.17375000000003,
+        "2022": 4.791666666666667,
+        "2023": -16.924999999999983,
+        "2024": -133.47375000000002,
+        "2025": 2.331249999999997
+      }
+    },
+    {
+      "format": "8_combined",
+      "reference": "adp_rb",
+      "sample": "changed_pairwise",
+      "n": 72,
+      "mean_edge": -14.203576388888886,
+      "median_edge": -29.00624999999991,
+      "win_rate": 0.4444444444444444,
+      "tie_rate": 0,
+      "projection_edge": 17.69005596205113,
+      "positive_years": 5,
+      "years": 8,
+      "by_year": {
+        "2018": 23.67604166666672,
+        "2019": -50.723749999999974,
+        "2020": 65.93237499999994,
+        "2021": 71.05571428571432,
+        "2022": 57.5,
+        "2023": -30.08888888888886,
+        "2024": -142.372,
+        "2025": 5.328571428571422
+      }
+    }
+  ],
+  "availability_calibration": [
+    {
+      "format": "12_standard",
+      "band": "all",
+      "n": 14016,
+      "forecast": 0.5066531107305936,
+      "observed": 0.5167665525114156,
+      "brier": 0.08150110191527145
+    },
+    {
+      "format": "12_standard",
+      "band": "(-0.002, 0.25]",
+      "n": 5533,
+      "forecast": 0.04160642207361889,
+      "observed": 0.05729260798843304,
+      "brier": 0.046117549751993094
+    },
+    {
+      "format": "12_standard",
+      "band": "(0.25, 0.5]",
+      "n": 1388,
+      "forecast": 0.39337175792507206,
+      "observed": 0.4099423631123919,
+      "brier": 0.2348628121998079
+    },
+    {
+      "format": "12_standard",
+      "band": "(0.5, 0.75]",
+      "n": 1523,
+      "forecast": 0.6539724228496389,
+      "observed": 0.6874589625738674,
+      "brier": 0.21211105639454295
+    },
+    {
+      "format": "12_standard",
+      "band": "(0.75, 1.0]",
+      "n": 5572,
+      "forecast": 0.956396566164154,
+      "observed": 0.9529791816223977,
+      "brier": 0.042734443547100584
+    },
+    {
+      "format": "8_combined",
+      "band": "all",
+      "n": 4850,
+      "forecast": 0.4721305841924399,
+      "observed": 0.4762886597938144,
+      "brier": 0.09090707331042382
+    },
+    {
+      "format": "8_combined",
+      "band": "(-0.002, 0.25]",
+      "n": 2152,
+      "forecast": 0.0505731102850062,
+      "observed": 0.07388475836431227,
+      "brier": 0.062004659748037996
+    },
+    {
+      "format": "8_combined",
+      "band": "(0.25, 0.5]",
+      "n": 451,
+      "forecast": 0.4003141167775315,
+      "observed": 0.3991130820399113,
+      "brier": 0.24942642892338018
+    },
+    {
+      "format": "8_combined",
+      "band": "(0.5, 0.75]",
+      "n": 496,
+      "forecast": 0.6480174731182796,
+      "observed": 0.6189516129032258,
+      "brier": 0.24242551523297493
+    },
+    {
+      "format": "8_combined",
+      "band": "(0.75, 1.0]",
+      "n": 1751,
+      "forecast": 0.958904435560632,
+      "observed": 0.9503141062250143,
+      "brier": 0.04267898502443048
+    }
+  ],
+  "option_rows": 2560,
+  "availability_rows": 18866,
+  "limitations": [
+    "Round two only, RB required within first 2 league rounds of legal mean-ADP options; other rounds use common greedy blend policy.",
+    "Both league formats use archived 12-team mock ADP; rooms and player availability are simulated, not actual league observations.",
+    "Independent inner draws resample rankings using unconditional ADP dispersion; no posterior conditioning on observed pick sequence beyond current board.",
+    "24 draws is modest; split-half diagnoses instability, not statistical confidence. Alternative availability rows share states and outcomes.",
+    "Actual grade uses common preseason-selected starters and season-total points, no waivers/injury replacements/weekly lineup or league wins.",
+    "2018–25 outcomes reused from prior studies, correlated by season; no independent validation or live recommendation promotion. Missing points not imputed."
+  ]
+}
