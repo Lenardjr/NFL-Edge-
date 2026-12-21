@@ -4,6 +4,7 @@ Historical research, no actual ownership or production recommendations.
 from collections import Counter,defaultdict
 from pathlib import Path
 import copy,hashlib,json
+from unittest.mock import patch
 import numpy as np
 import pandas as pd
 import fi_season_replay as s
@@ -23,6 +24,29 @@ YEARS=range(2021,2025); DEPTHS=(2,5); ALPHAS=(0.,.25,.5,.75,1.)
 STYLES=("recent","opportunity","patient","periodic")
 REPL_COUNT=5
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+
+ORIG_LEGAL=s.d.legal
+def deep_legal(i,owner,counts,remaining,stock,req,flex,groups):
+    # Deep archived boards can run out despite immediate slot legality.
+    # Before every pick, ensure the remaining inventory can still fill every
+    # roster, positional requirements, non-QB flex, and QB cap. No outcomes.
+    if not ORIG_LEGAL(i,owner,counts,remaining,stock,req,flex,groups):return False
+    rounds=int(counts[owner].sum()+remaining+1)
+    g=groups[i];cnt=counts.copy();cnt[owner,g]+=1
+    left=stock.copy();left[g]-=1
+    fixed=np.maximum(0,req-cnt)
+    flex_need=np.maximum(0,flex-np.maximum(0,cnt[:,1:]-req[1:]).sum(1))
+    optional=rounds-cnt.sum(1)-fixed.sum(1)-flex_need
+    if (optional<0).any() or (left<fixed.sum(0)).any():return False
+    nonqb=int(left[1:].sum()-fixed[:,1:].sum()-flex_need.sum())
+    if nonqb<0:return False
+    qbleft=int(left[0]-fixed[:,0].sum())
+    qbcap=int(np.minimum(optional,2-np.maximum(cnt[:,0],req[0])).sum())
+    return nonqb+min(qbleft,qbcap)>=optional.sum()
+
+def deep_draft(board,fmt,seat,noise,policy,repls):
+    with patch.object(s.d,"legal",deep_legal):
+        return s.full_draft(board,fmt,seat,noise,policy,repls)
 
 def group_board(z,y,fmt):
     board,rr,_=s.d.make_board(z[z.season.eq(y)],fmt)
@@ -254,7 +278,8 @@ def main():
             for seat in range(n):
                 rng=np.random.default_rng(np.random.SeedSequence([20261218,y,n,seat]))
                 noise=np.maximum(.5,board.adp+rng.normal(size=len(board.adp))*board.std)
-                draft,_=s.full_draft(board,fmt,seat,noise,"market_value" if n==8 else "starter_scarcity",repls)
+                draft_fn=s.full_draft if depth==2 else deep_draft
+                draft,_=draft_fn(board,fmt,seat,noise,"market_value" if n==8 else "starter_scarcity",repls)
                 room=[[keys[i] for i in team] for team in draft]
                 assert len({p for r in room for p in r})==sum(map(len,room)) and all(s.signature(r,groups,fmt) for r in room)
                 if depth==2:
@@ -321,7 +346,7 @@ def main():
     f.to_csv(OUT/"paired.csv",index=False);r.to_csv(OUT/"focal_rosters.csv",index=False);cl.to_csv(OUT/"claims.csv",index=False);m.to_csv(OUT/"replacement_market.csv",index=False)
     report=clean(dict(experiment="FI-SEASON-009",status="EXPLORATORY_LEAGUE_VALUE",tests_passed=True,shallow_draft_checks=draft_checks,deep_draft_checks=deep_checks,
       roster_weeks=len(r),paired_contrasts=len(f),claim_rows=len(cl),skipped_cutoffs=skips,alpha_fit=receipts,comparisons=res,common=common,claims=diag,scarcity=scarcity,
-      limits=["2021–24 reused historical seasons, 80 paired shallow draft rooms plus 80 five-bench rooms. Same draft seeds and policy, deeper rooms redrafted with three extra bench slots; not same ownership. W3–4 common warmup, W5–12 transactions, W5–14 scoring. No moves W13–14.",
+      limits=["2021–24 reused historical seasons, 80 paired shallow draft rooms plus 80 five-bench rooms. Same draft seeds and policy, deeper rooms redrafted with three extra bench slots and preseason global remaining-inventory feasibility guard; not same ownership. W3–4 common warmup, W5–12 transactions, W5–14 scoring. No moves W13–14.",
       "All competitors persistent, one successful claim/week, rotating priority and three fallback claims; fixed deterministic mix of recent, opportunity, patient (>2 utility gain), periodic (alternate weeks). Not actual managers or FAAB. Common shortlist top 3 per group by base, fixed and adaptive model.",
       "Fixed marginal utility = three-week starter points + 20% bench raw forecast, reserve-surplus = same starting utility plus 20% of positive bench excess over top-five median eligible unowned positional forecast by room/week/horizon. Empty replacement group zero floor, no guaranteed acquisition. Tie deterministic, no watch bonus.",
       "Adaptive group opportunity blending alpha grid 0/.25/.5/.75/1 selected on earlier seasons' recorded next-week PPR MSE, eligible prior history with last-week game and 2 records; no missing labels as zeros; conditional on recorded production and not specifically free agents, no test-season fitting. Same base lineup selector, no manipulation of outcome support.",
