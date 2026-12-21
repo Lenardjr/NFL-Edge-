@@ -1,0 +1,888 @@
+{
+  "experiment": "FI-DRAFT-009",
+  "status": "EXPLORATORY_REUSED_SEASONS",
+  "source_role_run": 49859236730,
+  "adp_range": [
+    25,
+    124
+  ],
+  "evaluation": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "event": {
+    "points_at_least": 200,
+    "versus_market_at_least": 50
+  },
+  "volume_threshold": 250,
+  "groups": {
+    "market": [
+      "market",
+      "log_adp"
+    ],
+    "recent": [
+      "recent_points",
+      "recent_opp",
+      "recent_opp_rate",
+      "recent_records",
+      "recent_non_td_eff",
+      "recent_td_eff"
+    ],
+    "role": [
+      "late_opp_change",
+      "own_trade",
+      "peer_departed_share",
+      "peer_arrived_share",
+      "draft_competition"
+    ],
+    "history": [
+      "peak_points",
+      "peak_opp",
+      "peak_opp_rate",
+      "peak_records",
+      "peak_non_td_eff",
+      "point_drop",
+      "opp_drop",
+      "prior_years_observed"
+    ]
+  },
+  "models": {
+    "market_analog": [
+      "market"
+    ],
+    "recent_analog": [
+      "market",
+      "recent",
+      "role"
+    ],
+    "three_year_analog": [
+      "market",
+      "recent",
+      "role",
+      "history"
+    ],
+    "price_independent_analog": [
+      "recent",
+      "role",
+      "history"
+    ]
+  },
+  "k": [
+    20,
+    40
+  ],
+  "coverage": [
+    {
+      "season": 2020,
+      "all_discounted": 36,
+      "with_prior": 28,
+      "resolved": 28,
+      "prior_multiple": 22,
+      "training": 53,
+      "rebound_flags": 6
+    },
+    {
+      "season": 2021,
+      "all_discounted": 35,
+      "with_prior": 31,
+      "resolved": 30,
+      "prior_multiple": 27,
+      "training": 81,
+      "rebound_flags": 6
+    },
+    {
+      "season": 2022,
+      "all_discounted": 37,
+      "with_prior": 27,
+      "resolved": 27,
+      "prior_multiple": 23,
+      "training": 111,
+      "rebound_flags": 5
+    },
+    {
+      "season": 2023,
+      "all_discounted": 35,
+      "with_prior": 32,
+      "resolved": 32,
+      "prior_multiple": 23,
+      "training": 138,
+      "rebound_flags": 6
+    },
+    {
+      "season": 2024,
+      "all_discounted": 32,
+      "with_prior": 29,
+      "resolved": 29,
+      "prior_multiple": 27,
+      "training": 170,
+      "rebound_flags": 6
+    },
+    {
+      "season": 2025,
+      "all_discounted": 26,
+      "with_prior": 21,
+      "resolved": 20,
+      "prior_multiple": 20,
+      "training": 199,
+      "rebound_flags": 4
+    }
+  ],
+  "ranking_results": [
+    {
+      "model": "blend_surplus",
+      "k": 0,
+      "top": 3,
+      "slots": 18,
+      "resolved": 17,
+      "hits": 1,
+      "hit_rate": 0.058823529411764705,
+      "conservative_hit_rate": 0.05555555555555555,
+      "volume_hits": 2,
+      "mean_actual": 123.7847794117647,
+      "mean_surplus": -26.280946444041767,
+      "by_year": {
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0,
+        "2024": 0.3333333333333333,
+        "2025": 0
+      },
+      "captured_events": 1,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "blend_surplus",
+      "k": 0,
+      "top": 5,
+      "slots": 30,
+      "resolved": 29,
+      "hits": 6,
+      "hit_rate": 0.20689655172413793,
+      "conservative_hit_rate": 0.2,
+      "volume_hits": 7,
+      "mean_actual": 154.84918103448277,
+      "mean_surplus": 3.5375135353494405,
+      "by_year": {
+        "2020": 0,
+        "2021": 0,
+        "2022": 0.2,
+        "2023": 0.4,
+        "2024": 0.4,
+        "2025": 0.25
+      },
+      "captured_events": 6,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "earliest_adp",
+      "k": 0,
+      "top": 3,
+      "slots": 18,
+      "resolved": 18,
+      "hits": 4,
+      "hit_rate": 0.2222222222222222,
+      "conservative_hit_rate": 0.2222222222222222,
+      "volume_hits": 6,
+      "mean_actual": 188.153125,
+      "mean_surplus": -6.576251948390249,
+      "by_year": {
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.3333333333333333,
+        "2024": 0.6666666666666666,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 4,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "earliest_adp",
+      "k": 0,
+      "top": 5,
+      "slots": 30,
+      "resolved": 30,
+      "hits": 7,
+      "hit_rate": 0.23333333333333334,
+      "conservative_hit_rate": 0.23333333333333334,
+      "volume_hits": 11,
+      "mean_actual": 182.74229166666663,
+      "mean_surplus": -6.280186084091779,
+      "by_year": {
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.6,
+        "2024": 0.6,
+        "2025": 0.2
+      },
+      "captured_events": 7,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "market_analog",
+      "k": 20,
+      "top": 3,
+      "slots": 18,
+      "resolved": 17,
+      "hits": 4,
+      "hit_rate": 0.23529411764705882,
+      "conservative_hit_rate": 0.2222222222222222,
+      "volume_hits": 4,
+      "mean_actual": 158.86764705882354,
+      "mean_surplus": 4.506301168758235,
+      "by_year": {
+        "2020": 0,
+        "2021": 0.5,
+        "2022": 0,
+        "2023": 0.6666666666666666,
+        "2024": 0,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 4,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "market_analog",
+      "k": 20,
+      "top": 5,
+      "slots": 30,
+      "resolved": 29,
+      "hits": 6,
+      "hit_rate": 0.20689655172413793,
+      "conservative_hit_rate": 0.2,
+      "volume_hits": 8,
+      "mean_actual": 151.20952586206897,
+      "mean_surplus": -2.083781989076402,
+      "by_year": {
+        "2020": 0.4,
+        "2021": 0.25,
+        "2022": 0,
+        "2023": 0.4,
+        "2024": 0,
+        "2025": 0.2
+      },
+      "captured_events": 6,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "market_analog",
+      "k": 40,
+      "top": 3,
+      "slots": 18,
+      "resolved": 18,
+      "hits": 5,
+      "hit_rate": 0.2777777777777778,
+      "conservative_hit_rate": 0.2777777777777778,
+      "volume_hits": 5,
+      "mean_actual": 169.39756944444446,
+      "mean_surplus": 14.700040881991319,
+      "by_year": {
+        "2020": 0.3333333333333333,
+        "2021": 0,
+        "2022": 0.3333333333333333,
+        "2023": 0.6666666666666666,
+        "2024": 0,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 5,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "market_analog",
+      "k": 40,
+      "top": 5,
+      "slots": 30,
+      "resolved": 30,
+      "hits": 8,
+      "hit_rate": 0.26666666666666666,
+      "conservative_hit_rate": 0.26666666666666666,
+      "volume_hits": 9,
+      "mean_actual": 158.43187500000002,
+      "mean_surplus": 4.208237070401713,
+      "by_year": {
+        "2020": 0.4,
+        "2021": 0,
+        "2022": 0.4,
+        "2023": 0.6,
+        "2024": 0,
+        "2025": 0.2
+      },
+      "captured_events": 8,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "peak_surplus",
+      "k": 0,
+      "top": 3,
+      "slots": 18,
+      "resolved": 17,
+      "hits": 6,
+      "hit_rate": 0.35294117647058826,
+      "conservative_hit_rate": 0.3333333333333333,
+      "volume_hits": 6,
+      "mean_actual": 163.3952205882353,
+      "mean_surplus": 15.810008409371292,
+      "by_year": {
+        "2020": 0.3333333333333333,
+        "2021": 0.6666666666666666,
+        "2022": 0,
+        "2023": 0.6666666666666666,
+        "2024": 0,
+        "2025": 0.5
+      },
+      "captured_events": 6,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "peak_surplus",
+      "k": 0,
+      "top": 5,
+      "slots": 30,
+      "resolved": 29,
+      "hits": 6,
+      "hit_rate": 0.20689655172413793,
+      "conservative_hit_rate": 0.2,
+      "volume_hits": 8,
+      "mean_actual": 149.20573275862068,
+      "mean_surplus": 3.3995277927362086,
+      "by_year": {
+        "2020": 0.2,
+        "2021": 0.4,
+        "2022": 0,
+        "2023": 0.4,
+        "2024": 0,
+        "2025": 0.25
+      },
+      "captured_events": 6,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "price_independent_analog",
+      "k": 20,
+      "top": 3,
+      "slots": 18,
+      "resolved": 18,
+      "hits": 1,
+      "hit_rate": 0.05555555555555555,
+      "conservative_hit_rate": 0.05555555555555555,
+      "volume_hits": 2,
+      "mean_actual": 122.12187499999999,
+      "mean_surplus": -10.030893261073908,
+      "by_year": {
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0,
+        "2024": 0,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 1,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "price_independent_analog",
+      "k": 20,
+      "top": 5,
+      "slots": 30,
+      "resolved": 30,
+      "hits": 1,
+      "hit_rate": 0.03333333333333333,
+      "conservative_hit_rate": 0.03333333333333333,
+      "volume_hits": 2,
+      "mean_actual": 121.11095833333337,
+      "mean_surplus": -12.394265613406313,
+      "by_year": {
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0,
+        "2024": 0,
+        "2025": 0.2
+      },
+      "captured_events": 1,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "price_independent_analog",
+      "k": 40,
+      "top": 3,
+      "slots": 18,
+      "resolved": 18,
+      "hits": 2,
+      "hit_rate": 0.1111111111111111,
+      "conservative_hit_rate": 0.1111111111111111,
+      "volume_hits": 2,
+      "mean_actual": 125.23006944444445,
+      "mean_surplus": -4.241321604998136,
+      "by_year": {
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.3333333333333333,
+        "2024": 0,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 2,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "price_independent_analog",
+      "k": 40,
+      "top": 5,
+      "slots": 30,
+      "resolved": 30,
+      "hits": 5,
+      "hit_rate": 0.16666666666666666,
+      "conservative_hit_rate": 0.16666666666666666,
+      "volume_hits": 6,
+      "mean_actual": 133.46116666666668,
+      "mean_surplus": 2.6995415913921854,
+      "by_year": {
+        "2020": 0,
+        "2021": 0.2,
+        "2022": 0,
+        "2023": 0.2,
+        "2024": 0.2,
+        "2025": 0.4
+      },
+      "captured_events": 5,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "recent_analog",
+      "k": 20,
+      "top": 3,
+      "slots": 18,
+      "resolved": 18,
+      "hits": 2,
+      "hit_rate": 0.1111111111111111,
+      "conservative_hit_rate": 0.1111111111111111,
+      "volume_hits": 4,
+      "mean_actual": 151.06076388888889,
+      "mean_surplus": -0.954523934428545,
+      "by_year": {
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.3333333333333333,
+        "2024": 0,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 2,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "recent_analog",
+      "k": 20,
+      "top": 5,
+      "slots": 30,
+      "resolved": 29,
+      "hits": 3,
+      "hit_rate": 0.10344827586206896,
+      "conservative_hit_rate": 0.1,
+      "volume_hits": 6,
+      "mean_actual": 148.19875,
+      "mean_surplus": -0.012445805081455319,
+      "by_year": {
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.2,
+        "2024": 0,
+        "2025": 0.4
+      },
+      "captured_events": 3,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "recent_analog",
+      "k": 40,
+      "top": 3,
+      "slots": 18,
+      "resolved": 17,
+      "hits": 4,
+      "hit_rate": 0.23529411764705882,
+      "conservative_hit_rate": 0.2222222222222222,
+      "volume_hits": 3,
+      "mean_actual": 140.35632352941175,
+      "mean_surplus": -9.41111884171116,
+      "by_year": {
+        "2020": 0.6666666666666666,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.6666666666666666,
+        "2024": 0,
+        "2025": 0
+      },
+      "captured_events": 4,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "recent_analog",
+      "k": 40,
+      "top": 5,
+      "slots": 30,
+      "resolved": 29,
+      "hits": 7,
+      "hit_rate": 0.2413793103448276,
+      "conservative_hit_rate": 0.23333333333333334,
+      "volume_hits": 8,
+      "mean_actual": 155.744224137931,
+      "mean_surplus": 9.07992861039509,
+      "by_year": {
+        "2020": 0.4,
+        "2021": 0,
+        "2022": 0.4,
+        "2023": 0.4,
+        "2024": 0,
+        "2025": 0.2
+      },
+      "captured_events": 7,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "three_year_analog",
+      "k": 20,
+      "top": 3,
+      "slots": 18,
+      "resolved": 17,
+      "hits": 4,
+      "hit_rate": 0.23529411764705882,
+      "conservative_hit_rate": 0.2222222222222222,
+      "volume_hits": 5,
+      "mean_actual": 152.8785294117647,
+      "mean_surplus": 8.511855540840338,
+      "by_year": {
+        "2020": 0.3333333333333333,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.6666666666666666,
+        "2024": 0,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 4,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "three_year_analog",
+      "k": 20,
+      "top": 5,
+      "slots": 30,
+      "resolved": 29,
+      "hits": 5,
+      "hit_rate": 0.1724137931034483,
+      "conservative_hit_rate": 0.16666666666666666,
+      "volume_hits": 6,
+      "mean_actual": 137.2359051724138,
+      "mean_surplus": -9.594654196123301,
+      "by_year": {
+        "2020": 0.2,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.6,
+        "2024": 0,
+        "2025": 0.2
+      },
+      "captured_events": 5,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "three_year_analog",
+      "k": 40,
+      "top": 3,
+      "slots": 18,
+      "resolved": 18,
+      "hits": 4,
+      "hit_rate": 0.2222222222222222,
+      "conservative_hit_rate": 0.2222222222222222,
+      "volume_hits": 6,
+      "mean_actual": 152.97500000000002,
+      "mean_surplus": 7.207807187259675,
+      "by_year": {
+        "2020": 0.3333333333333333,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.6666666666666666,
+        "2024": 0,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 4,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "three_year_analog",
+      "k": 40,
+      "top": 5,
+      "slots": 30,
+      "resolved": 29,
+      "hits": 6,
+      "hit_rate": 0.20689655172413793,
+      "conservative_hit_rate": 0.2,
+      "volume_hits": 9,
+      "mean_actual": 152.92771551724144,
+      "mean_surplus": 5.808166774036483,
+      "by_year": {
+        "2020": 0.4,
+        "2021": 0,
+        "2022": 0.2,
+        "2023": 0.4,
+        "2024": 0,
+        "2025": 0.2
+      },
+      "captured_events": 6,
+      "all_resolved_events": 34
+    }
+  ],
+  "probability_metrics": [
+    {
+      "model": "market_analog",
+      "k": 20,
+      "n": 166,
+      "event_brier": 0.17385542168674697,
+      "volume_brier": 0.18576807228915665,
+      "mean_probability": 0.16686746987951806,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5,
+      "mean_interval_width": 104.36340210843373,
+      "mean_error": 59.4479469126506,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 139,
+          "forecast": 0.1352517985611511,
+          "observed": 0.2158273381294964
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 27,
+          "forecast": 0.32962962962962966,
+          "observed": 0.14814814814814814
+        }
+      ]
+    },
+    {
+      "model": "market_analog",
+      "k": 40,
+      "n": 166,
+      "event_brier": 0.17198795180722892,
+      "volume_brier": 0.18113328313253013,
+      "mean_probability": 0.17259036144578313,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5240963855421686,
+      "mean_interval_width": 111.03928915662651,
+      "mean_error": 60.11610523343374,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 145,
+          "forecast": 0.15534482758620688,
+          "observed": 0.20689655172413793
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 21,
+          "forecast": 0.2916666666666667,
+          "observed": 0.19047619047619047
+        }
+      ]
+    },
+    {
+      "model": "price_independent_analog",
+      "k": 20,
+      "n": 166,
+      "event_brier": 0.1927560240963855,
+      "volume_brier": 0.2006475903614458,
+      "mean_probability": 0.22379518072289156,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5,
+      "mean_interval_width": 113.64918072289159,
+      "mean_error": 63.993744728915665,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 125,
+          "forecast": 0.1772,
+          "observed": 0.256
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 40,
+          "forecast": 0.36124999999999996,
+          "observed": 0.05
+        },
+        {
+          "band": "(0.5, 0.75]",
+          "n": 1,
+          "forecast": 0.55,
+          "observed": 0
+        }
+      ]
+    },
+    {
+      "model": "price_independent_analog",
+      "k": 40,
+      "n": 166,
+      "event_brier": 0.17831701807228917,
+      "volume_brier": 0.19006777108433734,
+      "mean_probability": 0.21641566265060244,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5421686746987951,
+      "mean_interval_width": 118.69540210843374,
+      "mean_error": 62.55006400602409,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 113,
+          "forecast": 0.17721238938053097,
+          "observed": 0.23008849557522124
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 53,
+          "forecast": 0.3,
+          "observed": 0.1509433962264151
+        }
+      ]
+    },
+    {
+      "model": "recent_analog",
+      "k": 20,
+      "n": 166,
+      "event_brier": 0.17808734939759038,
+      "volume_brier": 0.18558734939759033,
+      "mean_probability": 0.2069277108433735,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.536144578313253,
+      "mean_interval_width": 108.5155391566265,
+      "mean_error": 60.3845609939759,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 139,
+          "forecast": 0.179136690647482,
+          "observed": 0.22302158273381295
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 27,
+          "forecast": 0.35,
+          "observed": 0.1111111111111111
+        }
+      ]
+    },
+    {
+      "model": "recent_analog",
+      "k": 40,
+      "n": 166,
+      "event_brier": 0.16798569277108436,
+      "volume_brier": 0.17792168674698797,
+      "mean_probability": 0.20316265060240965,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5240963855421686,
+      "mean_interval_width": 115.19503012048195,
+      "mean_error": 59.36852899096385,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 138,
+          "forecast": 0.18532608695652175,
+          "observed": 0.21014492753623187
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 28,
+          "forecast": 0.2910714285714286,
+          "observed": 0.17857142857142858
+        }
+      ]
+    },
+    {
+      "model": "three_year_analog",
+      "k": 20,
+      "n": 166,
+      "event_brier": 0.17944277108433737,
+      "volume_brier": 0.1944578313253012,
+      "mean_probability": 0.1996987951807229,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5,
+      "mean_interval_width": 108.47064307228918,
+      "mean_error": 60.60845971385543,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 138,
+          "forecast": 0.17173913043478262,
+          "observed": 0.2246376811594203
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 28,
+          "forecast": 0.3375,
+          "observed": 0.10714285714285714
+        }
+      ]
+    },
+    {
+      "model": "three_year_analog",
+      "k": 40,
+      "n": 166,
+      "event_brier": 0.16902484939759035,
+      "volume_brier": 0.1791905120481928,
+      "mean_probability": 0.19563253012048193,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5240963855421686,
+      "mean_interval_width": 115.97511445783132,
+      "mean_error": 59.32569728915662,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 146,
+          "forecast": 0.1820205479452055,
+          "observed": 0.21232876712328766
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 20,
+          "forecast": 0.29500000000000004,
+          "observed": 0.15
+        }
+      ]
+    }
+  ],
+  "rebound_evidence": [
+    {
+      "rebound_flag": false,
+      "n": 135,
+      "resolved": 133,
+      "hits": 26,
+      "hit_rate": 0.19548872180451127,
+      "volume_hits": 29,
+      "mean_surplus": -1.2869577607885538
+    },
+    {
+      "rebound_flag": true,
+      "n": 33,
+      "resolved": 33,
+      "hits": 8,
+      "hit_rate": 0.24242424242424243,
+      "volume_hits": 11,
+      "mean_surplus": 3.630293589929785
+    }
+  ],
+  "limits": [
+    "2018–25 previously examined seasons; 2020–25 reused evaluations. Not independent validation.",
+    "RBs ADP 25–124, prior-season recorded history required. No rookies or absent-history predictions; current 2026 case not in model.",
+    "All weekly source digests verified. Prior features stop before evaluation season; older-season totals normalized to 17 games.",
+    "Recorded scoring weeks are not verified games active or injury absences. Rebound flag is a prior production decline, not a medical claim.",
+    "KNN historical analog frequencies and quantiles are not calibrated real-world odds; shared player/year outcomes are dependent.",
+    "Fixed 20/40 neighbor count and top 3/5 explored, no chosen winner or parameter promotion.",
+    "Missing outcomes excluded from observed hit rate but retained as selected slots in conservative rate. No 0 imputation.",
+    "Event is 200+ season PPR and 50+ points above archived market expectation, not overall rank or actual weekly lineup win."
+  ]
+}
