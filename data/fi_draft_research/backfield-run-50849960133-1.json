@@ -1,0 +1,2032 @@
+{
+  "experiment": "FI-DRAFT-011",
+  "status": "EXPLORATORY_REUSED_SEASONS",
+  "source_role_run": 49859236730,
+  "adp_range": [
+    25,
+    124
+  ],
+  "evaluation": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "event": {
+    "points_at_least": 200,
+    "versus_market_at_least": 50
+  },
+  "volume_threshold": 250,
+  "groups": {
+    "market": [
+      "market",
+      "log_adp"
+    ],
+    "recent": [
+      "recent_points",
+      "recent_opp",
+      "recent_opp_rate",
+      "recent_records",
+      "recent_non_td_eff",
+      "recent_td_eff"
+    ],
+    "role": [
+      "late_opp_change",
+      "own_trade",
+      "peer_departed_share",
+      "peer_arrived_share",
+      "draft_competition"
+    ],
+    "history": [
+      "peak_points",
+      "peak_opp",
+      "peak_opp_rate",
+      "peak_records",
+      "peak_non_td_eff",
+      "point_drop",
+      "opp_drop",
+      "prior_years_observed"
+    ],
+    "participation": [
+      "recent_off_games",
+      "recent_mean_off_share",
+      "recent_reserve_games",
+      "recent_inactive_games",
+      "recent_other_unresolved_games",
+      "recent_roster_games",
+      "off_game_drop",
+      "off_share_drop",
+      "recent_opp_per_off_game",
+      "opp_per_off_game_drop"
+    ],
+    "age": [
+      "draft_age"
+    ],
+    "safe_room": [
+      "team_rb_opp",
+      "team_points_per_game",
+      "own_prior_room_share",
+      "trade_departed_share",
+      "trade_incoming_opp",
+      "drafted_peer_top100"
+    ]
+  },
+  "models": {
+    "market_analog": [
+      "market"
+    ],
+    "recent_analog": [
+      "market",
+      "recent",
+      "role"
+    ],
+    "three_year_analog": [
+      "market",
+      "recent",
+      "role",
+      "history"
+    ],
+    "price_independent_analog": [
+      "recent",
+      "role",
+      "history"
+    ],
+    "participation_analog": [
+      "market",
+      "recent",
+      "role",
+      "history",
+      "participation"
+    ],
+    "age_analog": [
+      "market",
+      "recent",
+      "role",
+      "history",
+      "age"
+    ],
+    "participation_age_analog": [
+      "market",
+      "recent",
+      "role",
+      "history",
+      "participation",
+      "age"
+    ],
+    "market_safe_room_analog": [
+      "market",
+      "safe_room"
+    ],
+    "full_safe_room_analog": [
+      "market",
+      "recent",
+      "role",
+      "history",
+      "participation",
+      "age",
+      "safe_room"
+    ]
+  },
+  "k": [
+    20,
+    40
+  ],
+  "coverage": [
+    {
+      "season": 2020,
+      "all_discounted": 36,
+      "with_prior": 28,
+      "resolved": 28,
+      "prior_multiple": 22,
+      "training": 53,
+      "rebound_flags": 6
+    },
+    {
+      "season": 2021,
+      "all_discounted": 35,
+      "with_prior": 31,
+      "resolved": 30,
+      "prior_multiple": 27,
+      "training": 81,
+      "rebound_flags": 6
+    },
+    {
+      "season": 2022,
+      "all_discounted": 37,
+      "with_prior": 27,
+      "resolved": 27,
+      "prior_multiple": 23,
+      "training": 111,
+      "rebound_flags": 5
+    },
+    {
+      "season": 2023,
+      "all_discounted": 35,
+      "with_prior": 32,
+      "resolved": 32,
+      "prior_multiple": 23,
+      "training": 138,
+      "rebound_flags": 6
+    },
+    {
+      "season": 2024,
+      "all_discounted": 32,
+      "with_prior": 29,
+      "resolved": 29,
+      "prior_multiple": 27,
+      "training": 170,
+      "rebound_flags": 6
+    },
+    {
+      "season": 2025,
+      "all_discounted": 26,
+      "with_prior": 21,
+      "resolved": 20,
+      "prior_multiple": 20,
+      "training": 199,
+      "rebound_flags": 4
+    }
+  ],
+  "ranking_results": [
+    {
+      "model": "age_analog",
+      "k": 20,
+      "top": 3,
+      "slots": 18,
+      "resolved": 17,
+      "hits": 4,
+      "hit_rate": 0.23529411764705882,
+      "conservative_hit_rate": 0.2222222222222222,
+      "volume_hits": 6,
+      "mean_actual": 157.31066176470588,
+      "mean_surplus": 13.26373261200982,
+      "by_year": {
+        "2020": 0.3333333333333333,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.6666666666666666,
+        "2024": 0,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 4,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "age_analog",
+      "k": 20,
+      "top": 5,
+      "slots": 30,
+      "resolved": 29,
+      "hits": 6,
+      "hit_rate": 0.20689655172413793,
+      "conservative_hit_rate": 0.2,
+      "volume_hits": 6,
+      "mean_actual": 139.91939655172416,
+      "mean_surplus": -6.326913388675756,
+      "by_year": {
+        "2020": 0.2,
+        "2021": 0,
+        "2022": 0.2,
+        "2023": 0.6,
+        "2024": 0,
+        "2025": 0.2
+      },
+      "captured_events": 6,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "age_analog",
+      "k": 40,
+      "top": 3,
+      "slots": 18,
+      "resolved": 18,
+      "hits": 5,
+      "hit_rate": 0.2777777777777778,
+      "conservative_hit_rate": 0.2777777777777778,
+      "volume_hits": 5,
+      "mean_actual": 150.80312500000002,
+      "mean_surplus": 7.6591205654138115,
+      "by_year": {
+        "2020": 0.3333333333333333,
+        "2021": 0,
+        "2022": 0.3333333333333333,
+        "2023": 0.3333333333333333,
+        "2024": 0.3333333333333333,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 5,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "age_analog",
+      "k": 40,
+      "top": 5,
+      "slots": 30,
+      "resolved": 30,
+      "hits": 8,
+      "hit_rate": 0.26666666666666666,
+      "conservative_hit_rate": 0.26666666666666666,
+      "volume_hits": 9,
+      "mean_actual": 154.39979166666672,
+      "mean_surplus": 12.049064594722601,
+      "by_year": {
+        "2020": 0.2,
+        "2021": 0.2,
+        "2022": 0.2,
+        "2023": 0.4,
+        "2024": 0.2,
+        "2025": 0.4
+      },
+      "captured_events": 8,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "blend_surplus",
+      "k": 0,
+      "top": 3,
+      "slots": 18,
+      "resolved": 17,
+      "hits": 1,
+      "hit_rate": 0.058823529411764705,
+      "conservative_hit_rate": 0.05555555555555555,
+      "volume_hits": 2,
+      "mean_actual": 123.7847794117647,
+      "mean_surplus": -26.280946444041767,
+      "by_year": {
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0,
+        "2024": 0.3333333333333333,
+        "2025": 0
+      },
+      "captured_events": 1,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "blend_surplus",
+      "k": 0,
+      "top": 5,
+      "slots": 30,
+      "resolved": 29,
+      "hits": 6,
+      "hit_rate": 0.20689655172413793,
+      "conservative_hit_rate": 0.2,
+      "volume_hits": 7,
+      "mean_actual": 154.84918103448277,
+      "mean_surplus": 3.5375135353494405,
+      "by_year": {
+        "2020": 0,
+        "2021": 0,
+        "2022": 0.2,
+        "2023": 0.4,
+        "2024": 0.4,
+        "2025": 0.25
+      },
+      "captured_events": 6,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "earliest_adp",
+      "k": 0,
+      "top": 3,
+      "slots": 18,
+      "resolved": 18,
+      "hits": 4,
+      "hit_rate": 0.2222222222222222,
+      "conservative_hit_rate": 0.2222222222222222,
+      "volume_hits": 6,
+      "mean_actual": 188.153125,
+      "mean_surplus": -6.576251948390249,
+      "by_year": {
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.3333333333333333,
+        "2024": 0.6666666666666666,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 4,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "earliest_adp",
+      "k": 0,
+      "top": 5,
+      "slots": 30,
+      "resolved": 30,
+      "hits": 7,
+      "hit_rate": 0.23333333333333334,
+      "conservative_hit_rate": 0.23333333333333334,
+      "volume_hits": 11,
+      "mean_actual": 182.74229166666663,
+      "mean_surplus": -6.280186084091779,
+      "by_year": {
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.6,
+        "2024": 0.6,
+        "2025": 0.2
+      },
+      "captured_events": 7,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "full_safe_room_analog",
+      "k": 20,
+      "top": 3,
+      "slots": 18,
+      "resolved": 18,
+      "hits": 3,
+      "hit_rate": 0.16666666666666666,
+      "conservative_hit_rate": 0.16666666666666666,
+      "volume_hits": 4,
+      "mean_actual": 150.2576388888889,
+      "mean_surplus": 0.813456956949293,
+      "by_year": {
+        "2020": 0.6666666666666666,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.3333333333333333,
+        "2024": 0,
+        "2025": 0
+      },
+      "captured_events": 3,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "full_safe_room_analog",
+      "k": 20,
+      "top": 5,
+      "slots": 30,
+      "resolved": 30,
+      "hits": 5,
+      "hit_rate": 0.16666666666666666,
+      "conservative_hit_rate": 0.16666666666666666,
+      "volume_hits": 5,
+      "mean_actual": 139.49750000000003,
+      "mean_surplus": -5.076712704825396,
+      "by_year": {
+        "2020": 0.4,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.4,
+        "2024": 0,
+        "2025": 0.2
+      },
+      "captured_events": 5,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "full_safe_room_analog",
+      "k": 40,
+      "top": 3,
+      "slots": 18,
+      "resolved": 17,
+      "hits": 4,
+      "hit_rate": 0.23529411764705882,
+      "conservative_hit_rate": 0.2222222222222222,
+      "volume_hits": 4,
+      "mean_actual": 149.85036764705882,
+      "mean_surplus": 7.913080155205842,
+      "by_year": {
+        "2020": 0.3333333333333333,
+        "2021": 0,
+        "2022": 0.3333333333333333,
+        "2023": 0.3333333333333333,
+        "2024": 0,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 4,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "full_safe_room_analog",
+      "k": 40,
+      "top": 5,
+      "slots": 30,
+      "resolved": 29,
+      "hits": 6,
+      "hit_rate": 0.20689655172413793,
+      "conservative_hit_rate": 0.2,
+      "volume_hits": 7,
+      "mean_actual": 147.7418103448276,
+      "mean_surplus": 6.7953042269023065,
+      "by_year": {
+        "2020": 0.2,
+        "2021": 0,
+        "2022": 0.2,
+        "2023": 0.4,
+        "2024": 0.2,
+        "2025": 0.2
+      },
+      "captured_events": 6,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "market_analog",
+      "k": 20,
+      "top": 3,
+      "slots": 18,
+      "resolved": 17,
+      "hits": 4,
+      "hit_rate": 0.23529411764705882,
+      "conservative_hit_rate": 0.2222222222222222,
+      "volume_hits": 4,
+      "mean_actual": 158.86764705882354,
+      "mean_surplus": 4.506301168758235,
+      "by_year": {
+        "2020": 0,
+        "2021": 0.5,
+        "2022": 0,
+        "2023": 0.6666666666666666,
+        "2024": 0,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 4,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "market_analog",
+      "k": 20,
+      "top": 5,
+      "slots": 30,
+      "resolved": 29,
+      "hits": 6,
+      "hit_rate": 0.20689655172413793,
+      "conservative_hit_rate": 0.2,
+      "volume_hits": 8,
+      "mean_actual": 151.20952586206897,
+      "mean_surplus": -2.083781989076402,
+      "by_year": {
+        "2020": 0.4,
+        "2021": 0.25,
+        "2022": 0,
+        "2023": 0.4,
+        "2024": 0,
+        "2025": 0.2
+      },
+      "captured_events": 6,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "market_analog",
+      "k": 40,
+      "top": 3,
+      "slots": 18,
+      "resolved": 18,
+      "hits": 5,
+      "hit_rate": 0.2777777777777778,
+      "conservative_hit_rate": 0.2777777777777778,
+      "volume_hits": 5,
+      "mean_actual": 169.39756944444446,
+      "mean_surplus": 14.700040881991319,
+      "by_year": {
+        "2020": 0.3333333333333333,
+        "2021": 0,
+        "2022": 0.3333333333333333,
+        "2023": 0.6666666666666666,
+        "2024": 0,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 5,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "market_analog",
+      "k": 40,
+      "top": 5,
+      "slots": 30,
+      "resolved": 30,
+      "hits": 8,
+      "hit_rate": 0.26666666666666666,
+      "conservative_hit_rate": 0.26666666666666666,
+      "volume_hits": 9,
+      "mean_actual": 158.43187500000002,
+      "mean_surplus": 4.208237070401713,
+      "by_year": {
+        "2020": 0.4,
+        "2021": 0,
+        "2022": 0.4,
+        "2023": 0.6,
+        "2024": 0,
+        "2025": 0.2
+      },
+      "captured_events": 8,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "market_safe_room_analog",
+      "k": 20,
+      "top": 3,
+      "slots": 18,
+      "resolved": 18,
+      "hits": 6,
+      "hit_rate": 0.3333333333333333,
+      "conservative_hit_rate": 0.3333333333333333,
+      "volume_hits": 4,
+      "mean_actual": 149.9896527777778,
+      "mean_surplus": -3.6782400616879625,
+      "by_year": {
+        "2020": 0.3333333333333333,
+        "2021": 0.3333333333333333,
+        "2022": 0.3333333333333333,
+        "2023": 0.6666666666666666,
+        "2024": 0.3333333333333333,
+        "2025": 0
+      },
+      "captured_events": 6,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "market_safe_room_analog",
+      "k": 20,
+      "top": 5,
+      "slots": 30,
+      "resolved": 30,
+      "hits": 8,
+      "hit_rate": 0.26666666666666666,
+      "conservative_hit_rate": 0.26666666666666666,
+      "volume_hits": 8,
+      "mean_actual": 154.03775000000002,
+      "mean_surplus": -0.7673832300669692,
+      "by_year": {
+        "2020": 0.2,
+        "2021": 0.2,
+        "2022": 0.4,
+        "2023": 0.4,
+        "2024": 0.2,
+        "2025": 0.2
+      },
+      "captured_events": 8,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "market_safe_room_analog",
+      "k": 40,
+      "top": 3,
+      "slots": 18,
+      "resolved": 17,
+      "hits": 4,
+      "hit_rate": 0.23529411764705882,
+      "conservative_hit_rate": 0.2222222222222222,
+      "volume_hits": 4,
+      "mean_actual": 163.5225,
+      "mean_surplus": 8.942413105408585,
+      "by_year": {
+        "2020": 0.3333333333333333,
+        "2021": 0,
+        "2022": 0.3333333333333333,
+        "2023": 0.6666666666666666,
+        "2024": 0,
+        "2025": 0
+      },
+      "captured_events": 4,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "market_safe_room_analog",
+      "k": 40,
+      "top": 5,
+      "slots": 30,
+      "resolved": 29,
+      "hits": 5,
+      "hit_rate": 0.1724137931034483,
+      "conservative_hit_rate": 0.16666666666666666,
+      "volume_hits": 6,
+      "mean_actual": 142.9267672413793,
+      "mean_surplus": -8.78366699855866,
+      "by_year": {
+        "2020": 0.2,
+        "2021": 0,
+        "2022": 0.4,
+        "2023": 0.4,
+        "2024": 0,
+        "2025": 0
+      },
+      "captured_events": 5,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "participation_age_analog",
+      "k": 20,
+      "top": 3,
+      "slots": 18,
+      "resolved": 18,
+      "hits": 4,
+      "hit_rate": 0.2222222222222222,
+      "conservative_hit_rate": 0.2222222222222222,
+      "volume_hits": 5,
+      "mean_actual": 137.44895833333334,
+      "mean_surplus": -11.178345459286257,
+      "by_year": {
+        "2020": 0.3333333333333333,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.6666666666666666,
+        "2024": 0,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 4,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "participation_age_analog",
+      "k": 20,
+      "top": 5,
+      "slots": 30,
+      "resolved": 29,
+      "hits": 5,
+      "hit_rate": 0.1724137931034483,
+      "conservative_hit_rate": 0.16666666666666666,
+      "volume_hits": 8,
+      "mean_actual": 147.2004310344828,
+      "mean_surplus": 1.3504008241067433,
+      "by_year": {
+        "2020": 0.2,
+        "2021": 0,
+        "2022": 0.2,
+        "2023": 0.4,
+        "2024": 0,
+        "2025": 0.2
+      },
+      "captured_events": 5,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "participation_age_analog",
+      "k": 40,
+      "top": 3,
+      "slots": 18,
+      "resolved": 18,
+      "hits": 4,
+      "hit_rate": 0.2222222222222222,
+      "conservative_hit_rate": 0.2222222222222222,
+      "volume_hits": 5,
+      "mean_actual": 163.24861111111113,
+      "mean_surplus": 20.023306761733707,
+      "by_year": {
+        "2020": 0.3333333333333333,
+        "2021": 0,
+        "2022": 0.3333333333333333,
+        "2023": 0.3333333333333333,
+        "2024": 0,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 4,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "participation_age_analog",
+      "k": 40,
+      "top": 5,
+      "slots": 30,
+      "resolved": 30,
+      "hits": 7,
+      "hit_rate": 0.23333333333333334,
+      "conservative_hit_rate": 0.23333333333333334,
+      "volume_hits": 8,
+      "mean_actual": 157.94416666666666,
+      "mean_surplus": 14.830674319865523,
+      "by_year": {
+        "2020": 0.2,
+        "2021": 0,
+        "2022": 0.2,
+        "2023": 0.4,
+        "2024": 0.2,
+        "2025": 0.4
+      },
+      "captured_events": 7,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "participation_analog",
+      "k": 20,
+      "top": 3,
+      "slots": 18,
+      "resolved": 18,
+      "hits": 3,
+      "hit_rate": 0.16666666666666666,
+      "conservative_hit_rate": 0.16666666666666666,
+      "volume_hits": 5,
+      "mean_actual": 154.8479166666667,
+      "mean_surplus": 2.114898461321683,
+      "by_year": {
+        "2020": 0.3333333333333333,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.3333333333333333,
+        "2024": 0,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 3,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "participation_analog",
+      "k": 20,
+      "top": 5,
+      "slots": 30,
+      "resolved": 30,
+      "hits": 5,
+      "hit_rate": 0.16666666666666666,
+      "conservative_hit_rate": 0.16666666666666666,
+      "volume_hits": 8,
+      "mean_actual": 144.45679166666665,
+      "mean_surplus": -2.6808296263017097,
+      "by_year": {
+        "2020": 0.2,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.4,
+        "2024": 0.2,
+        "2025": 0.2
+      },
+      "captured_events": 5,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "participation_analog",
+      "k": 40,
+      "top": 3,
+      "slots": 18,
+      "resolved": 16,
+      "hits": 4,
+      "hit_rate": 0.25,
+      "conservative_hit_rate": 0.2222222222222222,
+      "volume_hits": 4,
+      "mean_actual": 157.91640625000002,
+      "mean_surplus": 12.468720097217162,
+      "by_year": {
+        "2020": 0.3333333333333333,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.6666666666666666,
+        "2024": 0,
+        "2025": 0.5
+      },
+      "captured_events": 4,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "participation_analog",
+      "k": 40,
+      "top": 5,
+      "slots": 30,
+      "resolved": 28,
+      "hits": 7,
+      "hit_rate": 0.25,
+      "conservative_hit_rate": 0.23333333333333334,
+      "volume_hits": 8,
+      "mean_actual": 157.52299107142855,
+      "mean_surplus": 11.018074852576047,
+      "by_year": {
+        "2020": 0.4,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.8,
+        "2024": 0,
+        "2025": 0.25
+      },
+      "captured_events": 7,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "peak_surplus",
+      "k": 0,
+      "top": 3,
+      "slots": 18,
+      "resolved": 17,
+      "hits": 6,
+      "hit_rate": 0.35294117647058826,
+      "conservative_hit_rate": 0.3333333333333333,
+      "volume_hits": 6,
+      "mean_actual": 163.3952205882353,
+      "mean_surplus": 15.810008409371292,
+      "by_year": {
+        "2020": 0.3333333333333333,
+        "2021": 0.6666666666666666,
+        "2022": 0,
+        "2023": 0.6666666666666666,
+        "2024": 0,
+        "2025": 0.5
+      },
+      "captured_events": 6,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "peak_surplus",
+      "k": 0,
+      "top": 5,
+      "slots": 30,
+      "resolved": 29,
+      "hits": 6,
+      "hit_rate": 0.20689655172413793,
+      "conservative_hit_rate": 0.2,
+      "volume_hits": 8,
+      "mean_actual": 149.20573275862068,
+      "mean_surplus": 3.3995277927362086,
+      "by_year": {
+        "2020": 0.2,
+        "2021": 0.4,
+        "2022": 0,
+        "2023": 0.4,
+        "2024": 0,
+        "2025": 0.25
+      },
+      "captured_events": 6,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "price_independent_analog",
+      "k": 20,
+      "top": 3,
+      "slots": 18,
+      "resolved": 18,
+      "hits": 1,
+      "hit_rate": 0.05555555555555555,
+      "conservative_hit_rate": 0.05555555555555555,
+      "volume_hits": 2,
+      "mean_actual": 122.12187499999999,
+      "mean_surplus": -10.030893261073908,
+      "by_year": {
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0,
+        "2024": 0,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 1,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "price_independent_analog",
+      "k": 20,
+      "top": 5,
+      "slots": 30,
+      "resolved": 30,
+      "hits": 1,
+      "hit_rate": 0.03333333333333333,
+      "conservative_hit_rate": 0.03333333333333333,
+      "volume_hits": 2,
+      "mean_actual": 121.11095833333337,
+      "mean_surplus": -12.394265613406313,
+      "by_year": {
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0,
+        "2024": 0,
+        "2025": 0.2
+      },
+      "captured_events": 1,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "price_independent_analog",
+      "k": 40,
+      "top": 3,
+      "slots": 18,
+      "resolved": 18,
+      "hits": 2,
+      "hit_rate": 0.1111111111111111,
+      "conservative_hit_rate": 0.1111111111111111,
+      "volume_hits": 2,
+      "mean_actual": 125.23006944444445,
+      "mean_surplus": -4.241321604998136,
+      "by_year": {
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.3333333333333333,
+        "2024": 0,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 2,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "price_independent_analog",
+      "k": 40,
+      "top": 5,
+      "slots": 30,
+      "resolved": 30,
+      "hits": 5,
+      "hit_rate": 0.16666666666666666,
+      "conservative_hit_rate": 0.16666666666666666,
+      "volume_hits": 6,
+      "mean_actual": 133.46116666666668,
+      "mean_surplus": 2.6995415913921854,
+      "by_year": {
+        "2020": 0,
+        "2021": 0.2,
+        "2022": 0,
+        "2023": 0.2,
+        "2024": 0.2,
+        "2025": 0.4
+      },
+      "captured_events": 5,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "recent_analog",
+      "k": 20,
+      "top": 3,
+      "slots": 18,
+      "resolved": 18,
+      "hits": 2,
+      "hit_rate": 0.1111111111111111,
+      "conservative_hit_rate": 0.1111111111111111,
+      "volume_hits": 4,
+      "mean_actual": 151.06076388888889,
+      "mean_surplus": -0.954523934428545,
+      "by_year": {
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.3333333333333333,
+        "2024": 0,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 2,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "recent_analog",
+      "k": 20,
+      "top": 5,
+      "slots": 30,
+      "resolved": 29,
+      "hits": 3,
+      "hit_rate": 0.10344827586206896,
+      "conservative_hit_rate": 0.1,
+      "volume_hits": 6,
+      "mean_actual": 148.19875,
+      "mean_surplus": -0.012445805081455319,
+      "by_year": {
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.2,
+        "2024": 0,
+        "2025": 0.4
+      },
+      "captured_events": 3,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "recent_analog",
+      "k": 40,
+      "top": 3,
+      "slots": 18,
+      "resolved": 17,
+      "hits": 4,
+      "hit_rate": 0.23529411764705882,
+      "conservative_hit_rate": 0.2222222222222222,
+      "volume_hits": 3,
+      "mean_actual": 140.35632352941175,
+      "mean_surplus": -9.41111884171116,
+      "by_year": {
+        "2020": 0.6666666666666666,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.6666666666666666,
+        "2024": 0,
+        "2025": 0
+      },
+      "captured_events": 4,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "recent_analog",
+      "k": 40,
+      "top": 5,
+      "slots": 30,
+      "resolved": 29,
+      "hits": 7,
+      "hit_rate": 0.2413793103448276,
+      "conservative_hit_rate": 0.23333333333333334,
+      "volume_hits": 8,
+      "mean_actual": 155.744224137931,
+      "mean_surplus": 9.07992861039509,
+      "by_year": {
+        "2020": 0.4,
+        "2021": 0,
+        "2022": 0.4,
+        "2023": 0.4,
+        "2024": 0,
+        "2025": 0.2
+      },
+      "captured_events": 7,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "three_year_analog",
+      "k": 20,
+      "top": 3,
+      "slots": 18,
+      "resolved": 17,
+      "hits": 4,
+      "hit_rate": 0.23529411764705882,
+      "conservative_hit_rate": 0.2222222222222222,
+      "volume_hits": 5,
+      "mean_actual": 152.8785294117647,
+      "mean_surplus": 8.511855540840338,
+      "by_year": {
+        "2020": 0.3333333333333333,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.6666666666666666,
+        "2024": 0,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 4,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "three_year_analog",
+      "k": 20,
+      "top": 5,
+      "slots": 30,
+      "resolved": 29,
+      "hits": 5,
+      "hit_rate": 0.1724137931034483,
+      "conservative_hit_rate": 0.16666666666666666,
+      "volume_hits": 6,
+      "mean_actual": 137.2359051724138,
+      "mean_surplus": -9.594654196123301,
+      "by_year": {
+        "2020": 0.2,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.6,
+        "2024": 0,
+        "2025": 0.2
+      },
+      "captured_events": 5,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "three_year_analog",
+      "k": 40,
+      "top": 3,
+      "slots": 18,
+      "resolved": 18,
+      "hits": 4,
+      "hit_rate": 0.2222222222222222,
+      "conservative_hit_rate": 0.2222222222222222,
+      "volume_hits": 6,
+      "mean_actual": 152.97500000000002,
+      "mean_surplus": 7.207807187259675,
+      "by_year": {
+        "2020": 0.3333333333333333,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.6666666666666666,
+        "2024": 0,
+        "2025": 0.3333333333333333
+      },
+      "captured_events": 4,
+      "all_resolved_events": 34
+    },
+    {
+      "model": "three_year_analog",
+      "k": 40,
+      "top": 5,
+      "slots": 30,
+      "resolved": 29,
+      "hits": 6,
+      "hit_rate": 0.20689655172413793,
+      "conservative_hit_rate": 0.2,
+      "volume_hits": 9,
+      "mean_actual": 152.92771551724144,
+      "mean_surplus": 5.808166774036483,
+      "by_year": {
+        "2020": 0.4,
+        "2021": 0,
+        "2022": 0.2,
+        "2023": 0.4,
+        "2024": 0,
+        "2025": 0.2
+      },
+      "captured_events": 6,
+      "all_resolved_events": 34
+    }
+  ],
+  "probability_metrics": [
+    {
+      "model": "age_analog",
+      "k": 20,
+      "n": 166,
+      "event_brier": 0.18451807228915662,
+      "volume_brier": 0.195105421686747,
+      "mean_probability": 0.2265060240963855,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5240963855421686,
+      "mean_interval_width": 107.78656927710844,
+      "mean_error": 60.13112575301206,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 113,
+          "forecast": 0.1738938053097345,
+          "observed": 0.22123893805309736
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 53,
+          "forecast": 0.338679245283019,
+          "observed": 0.16981132075471697
+        }
+      ]
+    },
+    {
+      "model": "age_analog",
+      "k": 40,
+      "n": 166,
+      "event_brier": 0.16826430722891564,
+      "volume_brier": 0.17686370481927713,
+      "mean_probability": 0.2109939759036145,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.536144578313253,
+      "mean_interval_width": 116.27394879518073,
+      "mean_error": 58.89378256777108,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 129,
+          "forecast": 0.1872093023255814,
+          "observed": 0.20155038759689922
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 37,
+          "forecast": 0.29391891891891897,
+          "observed": 0.21621621621621623
+        }
+      ]
+    },
+    {
+      "model": "full_safe_room_analog",
+      "k": 20,
+      "n": 166,
+      "event_brier": 0.1818222891566265,
+      "volume_brier": 0.19585843373493977,
+      "mean_probability": 0.24307228915662646,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5301204819277109,
+      "mean_interval_width": 112.7694984939759,
+      "mean_error": 59.90722740963856,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 107,
+          "forecast": 0.18878504672897195,
+          "observed": 0.2523364485981308
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 59,
+          "forecast": 0.3415254237288136,
+          "observed": 0.11864406779661017
+        }
+      ]
+    },
+    {
+      "model": "full_safe_room_analog",
+      "k": 40,
+      "n": 166,
+      "event_brier": 0.17027484939759038,
+      "volume_brier": 0.17842620481927712,
+      "mean_probability": 0.22334337349397593,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.572289156626506,
+      "mean_interval_width": 118.40419427710845,
+      "mean_error": 59.58536935240964,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 119,
+          "forecast": 0.19432773109243698,
+          "observed": 0.21008403361344538
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 47,
+          "forecast": 0.2968085106382979,
+          "observed": 0.19148936170212766
+        }
+      ]
+    },
+    {
+      "model": "market_analog",
+      "k": 20,
+      "n": 166,
+      "event_brier": 0.17385542168674697,
+      "volume_brier": 0.18576807228915665,
+      "mean_probability": 0.16686746987951806,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5,
+      "mean_interval_width": 104.36340210843373,
+      "mean_error": 59.4479469126506,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 139,
+          "forecast": 0.1352517985611511,
+          "observed": 0.2158273381294964
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 27,
+          "forecast": 0.32962962962962966,
+          "observed": 0.14814814814814814
+        }
+      ]
+    },
+    {
+      "model": "market_analog",
+      "k": 40,
+      "n": 166,
+      "event_brier": 0.17198795180722892,
+      "volume_brier": 0.18113328313253013,
+      "mean_probability": 0.17259036144578313,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5240963855421686,
+      "mean_interval_width": 111.03928915662651,
+      "mean_error": 60.11610523343374,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 145,
+          "forecast": 0.15534482758620688,
+          "observed": 0.20689655172413793
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 21,
+          "forecast": 0.2916666666666667,
+          "observed": 0.19047619047619047
+        }
+      ]
+    },
+    {
+      "model": "market_safe_room_analog",
+      "k": 20,
+      "n": 166,
+      "event_brier": 0.17531626506024095,
+      "volume_brier": 0.19004518072289162,
+      "mean_probability": 0.2033132530120482,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5,
+      "mean_interval_width": 105.86732831325301,
+      "mean_error": 59.58641980421686,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 128,
+          "forecast": 0.16171875000000002,
+          "observed": 0.1953125
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 38,
+          "forecast": 0.343421052631579,
+          "observed": 0.23684210526315788
+        }
+      ]
+    },
+    {
+      "model": "market_safe_room_analog",
+      "k": 40,
+      "n": 166,
+      "event_brier": 0.17243222891566265,
+      "volume_brier": 0.17986822289156626,
+      "mean_probability": 0.19578313253012047,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.536144578313253,
+      "mean_interval_width": 112.0285406626506,
+      "mean_error": 59.748235316265045,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 141,
+          "forecast": 0.17624113475177303,
+          "observed": 0.19858156028368795
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 25,
+          "forecast": 0.306,
+          "observed": 0.24
+        }
+      ]
+    },
+    {
+      "model": "participation_age_analog",
+      "k": 20,
+      "n": 166,
+      "event_brier": 0.18106927710843373,
+      "volume_brier": 0.19055722891566265,
+      "mean_probability": 0.2316265060240964,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5421686746987951,
+      "mean_interval_width": 111.22847740963856,
+      "mean_error": 59.449368975903624,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 112,
+          "forecast": 0.18035714285714288,
+          "observed": 0.22321428571428573
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 54,
+          "forecast": 0.337962962962963,
+          "observed": 0.16666666666666666
+        }
+      ]
+    },
+    {
+      "model": "participation_age_analog",
+      "k": 40,
+      "n": 166,
+      "event_brier": 0.16900225903614458,
+      "volume_brier": 0.17705948795180726,
+      "mean_probability": 0.21792168674698795,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5602409638554217,
+      "mean_interval_width": 117.74344879518071,
+      "mean_error": 59.52033490210844,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 121,
+          "forecast": 0.19049586776859503,
+          "observed": 0.2066115702479339
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 45,
+          "forecast": 0.2916666666666667,
+          "observed": 0.2
+        }
+      ]
+    },
+    {
+      "model": "participation_analog",
+      "k": 20,
+      "n": 166,
+      "event_brier": 0.17950301204819277,
+      "volume_brier": 0.19387048192771086,
+      "mean_probability": 0.21475903614457825,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5060240963855421,
+      "mean_interval_width": 109.84497590361445,
+      "mean_error": 60.25351656626507,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 135,
+          "forecast": 0.18518518518518517,
+          "observed": 0.23703703703703705
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 31,
+          "forecast": 0.34354838709677427,
+          "observed": 0.06451612903225806
+        }
+      ]
+    },
+    {
+      "model": "participation_analog",
+      "k": 40,
+      "n": 166,
+      "event_brier": 0.1689081325301205,
+      "volume_brier": 0.18009036144578316,
+      "mean_probability": 0.2045180722891566,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5421686746987951,
+      "mean_interval_width": 117.71342771084338,
+      "mean_error": 59.76963648343373,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 140,
+          "forecast": 0.18857142857142856,
+          "observed": 0.22142857142857142
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 26,
+          "forecast": 0.29038461538461535,
+          "observed": 0.11538461538461539
+        }
+      ]
+    },
+    {
+      "model": "price_independent_analog",
+      "k": 20,
+      "n": 166,
+      "event_brier": 0.1927560240963855,
+      "volume_brier": 0.2006475903614458,
+      "mean_probability": 0.22379518072289156,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5,
+      "mean_interval_width": 113.64918072289159,
+      "mean_error": 63.993744728915665,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 125,
+          "forecast": 0.1772,
+          "observed": 0.256
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 40,
+          "forecast": 0.36124999999999996,
+          "observed": 0.05
+        },
+        {
+          "band": "(0.5, 0.75]",
+          "n": 1,
+          "forecast": 0.55,
+          "observed": 0
+        }
+      ]
+    },
+    {
+      "model": "price_independent_analog",
+      "k": 40,
+      "n": 166,
+      "event_brier": 0.17831701807228917,
+      "volume_brier": 0.19006777108433734,
+      "mean_probability": 0.21641566265060244,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5421686746987951,
+      "mean_interval_width": 118.69540210843374,
+      "mean_error": 62.55006400602409,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 113,
+          "forecast": 0.17721238938053097,
+          "observed": 0.23008849557522124
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 53,
+          "forecast": 0.3,
+          "observed": 0.1509433962264151
+        }
+      ]
+    },
+    {
+      "model": "recent_analog",
+      "k": 20,
+      "n": 166,
+      "event_brier": 0.17808734939759038,
+      "volume_brier": 0.18558734939759033,
+      "mean_probability": 0.2069277108433735,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.536144578313253,
+      "mean_interval_width": 108.5155391566265,
+      "mean_error": 60.3845609939759,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 139,
+          "forecast": 0.179136690647482,
+          "observed": 0.22302158273381295
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 27,
+          "forecast": 0.35,
+          "observed": 0.1111111111111111
+        }
+      ]
+    },
+    {
+      "model": "recent_analog",
+      "k": 40,
+      "n": 166,
+      "event_brier": 0.16798569277108436,
+      "volume_brier": 0.17792168674698797,
+      "mean_probability": 0.20316265060240965,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5240963855421686,
+      "mean_interval_width": 115.19503012048195,
+      "mean_error": 59.36852899096385,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 138,
+          "forecast": 0.18532608695652175,
+          "observed": 0.21014492753623187
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 28,
+          "forecast": 0.2910714285714286,
+          "observed": 0.17857142857142858
+        }
+      ]
+    },
+    {
+      "model": "three_year_analog",
+      "k": 20,
+      "n": 166,
+      "event_brier": 0.17944277108433737,
+      "volume_brier": 0.1944578313253012,
+      "mean_probability": 0.1996987951807229,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5,
+      "mean_interval_width": 108.47064307228918,
+      "mean_error": 60.60845971385543,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 138,
+          "forecast": 0.17173913043478262,
+          "observed": 0.2246376811594203
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 28,
+          "forecast": 0.3375,
+          "observed": 0.10714285714285714
+        }
+      ]
+    },
+    {
+      "model": "three_year_analog",
+      "k": 40,
+      "n": 166,
+      "event_brier": 0.16902484939759035,
+      "volume_brier": 0.1791905120481928,
+      "mean_probability": 0.19563253012048193,
+      "actual_rate": 0.20481927710843373,
+      "p20_p80_coverage": 0.5240963855421686,
+      "mean_interval_width": 115.97511445783132,
+      "mean_error": 59.32569728915662,
+      "bands": [
+        {
+          "band": "(-0.002, 0.25]",
+          "n": 146,
+          "forecast": 0.1820205479452055,
+          "observed": 0.21232876712328766
+        },
+        {
+          "band": "(0.25, 0.5]",
+          "n": 20,
+          "forecast": 0.29500000000000004,
+          "observed": 0.15
+        }
+      ]
+    }
+  ],
+  "rebound_evidence": [
+    {
+      "rebound_flag": false,
+      "n": 135,
+      "resolved": 133,
+      "hits": 26,
+      "hit_rate": 0.19548872180451127,
+      "volume_hits": 29,
+      "mean_surplus": -1.2869577607885538
+    },
+    {
+      "rebound_flag": true,
+      "n": 33,
+      "resolved": 33,
+      "hits": 8,
+      "hit_rate": 0.24242424242424243,
+      "volume_hits": 11,
+      "mean_surplus": 3.630293589929785
+    }
+  ],
+  "limits": [
+    "2018–25 previously examined seasons; 2020–25 reused evaluations. Not independent validation.",
+    "RBs ADP 25–124, prior-season recorded history required. No rookies or absent-history predictions; current 2026 case not in model.",
+    "All weekly source digests verified. Prior features stop before evaluation season; older-season totals normalized to 17 games.",
+    "Recorded scoring weeks are not verified games active or injury absences. Rebound flag is a prior production decline, not a medical claim.",
+    "KNN historical analog frequencies and quantiles are not calibrated real-world odds; shared player/year outcomes are dependent.",
+    "Fixed 20/40 neighbor count and top 3/5 explored, no chosen winner or parameter promotion.",
+    "Missing outcomes excluded from observed hit rate but retained as selected slots in conservative rate. No 0 imputation.",
+    "Event is 200+ season PPR and 50+ points above archived market expectation, not overall rank or actual weekly lineup win.",
+    "ADP team and bye fields NOT used as time-qualified features. 2025 archived board lists Travis Etienne NO, but his first observed 2025 team is JAX; New Orleans announced signing March 11, 2026. Board team audit uses target-year data only for diagnostics.",
+    "Trade-only proxy is not verified current roster: undetected FA moves, cuts, and depth changes may exist. Absence of dated trade evidence is NOT evidence of retention.",
+    "Trades must precede the first ADP sample date, draft pick rows excluded, contradictory chains unresolved. Prior RB/FB opportunity volume is conserved. Incoming/outgoing known trade volume is not a guaranteed open role. Drafted RB peers are a competition proxy. Prior team points include defense/special teams.",
+    "Timestamp-qualified depth snapshots collected separately; no target-season depth or board-label data used in models. 2026 case excluded from model.",
+    "No model selected or released."
+  ],
+  "room_coverage": [
+    {
+      "season": 2018,
+      "players": 60,
+      "dated_cutoff": "2018-09-01",
+      "trade_events": 46,
+      "room_volume": 16391.1875,
+      "confirmed_trade_departure_volume": 75.4375,
+      "room_usable": 49
+    },
+    {
+      "season": 2019,
+      "players": 61,
+      "dated_cutoff": "2019-09-02",
+      "trade_events": 56,
+      "room_volume": 15475.3125,
+      "confirmed_trade_departure_volume": 402.6875,
+      "room_usable": 45
+    },
+    {
+      "season": 2020,
+      "players": 65,
+      "dated_cutoff": "2020-08-30",
+      "trade_events": 29,
+      "room_volume": 15663.375,
+      "confirmed_trade_departure_volume": 310.25,
+      "room_usable": 52
+    },
+    {
+      "season": 2021,
+      "players": 65,
+      "dated_cutoff": "2021-08-31",
+      "trade_events": 43,
+      "room_volume": 15420.0625,
+      "confirmed_trade_departure_volume": 93.5,
+      "room_usable": 57
+    },
+    {
+      "season": 2022,
+      "players": 53,
+      "dated_cutoff": "2022-09-03",
+      "trade_events": 44,
+      "room_volume": 15364,
+      "confirmed_trade_departure_volume": 0,
+      "room_usable": 42
+    },
+    {
+      "season": 2023,
+      "players": 59,
+      "dated_cutoff": "2023-08-30",
+      "trade_events": 37,
+      "room_volume": 15226,
+      "confirmed_trade_departure_volume": 186,
+      "room_usable": 52
+    },
+    {
+      "season": 2024,
+      "players": 60,
+      "dated_cutoff": "2024-08-31",
+      "trade_events": 43,
+      "room_volume": 15049,
+      "confirmed_trade_departure_volume": 321,
+      "room_usable": 51
+    },
+    {
+      "season": 2025,
+      "players": 64,
+      "dated_cutoff": "2025-08-25",
+      "trade_events": 39,
+      "room_volume": 14806,
+      "confirmed_trade_departure_volume": 379,
+      "room_usable": 50
+    }
+  ],
+  "board_team_status": "QUARANTINED_FUTURE_TEAM_LABEL",
+  "board_team_diagnostic": [
+    {
+      "season": 2018,
+      "cutoff": "2018-09-04",
+      "players": 60,
+      "comparable": 58,
+      "mismatches": 4
+    },
+    {
+      "season": 2019,
+      "cutoff": "2019-09-04",
+      "players": 61,
+      "comparable": 61,
+      "mismatches": 4
+    },
+    {
+      "season": 2020,
+      "cutoff": "2020-09-01",
+      "players": 65,
+      "comparable": 63,
+      "mismatches": 4
+    },
+    {
+      "season": 2021,
+      "cutoff": "2021-09-01",
+      "players": 65,
+      "comparable": 64,
+      "mismatches": 2
+    },
+    {
+      "season": 2022,
+      "cutoff": "2022-09-04",
+      "players": 53,
+      "comparable": 53,
+      "mismatches": 6
+    },
+    {
+      "season": 2023,
+      "cutoff": "2023-09-01",
+      "players": 59,
+      "comparable": 59,
+      "mismatches": 1
+    },
+    {
+      "season": 2024,
+      "cutoff": "2024-09-01",
+      "players": 60,
+      "comparable": 59,
+      "mismatches": 2
+    },
+    {
+      "season": 2025,
+      "cutoff": "2025-09-01",
+      "players": 64,
+      "comparable": 58,
+      "mismatches": 11
+    }
+  ],
+  "candidate_room_coverage": {
+    "eligible": 168,
+    "usable": 168,
+    "rebound_flags": 33,
+    "usable_rebound": 33
+  },
+  "depth_audit": [
+    {
+      "season": 2024,
+      "cutoff": null,
+      "receipt": {
+        "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2024.csv.gz",
+        "started_at": "2026-12-21T16:47:49.016951+00:00",
+        "received_at": "2026-12-21T16:47:49.271090+00:00",
+        "sha256": "fd915fd5a0f85a195eada8d2d2e2ce68aa1902d11d22b8c0918cf16ae5a59ef0",
+        "bytes": 240789
+      },
+      "rows": 37312,
+      "columns": [
+        "season",
+        "club_code",
+        "week",
+        "game_type",
+        "depth_team",
+        "last_name",
+        "first_name",
+        "football_name",
+        "formation",
+        "gsis_id",
+        "jersey_number",
+        "position",
+        "elias_id",
+        "depth_position",
+        "full_name"
+      ],
+      "status": "NO_QUALIFIED_TIMESTAMP",
+      "week_min": 1,
+      "week_max": 22
+    },
+    {
+      "season": 2025,
+      "cutoff": "2025-09-01T23:59:59Z",
+      "receipt": {
+        "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2025.csv.gz",
+        "started_at": "2026-12-21T16:47:49.306479+00:00",
+        "received_at": "2026-12-21T16:47:49.533693+00:00",
+        "sha256": "5cbc4d088a05c1c7b047ebdd2bacb480c97aac5849d46fc631fa041d09dd8ef7",
+        "bytes": 10645149
+      },
+      "rows": 554215,
+      "columns": [
+        "dt",
+        "team",
+        "player_name",
+        "espn_id",
+        "gsis_id",
+        "pos_grp_id",
+        "pos_grp",
+        "pos_id",
+        "pos_name",
+        "pos_abb",
+        "pos_slot",
+        "pos_rank"
+      ],
+      "status": "TIMESTAMP_QUALIFIED_AUDIT_ONLY",
+      "rows_before_cutoff": 86973,
+      "rb_snapshot_rows": 130,
+      "teams": 32,
+      "earliest_selected": "2025-09-01 07:16:25+00:00",
+      "latest_selected": "2025-09-01 07:16:25+00:00",
+      "car_cin_rb_depth": [
+        {
+          "dt": "2025-09-01T07:16:25Z",
+          "team": "CAR",
+          "player_name": "Chuba Hubbard",
+          "pos_rank": 1
+        },
+        {
+          "dt": "2025-09-01T07:16:25Z",
+          "team": "CAR",
+          "player_name": "Rico Dowdle",
+          "pos_rank": 2
+        },
+        {
+          "dt": "2025-09-01T07:16:25Z",
+          "team": "CAR",
+          "player_name": "Trevor Etienne",
+          "pos_rank": 3
+        },
+        {
+          "dt": "2025-09-01T07:16:25Z",
+          "team": "CAR",
+          "player_name": "Jonathon Brooks",
+          "pos_rank": 4
+        },
+        {
+          "dt": "2025-09-01T07:16:25Z",
+          "team": "CIN",
+          "player_name": "Chase Brown",
+          "pos_rank": 1
+        },
+        {
+          "dt": "2025-09-01T07:16:25Z",
+          "team": "CIN",
+          "player_name": "Samaje Perine",
+          "pos_rank": 2
+        },
+        {
+          "dt": "2025-09-01T07:16:25Z",
+          "team": "CIN",
+          "player_name": "Tahj Brooks",
+          "pos_rank": 3
+        }
+      ]
+    },
+    {
+      "season": 2026,
+      "cutoff": "2026-08-29T23:59:59Z",
+      "receipt": {
+        "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv.gz",
+        "started_at": "2026-12-21T16:47:50.105015+00:00",
+        "received_at": "2026-12-21T16:47:50.323428+00:00",
+        "sha256": "fba3f08cd63ac14c10eb2f42c28f77cc3f3a467901f3df8ed0e6640c26d5db00",
+        "bytes": 18039022
+      },
+      "rows": 935369,
+      "columns": [
+        "dt",
+        "team",
+        "player_name",
+        "espn_id",
+        "gsis_id",
+        "pos_grp_id",
+        "pos_grp",
+        "pos_id",
+        "pos_name",
+        "pos_abb",
+        "pos_slot",
+        "pos_rank"
+      ],
+      "status": "TIMESTAMP_QUALIFIED_AUDIT_ONLY",
+      "rows_before_cutoff": 482188,
+      "rb_snapshot_rows": 198,
+      "teams": 32,
+      "earliest_selected": "2026-08-29 12:56:08+00:00",
+      "latest_selected": "2026-08-29 12:56:08+00:00",
+      "car_cin_rb_depth": [
+        {
+          "dt": "2026-08-29T12:56:08Z",
+          "team": "CAR",
+          "player_name": "Chuba Hubbard",
+          "pos_rank": 1
+        },
+        {
+          "dt": "2026-08-29T12:56:08Z",
+          "team": "CAR",
+          "player_name": "Jonathon Brooks",
+          "pos_rank": 2
+        },
+        {
+          "dt": "2026-08-29T12:56:08Z",
+          "team": "CAR",
+          "player_name": "Trevor Etienne",
+          "pos_rank": 3
+        },
+        {
+          "dt": "2026-08-29T12:56:08Z",
+          "team": "CAR",
+          "player_name": "AJ Dillon",
+          "pos_rank": 4
+        },
+        {
+          "dt": "2026-08-29T12:56:08Z",
+          "team": "CAR",
+          "player_name": "Anthony Tyus III",
+          "pos_rank": 5
+        },
+        {
+          "dt": "2026-08-29T12:56:08Z",
+          "team": "CAR",
+          "player_name": "Miles Davis",
+          "pos_rank": 6
+        },
+        {
+          "dt": "2026-08-29T12:56:08Z",
+          "team": "CIN",
+          "player_name": "Chase Brown",
+          "pos_rank": 1
+        },
+        {
+          "dt": "2026-08-29T12:56:08Z",
+          "team": "CIN",
+          "player_name": "Samaje Perine",
+          "pos_rank": 2
+        },
+        {
+          "dt": "2026-08-29T12:56:08Z",
+          "team": "CIN",
+          "player_name": "Tahj Brooks",
+          "pos_rank": 3
+        },
+        {
+          "dt": "2026-08-29T12:56:08Z",
+          "team": "CIN",
+          "player_name": "Gary Brightwell",
+          "pos_rank": 4
+        },
+        {
+          "dt": "2026-08-29T12:56:08Z",
+          "team": "CIN",
+          "player_name": "Kendall Milton",
+          "pos_rank": 5
+        },
+        {
+          "dt": "2026-08-29T12:56:08Z",
+          "team": "CIN",
+          "player_name": "Jamal Haynes",
+          "pos_rank": 6
+        },
+        {
+          "dt": "2026-08-29T12:56:08Z",
+          "team": "CIN",
+          "player_name": "Kentrel Bullock",
+          "pos_rank": 7
+        }
+      ]
+    }
+  ]
+}
