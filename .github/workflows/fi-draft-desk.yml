@@ -1,0 +1,54 @@
+name: Draft Desk research UI
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'draft_desk.py'
+      - 'pages/1_Draft_Desk.py'
+      - 'data/fi_draft_research/draft-desk-2025.csv'
+      - 'tests/test_draft_desk*.py'
+      - '.github/workflows/fi-draft-desk.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONPATH: .:research
+      STREAMLIT_BROWSER_GATHER_USAGE_STATS: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install streamlit==1.45.1 pandas==2.2.3 numpy==2.3.5
+      - name: Verify frozen board and legal draft mechanics
+        run: python tests/test_draft_desk.py
+      - name: Test interactive Streamlit draft page
+        run: python tests/test_draft_desk_ui.py
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17003184561
+          merge-multiple: true
+          path: fi_draft_research
+          run-id: 49807230055
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027615967
+          merge-multiple: true
+          path: fi_draft_expanded
+          run-id: 49856068945
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027799441
+          merge-multiple: true
+          path: fi_draft_role
+          run-id: 49859236730
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Reproduce original historical pick choices
+        run: python tests/test_draft_desk_parity.py
