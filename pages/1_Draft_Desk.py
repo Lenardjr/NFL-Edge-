@@ -100,6 +100,10 @@ for col,p,r in [(col1,pa,ra),(col2,pb,rb)]:
     scenario=desk.two_pick_scenario(log,int(p.player_id),field)
     if scenario:
         col.caption(f"Mean-ADP mock: next pick {scenario['next_pick']} · {scenario['next_name']} ({scenario['next_position']})")
+        other_id=bid if int(p.player_id)==aid else aid
+        other_name=board.iloc[desk.index[other_id]]["name"]
+        status="still legally available" if other_id in scenario["available"] else "not legally available"
+        col.caption(f"{other_name} is {status} at that next pick in this mock scenario.")
         col.metric("Projected lineup utility after next pick",f"{scenario['expected_lineup']:.1f}")
     if col.button(f"Draft {p['name']}",key=f"draft_{p.player_id}",type="secondary"):
         st.session_state.draft_log=desk.add(log,int(p.player_id));st.rerun()
