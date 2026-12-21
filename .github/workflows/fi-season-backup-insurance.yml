@@ -1,0 +1,96 @@
+name: FI roster-specific backup insurance
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_season_backup_insurance.py'
+      - '.github/workflows/fi-season-backup-insurance.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: fi-season-backup-insurance
+  cancel-in-progress: false
+jobs:
+  simulated:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17003184561
+          merge-multiple: true
+          path: fi_draft_research
+          run-id: 49807230055
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027615967
+          merge-multiple: true
+          path: fi_draft_expanded
+          run-id: 49856068945
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17246398173
+          merge-multiple: true
+          path: fi_season_replay
+          run-id: 50342360996
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17247299929
+          merge-multiple: true
+          path: fi_season_availability
+          run-id: 50343655444
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027799441
+          merge-multiple: true
+          path: fi_draft_role
+          run-id: 49859236730
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17248043819
+          merge-multiple: true
+          path: fi_season_continuity_v2
+          run-id: 50346430938
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17440441414
+          merge-multiple: true
+          path: fi_season_league_value
+          run-id: 50807139515
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Evaluate roster-specific backup insurance
+        run: python research/fi_season_backup_insurance.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-season-backup-insurance
+          path: fi_season_backup_insurance/
+          retention-days: 90
+          if-no-files-found: warn
+      - name: Archive aggregate simulation evidence
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/fantasy-intelligence-v2
+          path="data/fi_draft_research/season-backup-insurance-run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          test ! -e "$path"
+          cp fi_season_backup_insurance/summary.json "$path"
+          git config user.name "FI research archive"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$path"
+          test "$(git diff --cached --name-only)" = "$path"
+          git commit -m "Archive backup insurance research ${GITHUB_RUN_ID}"
+          git push origin HEAD:refs/heads/fantasy-intelligence-v2
