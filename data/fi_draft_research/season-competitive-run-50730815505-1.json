@@ -1,0 +1,4333 @@
+{
+  "experiment": "FI-SEASON-008",
+  "status": "EXPLORATORY_COMPETITIVE_WAIVER",
+  "source_frontier_run": 50426271973,
+  "score_sha": "3abe4148e635196200d78930a4aa8e6b5600f4394addb9898ace65d3b54ee664",
+  "tests_passed": true,
+  "draft_checks": 80,
+  "roster_weeks": 4000,
+  "paired_contrasts": 14400,
+  "claim_rows": 41600,
+  "new_outcome_evidence": 246,
+  "skipped_cutoffs": [],
+  "comparisons": [
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "arm": "cost_watch_only",
+      "reference": "opportunity",
+      "scope": "all",
+      "attempts": 480,
+      "resolved": 437,
+      "mean": -0.13533180778032033,
+      "changed": 95,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -0.2786538461538461,
+        "2022": -0.44557692307692304,
+        "2023": 0.050270270270270194,
+        "2024": 0.08983050847457633
+      },
+      "higher": 42,
+      "lower": 52,
+      "complete_rooms": 31,
+      "complete_mean_sum": 1.650967741935484
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "arm": "cost_watch_only",
+      "reference": "opportunity",
+      "scope": "transactions",
+      "attempts": 384,
+      "resolved": 362,
+      "mean": -0.4197237569060773,
+      "changed": 75,
+      "positive_years": 1,
+      "by_year": {
+        "2021": -0.3088636363636363,
+        "2022": -0.5561363636363637,
+        "2023": -0.8371739130434783,
+        "2024": 0.012765957446808541
+      },
+      "higher": 30,
+      "lower": 44,
+      "complete_rooms": 34,
+      "complete_mean_sum": -0.003529411764705781
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "arm": "cost_watch_only",
+      "reference": "opportunity",
+      "scope": "followthrough",
+      "attempts": 96,
+      "resolved": 75,
+      "mean": 1.2373333333333334,
+      "changed": 20,
+      "positive_years": 3,
+      "by_year": {
+        "2021": -0.1125,
+        "2022": 0.16249999999999998,
+        "2023": 4.347368421052631,
+        "2024": 0.3916666666666669
+      },
+      "higher": 12,
+      "lower": 8,
+      "complete_rooms": 35,
+      "complete_mean_sum": 2.6399999999999997
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "arm": "opportunity",
+      "reference": "baseline",
+      "scope": "all",
+      "attempts": 480,
+      "resolved": 351,
+      "mean": 0.00205128205128221,
+      "changed": 263,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -0.27890109890109877,
+        "2022": -1.3409876543209878,
+        "2023": 0.261904761904762,
+        "2024": 1.1865263157894739
+      },
+      "higher": 132,
+      "lower": 130,
+      "complete_rooms": 8,
+      "complete_mean_sum": 3.0525000000000033
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "arm": "opportunity",
+      "reference": "baseline",
+      "scope": "transactions",
+      "attempts": 384,
+      "resolved": 309,
+      "mean": 0.035469255663430586,
+      "changed": 223,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 0.173421052631579,
+        "2022": -1.1008571428571428,
+        "2023": -0.0659999999999998,
+        "2024": 0.9653012048192772
+      },
+      "higher": 113,
+      "lower": 109,
+      "complete_rooms": 14,
+      "complete_mean_sum": 3.2600000000000025
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "arm": "opportunity",
+      "reference": "baseline",
+      "scope": "followthrough",
+      "attempts": 96,
+      "resolved": 42,
+      "mean": -0.24380952380952403,
+      "changed": 40,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -2.570666666666666,
+        "2022": -2.8690909090909105,
+        "2023": 6.819999999999997,
+        "2024": 2.716666666666668
+      },
+      "higher": 19,
+      "lower": 21,
+      "complete_rooms": 16,
+      "complete_mean_sum": -0.31000000000000005
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "arm": "watch_delayed",
+      "reference": "baseline",
+      "scope": "all",
+      "attempts": 480,
+      "resolved": 357,
+      "mean": -0.1747899159663865,
+      "changed": 267,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -0.9766292134831461,
+        "2022": -2.166746987951807,
+        "2023": 0.1298901098901101,
+        "2024": 2.048297872340426
+      },
+      "higher": 127,
+      "lower": 139,
+      "complete_rooms": 6,
+      "complete_mean_sum": 11.270000000000005
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "arm": "watch_delayed",
+      "reference": "baseline",
+      "scope": "transactions",
+      "attempts": 384,
+      "resolved": 311,
+      "mean": -0.4201929260450159,
+      "changed": 225,
+      "positive_years": 1,
+      "by_year": {
+        "2021": -0.7290666666666669,
+        "2022": -2.5154285714285707,
+        "2023": -0.4864285714285711,
+        "2024": 1.718780487804878
+      },
+      "higher": 107,
+      "lower": 117,
+      "complete_rooms": 13,
+      "complete_mean_sum": 4.610769230769235
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "arm": "watch_delayed",
+      "reference": "baseline",
+      "scope": "followthrough",
+      "attempts": 96,
+      "resolved": 46,
+      "mean": 1.4843478260869565,
+      "changed": 42,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -2.3028571428571416,
+        "2022": -0.2892307692307703,
+        "2023": 7.525714285714285,
+        "2024": 4.300000000000002
+      },
+      "higher": 20,
+      "lower": 22,
+      "complete_rooms": 17,
+      "complete_mean_sum": 5.014117647058824
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "arm": "watch_delayed",
+      "reference": "cost_watch_only",
+      "scope": "all",
+      "attempts": 480,
+      "resolved": 475,
+      "mean": 0.15410526315789472,
+      "changed": 32,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 0.0,
+        "2022": -0.5260869565217391,
+        "2023": 0.03916666666666666,
+        "2024": 1.075
+      },
+      "higher": 17,
+      "lower": 15,
+      "complete_rooms": 46,
+      "complete_mean_sum": 2.882608695652174
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "arm": "watch_delayed",
+      "reference": "cost_watch_only",
+      "scope": "transactions",
+      "attempts": 384,
+      "resolved": 382,
+      "mean": 0.035602094240837684,
+      "changed": 24,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 0.0,
+        "2022": -0.6436170212765957,
+        "2023": 0.031249999999999983,
+        "2024": 0.740625
+      },
+      "higher": 11,
+      "lower": 13,
+      "complete_rooms": 46,
+      "complete_mean_sum": 1.5869565217391304
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "arm": "watch_delayed",
+      "reference": "cost_watch_only",
+      "scope": "followthrough",
+      "attempts": 96,
+      "resolved": 93,
+      "mean": 0.6408602150537633,
+      "changed": 8,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.07083333333333337,
+        "2024": 2.4125
+      },
+      "higher": 6,
+      "lower": 2,
+      "complete_rooms": 46,
+      "complete_mean_sum": 1.2956521739130438
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "arm": "watch_now",
+      "reference": "baseline",
+      "scope": "all",
+      "attempts": 480,
+      "resolved": 348,
+      "mean": -0.23298850574712635,
+      "changed": 267,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 1.0242857142857142,
+        "2022": -1.9903797468354427,
+        "2023": -1.1595604395604397,
+        "2024": 1.0174468085106385
+      },
+      "higher": 130,
+      "lower": 136,
+      "complete_rooms": 6,
+      "complete_mean_sum": 5.470000000000003
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "arm": "watch_now",
+      "reference": "baseline",
+      "scope": "transactions",
+      "attempts": 384,
+      "resolved": 306,
+      "mean": -0.5608496732026143,
+      "changed": 228,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 0.5113888888888888,
+        "2022": -1.9452941176470584,
+        "2023": -1.695238095238095,
+        "2024": 0.8078048780487804
+      },
+      "higher": 112,
+      "lower": 115,
+      "complete_rooms": 13,
+      "complete_mean_sum": -0.5199999999999982
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "arm": "watch_now",
+      "reference": "baseline",
+      "scope": "followthrough",
+      "attempts": 96,
+      "resolved": 42,
+      "mean": 2.1557142857142852,
+      "changed": 39,
+      "positive_years": 3,
+      "by_year": {
+        "2021": 4.101666666666667,
+        "2022": -2.2690909090909104,
+        "2023": 5.268571428571426,
+        "2024": 2.450000000000001
+      },
+      "higher": 18,
+      "lower": 21,
+      "complete_rooms": 15,
+      "complete_mean_sum": 5.589333333333333
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "arm": "watch_now",
+      "reference": "cost_watch_only",
+      "scope": "all",
+      "attempts": 480,
+      "resolved": 463,
+      "mean": 0.24600431965442762,
+      "changed": 22,
+      "positive_years": 3,
+      "by_year": {
+        "2021": 0.9377358490566037,
+        "2022": 0.10916666666666666,
+        "2023": 0.011965811965811955,
+        "2024": 0.0
+      },
+      "higher": 15,
+      "lower": 7,
+      "complete_rooms": 42,
+      "complete_mean_sum": 1.5119047619047619
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "arm": "watch_now",
+      "reference": "cost_watch_only",
+      "scope": "transactions",
+      "attempts": 384,
+      "resolved": 374,
+      "mean": 0.1620320855614973,
+      "changed": 13,
+      "positive_years": 1,
+      "by_year": {
+        "2021": 0.9295454545454546,
+        "2022": 0.0,
+        "2023": -0.225531914893617,
+        "2024": 0.0
+      },
+      "higher": 9,
+      "lower": 4,
+      "complete_rooms": 42,
+      "complete_mean_sum": -0.02619047619047614
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "arm": "watch_now",
+      "reference": "cost_watch_only",
+      "scope": "followthrough",
+      "attempts": 96,
+      "resolved": 89,
+      "mean": 0.598876404494382,
+      "changed": 9,
+      "positive_years": 3,
+      "by_year": {
+        "2021": 0.9777777777777774,
+        "2022": 0.5458333333333333,
+        "2023": 0.9826086956521738,
+        "2024": 0.0
+      },
+      "higher": 6,
+      "lower": 3,
+      "complete_rooms": 43,
+      "complete_mean_sum": 1.5627906976744184
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "arm": "cost_watch_only",
+      "reference": "opportunity",
+      "scope": "all",
+      "attempts": 320,
+      "resolved": 310,
+      "mean": -0.1763225806451613,
+      "changed": 48,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 0.7236842105263158,
+        "2022": 0.12597402597402602,
+        "2023": -0.31153846153846154,
+        "2024": -1.2032911392405063
+      },
+      "higher": 25,
+      "lower": 23,
+      "complete_rooms": 25,
+      "complete_mean_sum": -4.9304
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "arm": "cost_watch_only",
+      "reference": "opportunity",
+      "scope": "transactions",
+      "attempts": 256,
+      "resolved": 251,
+      "mean": 0.05529880478087653,
+      "changed": 36,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 0.7403225806451614,
+        "2022": 0.159016393442623,
+        "2023": -0.3796875,
+        "2024": -0.2721874999999999
+      },
+      "higher": 20,
+      "lower": 16,
+      "complete_rooms": 28,
+      "complete_mean_sum": -1.5185714285714285
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "arm": "cost_watch_only",
+      "reference": "opportunity",
+      "scope": "followthrough",
+      "attempts": 64,
+      "resolved": 59,
+      "mean": -1.161694915254237,
+      "changed": 12,
+      "positive_years": 1,
+      "by_year": {
+        "2021": 0.6500000000000001,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": -5.176
+      },
+      "higher": 5,
+      "lower": 7,
+      "complete_rooms": 28,
+      "complete_mean_sum": -1.8871428571428572
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "arm": "opportunity",
+      "reference": "baseline",
+      "scope": "all",
+      "attempts": 320,
+      "resolved": 265,
+      "mean": 0.7353962264150943,
+      "changed": 185,
+      "positive_years": 3,
+      "by_year": {
+        "2021": -3.0015384615384613,
+        "2022": 2.8964179104477608,
+        "2023": 0.0037142857142859905,
+        "2024": 3.105714285714286
+      },
+      "higher": 100,
+      "lower": 85,
+      "complete_rooms": 7,
+      "complete_mean_sum": 27.648571428571422
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "arm": "opportunity",
+      "reference": "baseline",
+      "scope": "transactions",
+      "attempts": 256,
+      "resolved": 225,
+      "mean": 0.3547555555555554,
+      "changed": 149,
+      "positive_years": 3,
+      "by_year": {
+        "2021": -3.1649122807017545,
+        "2022": 2.647777777777777,
+        "2023": 0.3129032258064519,
+        "2024": 1.8815384615384612
+      },
+      "higher": 78,
+      "lower": 71,
+      "complete_rooms": 13,
+      "complete_mean_sum": 12.727692307692307
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "arm": "opportunity",
+      "reference": "baseline",
+      "scope": "followthrough",
+      "attempts": 64,
+      "resolved": 40,
+      "mean": 2.8765,
+      "changed": 36,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -1.837500000000001,
+        "2022": 3.9292307692307693,
+        "2023": -2.3925,
+        "2024": 8.892727272727273
+      },
+      "higher": 22,
+      "lower": 14,
+      "complete_rooms": 15,
+      "complete_mean_sum": 7.457333333333334
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "arm": "watch_delayed",
+      "reference": "baseline",
+      "scope": "all",
+      "attempts": 320,
+      "resolved": 259,
+      "mean": 0.38378378378378386,
+      "changed": 180,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -2.2596774193548392,
+        "2022": 2.70089552238806,
+        "2023": -0.40647058823529386,
+        "2024": 1.3900000000000001
+      },
+      "higher": 96,
+      "lower": 84,
+      "complete_rooms": 6,
+      "complete_mean_sum": 21.039999999999996
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "arm": "watch_delayed",
+      "reference": "baseline",
+      "scope": "transactions",
+      "attempts": 256,
+      "resolved": 223,
+      "mean": 0.20080717488789238,
+      "changed": 147,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -2.7309090909090905,
+        "2022": 2.4051851851851853,
+        "2023": -0.07903225806451587,
+        "2024": 1.3461538461538463
+      },
+      "higher": 78,
+      "lower": 69,
+      "complete_rooms": 13,
+      "complete_mean_sum": 9.196923076923078
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "arm": "watch_delayed",
+      "reference": "baseline",
+      "scope": "followthrough",
+      "attempts": 64,
+      "resolved": 36,
+      "mean": 1.5172222222222225,
+      "changed": 33,
+      "positive_years": 3,
+      "by_year": {
+        "2021": 1.4428571428571413,
+        "2022": 3.92923076923077,
+        "2023": -3.7899999999999996,
+        "2024": 1.6180000000000008
+      },
+      "higher": 18,
+      "lower": 15,
+      "complete_rooms": 13,
+      "complete_mean_sum": 3.7323076923076948
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "arm": "watch_delayed",
+      "reference": "cost_watch_only",
+      "scope": "all",
+      "attempts": 320,
+      "resolved": 319,
+      "mean": -0.005956112852664595,
+      "changed": 6,
+      "positive_years": 0,
+      "by_year": {
+        "2021": -0.024050632911392388,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "higher": 2,
+      "lower": 4,
+      "complete_rooms": 31,
+      "complete_mean_sum": 0.0
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "arm": "watch_delayed",
+      "reference": "cost_watch_only",
+      "scope": "transactions",
+      "attempts": 256,
+      "resolved": 256,
+      "mean": -0.08125000000000002,
+      "changed": 5,
+      "positive_years": 0,
+      "by_year": {
+        "2021": -0.32499999999999996,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "higher": 1,
+      "lower": 4,
+      "complete_rooms": 32,
+      "complete_mean_sum": -0.6499999999999999
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "arm": "watch_delayed",
+      "reference": "cost_watch_only",
+      "scope": "followthrough",
+      "attempts": 64,
+      "resolved": 63,
+      "mean": 0.3,
+      "changed": 1,
+      "positive_years": 1,
+      "by_year": {
+        "2021": 1.26,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "higher": 1,
+      "lower": 0,
+      "complete_rooms": 31,
+      "complete_mean_sum": 0.0
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "arm": "watch_now",
+      "reference": "baseline",
+      "scope": "all",
+      "attempts": 320,
+      "resolved": 259,
+      "mean": 0.24169884169884157,
+      "changed": 186,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -3.0460317460317463,
+        "2022": 2.969090909090909,
+        "2023": -0.40647058823529386,
+        "2024": 1.3900000000000001
+      },
+      "higher": 98,
+      "lower": 88,
+      "complete_rooms": 6,
+      "complete_mean_sum": 8.806666666666665
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "arm": "watch_now",
+      "reference": "baseline",
+      "scope": "transactions",
+      "attempts": 256,
+      "resolved": 222,
+      "mean": 0.308918918918919,
+      "changed": 151,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -2.4836363636363634,
+        "2022": 2.643018867924528,
+        "2023": -0.07903225806451587,
+        "2024": 1.3461538461538463
+      },
+      "higher": 80,
+      "lower": 71,
+      "complete_rooms": 12,
+      "complete_mean_sum": 11.638333333333334
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "arm": "watch_now",
+      "reference": "baseline",
+      "scope": "followthrough",
+      "attempts": 64,
+      "resolved": 37,
+      "mean": -0.16162162162162136,
+      "changed": 35,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -6.9125000000000005,
+        "2022": 4.298461538461539,
+        "2023": -3.7899999999999996,
+        "2024": 1.6180000000000008
+      },
+      "higher": 18,
+      "lower": 17,
+      "complete_rooms": 14,
+      "complete_mean_sum": -3.6842857142857133
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "arm": "watch_now",
+      "reference": "cost_watch_only",
+      "scope": "all",
+      "attempts": 320,
+      "resolved": 319,
+      "mean": 0.024451410658307218,
+      "changed": 7,
+      "positive_years": 1,
+      "by_year": {
+        "2021": -0.09,
+        "2022": 0.189873417721519,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "higher": 3,
+      "lower": 4,
+      "complete_rooms": 31,
+      "complete_mean_sum": -0.23225806451612901
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "arm": "watch_now",
+      "reference": "cost_watch_only",
+      "scope": "transactions",
+      "attempts": 256,
+      "resolved": 255,
+      "mean": 0.011764705882352948,
+      "changed": 5,
+      "positive_years": 1,
+      "by_year": {
+        "2021": -0.11249999999999999,
+        "2022": 0.16190476190476188,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "higher": 2,
+      "lower": 3,
+      "complete_rooms": 31,
+      "complete_mean_sum": -0.23225806451612901
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "arm": "watch_now",
+      "reference": "cost_watch_only",
+      "scope": "followthrough",
+      "attempts": 64,
+      "resolved": 64,
+      "mean": 0.07500000000000004,
+      "changed": 2,
+      "positive_years": 1,
+      "by_year": {
+        "2021": 0.0,
+        "2022": 0.30000000000000016,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "higher": 1,
+      "lower": 1,
+      "complete_rooms": 32,
+      "complete_mean_sum": 0.15000000000000008
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "arm": "cost_watch_only",
+      "reference": "opportunity",
+      "scope": "all",
+      "attempts": 480,
+      "resolved": 461,
+      "mean": -0.27145336225596534,
+      "changed": 119,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -1.110344827586207,
+        "2022": -0.8289285714285715,
+        "2023": 0.5752631578947368,
+        "2024": 0.2598319327731093
+      },
+      "higher": 52,
+      "lower": 64,
+      "complete_rooms": 37,
+      "complete_mean_sum": -2.473513513513513
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "arm": "cost_watch_only",
+      "reference": "opportunity",
+      "scope": "transactions",
+      "attempts": 384,
+      "resolved": 375,
+      "mean": -0.5761066666666668,
+      "changed": 88,
+      "positive_years": 1,
+      "by_year": {
+        "2021": -1.0715789473684212,
+        "2022": -0.8906521739130434,
+        "2023": -0.578709677419355,
+        "2024": 0.2265263157894737
+      },
+      "higher": 36,
+      "lower": 51,
+      "complete_rooms": 40,
+      "complete_mean_sum": -3.5955
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "arm": "cost_watch_only",
+      "reference": "opportunity",
+      "scope": "followthrough",
+      "attempts": 96,
+      "resolved": 86,
+      "mean": 1.0569767441860465,
+      "changed": 31,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -1.2857142857142851,
+        "2022": -0.5449999999999999,
+        "2023": 5.685714285714286,
+        "2024": 0.3916666666666669
+      },
+      "higher": 16,
+      "lower": 13,
+      "complete_rooms": 41,
+      "complete_mean_sum": 1.1243902439024391
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "arm": "opportunity",
+      "reference": "baseline",
+      "scope": "all",
+      "attempts": 480,
+      "resolved": 443,
+      "mean": 0.4636568848758465,
+      "changed": 355,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -0.3708474576271187,
+        "2022": -0.3401941747572814,
+        "2023": 0.03428571428571416,
+        "2024": 2.3982905982905987
+      },
+      "higher": 182,
+      "lower": 172,
+      "complete_rooms": 27,
+      "complete_mean_sum": 7.7177777777777825
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "arm": "opportunity",
+      "reference": "baseline",
+      "scope": "transactions",
+      "attempts": 384,
+      "resolved": 363,
+      "mean": 0.3683195592286503,
+      "changed": 277,
+      "positive_years": 3,
+      "by_year": {
+        "2021": 0.640208333333333,
+        "2022": -1.0219277108433733,
+        "2023": 0.5582417582417584,
+        "2024": 1.1425806451612903
+      },
+      "higher": 141,
+      "lower": 135,
+      "complete_rooms": 38,
+      "complete_mean_sum": 3.693157894736843
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "arm": "opportunity",
+      "reference": "baseline",
+      "scope": "followthrough",
+      "attempts": 96,
+      "resolved": 80,
+      "mean": 0.8962499999999999,
+      "changed": 78,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -4.782727272727272,
+        "2022": 2.489,
+        "2023": -3.371428571428573,
+        "2024": 7.264166666666667
+      },
+      "higher": 41,
+      "lower": 37,
+      "complete_rooms": 34,
+      "complete_mean_sum": 5.312352941176471
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "arm": "watch_delayed",
+      "reference": "baseline",
+      "scope": "all",
+      "attempts": 480,
+      "resolved": 447,
+      "mean": 0.28563758389261745,
+      "changed": 357,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -1.1641379310344826,
+        "2022": -2.6370588235294115,
+        "2023": 0.8421621621621621,
+        "2024": 3.7137288135593223
+      },
+      "higher": 176,
+      "lower": 180,
+      "complete_rooms": 31,
+      "complete_mean_sum": 9.974838709677421
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "arm": "watch_delayed",
+      "reference": "baseline",
+      "scope": "transactions",
+      "attempts": 384,
+      "resolved": 367,
+      "mean": -0.2797275204359672,
+      "changed": 281,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -0.44778947368421074,
+        "2022": -3.265238095238095,
+        "2023": 0.18702127659574497,
+        "2024": 2.091276595744681
+      },
+      "higher": 135,
+      "lower": 145,
+      "complete_rooms": 41,
+      "complete_mean_sum": 0.7907317073170722
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "arm": "watch_delayed",
+      "reference": "baseline",
+      "scope": "followthrough",
+      "attempts": 96,
+      "resolved": 80,
+      "mean": 2.8792499999999994,
+      "changed": 76,
+      "positive_years": 3,
+      "by_year": {
+        "2021": -4.404761904761904,
+        "2022": 0.2944444444444441,
+        "2023": 4.464705882352939,
+        "2024": 10.068333333333333
+      },
+      "higher": 41,
+      "lower": 35,
+      "complete_rooms": 34,
+      "complete_mean_sum": 8.023529411764704
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "arm": "watch_delayed",
+      "reference": "cost_watch_only",
+      "scope": "all",
+      "attempts": 480,
+      "resolved": 476,
+      "mean": 0.153781512605042,
+      "changed": 33,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 0.0,
+        "2022": -0.521551724137931,
+        "2023": 0.03916666666666666,
+        "2024": 1.075
+      },
+      "higher": 17,
+      "lower": 15,
+      "complete_rooms": 46,
+      "complete_mean_sum": 2.882608695652174
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "arm": "watch_delayed",
+      "reference": "cost_watch_only",
+      "scope": "transactions",
+      "attempts": 384,
+      "resolved": 382,
+      "mean": 0.035602094240837684,
+      "changed": 24,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 0.0,
+        "2022": -0.6436170212765957,
+        "2023": 0.031249999999999983,
+        "2024": 0.740625
+      },
+      "higher": 11,
+      "lower": 13,
+      "complete_rooms": 46,
+      "complete_mean_sum": 1.5869565217391304
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "arm": "watch_delayed",
+      "reference": "cost_watch_only",
+      "scope": "followthrough",
+      "attempts": 96,
+      "resolved": 94,
+      "mean": 0.6340425531914893,
+      "changed": 9,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.07083333333333337,
+        "2024": 2.4125
+      },
+      "higher": 6,
+      "lower": 2,
+      "complete_rooms": 47,
+      "complete_mean_sum": 1.268085106382979
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "arm": "watch_now",
+      "reference": "baseline",
+      "scope": "all",
+      "attempts": 480,
+      "resolved": 443,
+      "mean": 0.08776523702031576,
+      "changed": 362,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -0.7365517241379312,
+        "2022": -2.1834693877551015,
+        "2023": 0.2619819819819817,
+        "2024": 2.6205084745762712
+      },
+      "higher": 181,
+      "lower": 180,
+      "complete_rooms": 29,
+      "complete_mean_sum": 9.073793103448276
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "arm": "watch_now",
+      "reference": "baseline",
+      "scope": "transactions",
+      "attempts": 384,
+      "resolved": 365,
+      "mean": -0.18920547945205504,
+      "changed": 287,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 0.3395789473684208,
+        "2022": -2.4156097560975605,
+        "2023": -0.30553191489361703,
+        "2024": 1.3348936170212766
+      },
+      "higher": 143,
+      "lower": 143,
+      "complete_rooms": 39,
+      "complete_mean_sum": 1.2599999999999996
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "arm": "watch_now",
+      "reference": "baseline",
+      "scope": "followthrough",
+      "attempts": 96,
+      "resolved": 78,
+      "mean": 1.3838461538461526,
+      "changed": 75,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -5.604761904761905,
+        "2022": -0.9937500000000001,
+        "2023": 3.399999999999998,
+        "2024": 7.655833333333334
+      },
+      "higher": 38,
+      "lower": 37,
+      "complete_rooms": 33,
+      "complete_mean_sum": 5.106060606060606
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "arm": "watch_now",
+      "reference": "cost_watch_only",
+      "scope": "all",
+      "attempts": 480,
+      "resolved": 480,
+      "mean": 0.04520833333333336,
+      "changed": 39,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 0.4133333333333333,
+        "2022": 0.10916666666666666,
+        "2023": -0.3416666666666667,
+        "2024": 0.0
+      },
+      "higher": 21,
+      "lower": 18,
+      "complete_rooms": 48,
+      "complete_mean_sum": 0.4520833333333331
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "arm": "watch_now",
+      "reference": "cost_watch_only",
+      "scope": "transactions",
+      "attempts": 384,
+      "resolved": 384,
+      "mean": 0.08203125000000001,
+      "changed": 23,
+      "positive_years": 1,
+      "by_year": {
+        "2021": 0.7791666666666668,
+        "2022": 0.0,
+        "2023": -0.45104166666666673,
+        "2024": 0.0
+      },
+      "higher": 12,
+      "lower": 11,
+      "complete_rooms": 48,
+      "complete_mean_sum": 0.6562499999999999
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "arm": "watch_now",
+      "reference": "cost_watch_only",
+      "scope": "followthrough",
+      "attempts": 96,
+      "resolved": 96,
+      "mean": -0.10208333333333346,
+      "changed": 16,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -1.0500000000000005,
+        "2022": 0.5458333333333333,
+        "2023": 0.09583333333333337,
+        "2024": 0.0
+      },
+      "higher": 9,
+      "lower": 7,
+      "complete_rooms": 48,
+      "complete_mean_sum": -0.2041666666666669
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "arm": "cost_watch_only",
+      "reference": "opportunity",
+      "scope": "all",
+      "attempts": 320,
+      "resolved": 318,
+      "mean": -0.34012578616352196,
+      "changed": 56,
+      "positive_years": 1,
+      "by_year": {
+        "2021": 0.8253164556962026,
+        "2022": -0.32625,
+        "2023": -0.5177215189873419,
+        "2024": -1.3295
+      },
+      "higher": 27,
+      "lower": 29,
+      "complete_rooms": 30,
+      "complete_mean_sum": -1.8453333333333328
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "arm": "cost_watch_only",
+      "reference": "opportunity",
+      "scope": "transactions",
+      "attempts": 256,
+      "resolved": 256,
+      "mean": 0.01125000000000001,
+      "changed": 41,
+      "positive_years": 1,
+      "by_year": {
+        "2021": 1.1046875,
+        "2022": -0.40781249999999997,
+        "2023": -0.3796875,
+        "2024": -0.2721874999999999
+      },
+      "higher": 22,
+      "lower": 19,
+      "complete_rooms": 32,
+      "complete_mean_sum": 0.09000000000000008
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "arm": "cost_watch_only",
+      "reference": "opportunity",
+      "scope": "followthrough",
+      "attempts": 64,
+      "resolved": 62,
+      "mean": -1.7909677419354837,
+      "changed": 15,
+      "positive_years": 0,
+      "by_year": {
+        "2021": -0.36666666666666653,
+        "2022": 0.0,
+        "2023": -1.1066666666666667,
+        "2024": -5.55875
+      },
+      "higher": 5,
+      "lower": 10,
+      "complete_rooms": 30,
+      "complete_mean_sum": -2.5180000000000002
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "arm": "opportunity",
+      "reference": "baseline",
+      "scope": "all",
+      "attempts": 320,
+      "resolved": 312,
+      "mean": 0.8283333333333331,
+      "changed": 232,
+      "positive_years": 3,
+      "by_year": {
+        "2021": -3.016708860759494,
+        "2022": 3.457662337662337,
+        "2023": 0.22078947368421079,
+        "2024": 2.6717500000000003
+      },
+      "higher": 123,
+      "lower": 105,
+      "complete_rooms": 25,
+      "complete_mean_sum": 8.446399999999997
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "arm": "opportunity",
+      "reference": "baseline",
+      "scope": "transactions",
+      "attempts": 256,
+      "resolved": 254,
+      "mean": 1.17259842519685,
+      "changed": 178,
+      "positive_years": 3,
+      "by_year": {
+        "2021": -1.8690625,
+        "2022": 3.7464516129032255,
+        "2023": 1.2915625000000004,
+        "2024": 1.6018749999999997
+      },
+      "higher": 93,
+      "lower": 81,
+      "complete_rooms": 30,
+      "complete_mean_sum": 7.614666666666666
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "arm": "opportunity",
+      "reference": "baseline",
+      "scope": "followthrough",
+      "attempts": 64,
+      "resolved": 58,
+      "mean": -0.6793103448275863,
+      "changed": 54,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -7.913333333333335,
+        "2022": 2.264,
+        "2023": -5.489999999999999,
+        "2024": 6.951250000000001
+      },
+      "higher": 30,
+      "lower": 24,
+      "complete_rooms": 26,
+      "complete_mean_sum": 1.3707692307692303
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "arm": "watch_delayed",
+      "reference": "baseline",
+      "scope": "all",
+      "attempts": 320,
+      "resolved": 311,
+      "mean": 0.4709967845659165,
+      "changed": 232,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -2.215443037974684,
+        "2022": 3.118701298701299,
+        "2023": -0.3469333333333332,
+        "2024": 1.3422500000000002
+      },
+      "higher": 120,
+      "lower": 110,
+      "complete_rooms": 24,
+      "complete_mean_sum": 5.041666666666666
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "arm": "watch_delayed",
+      "reference": "baseline",
+      "scope": "transactions",
+      "attempts": 256,
+      "resolved": 254,
+      "mean": 1.102047244094488,
+      "changed": 178,
+      "positive_years": 3,
+      "by_year": {
+        "2021": -1.089375,
+        "2022": 3.325483870967742,
+        "2023": 0.9118750000000002,
+        "2024": 1.3296875
+      },
+      "higher": 94,
+      "lower": 82,
+      "complete_rooms": 30,
+      "complete_mean_sum": 7.017333333333334
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "arm": "watch_delayed",
+      "reference": "baseline",
+      "scope": "followthrough",
+      "attempts": 64,
+      "resolved": 57,
+      "mean": -2.3410526315789473,
+      "changed": 54,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -7.020000000000001,
+        "2022": 2.2640000000000007,
+        "2023": -7.670909090909091,
+        "2024": 1.3925000000000005
+      },
+      "higher": 26,
+      "lower": 28,
+      "complete_rooms": 25,
+      "complete_mean_sum": -1.7399999999999998
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "arm": "watch_delayed",
+      "reference": "cost_watch_only",
+      "scope": "all",
+      "attempts": 320,
+      "resolved": 319,
+      "mean": -0.005956112852664595,
+      "changed": 6,
+      "positive_years": 0,
+      "by_year": {
+        "2021": -0.024050632911392388,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "higher": 2,
+      "lower": 4,
+      "complete_rooms": 31,
+      "complete_mean_sum": 0.0
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "arm": "watch_delayed",
+      "reference": "cost_watch_only",
+      "scope": "transactions",
+      "attempts": 256,
+      "resolved": 256,
+      "mean": -0.08125000000000002,
+      "changed": 5,
+      "positive_years": 0,
+      "by_year": {
+        "2021": -0.32499999999999996,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "higher": 1,
+      "lower": 4,
+      "complete_rooms": 32,
+      "complete_mean_sum": -0.6499999999999999
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "arm": "watch_delayed",
+      "reference": "cost_watch_only",
+      "scope": "followthrough",
+      "attempts": 64,
+      "resolved": 63,
+      "mean": 0.3,
+      "changed": 1,
+      "positive_years": 1,
+      "by_year": {
+        "2021": 1.26,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "higher": 1,
+      "lower": 0,
+      "complete_rooms": 31,
+      "complete_mean_sum": 0.0
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "arm": "watch_now",
+      "reference": "baseline",
+      "scope": "all",
+      "attempts": 320,
+      "resolved": 312,
+      "mean": 0.3220512820512821,
+      "changed": 239,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -2.8352500000000003,
+        "2022": 3.194025974025974,
+        "2023": -0.3469333333333332,
+        "2024": 1.3422500000000002
+      },
+      "higher": 122,
+      "lower": 115,
+      "complete_rooms": 25,
+      "complete_mean_sum": 1.9360000000000008
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "arm": "watch_now",
+      "reference": "baseline",
+      "scope": "transactions",
+      "attempts": 256,
+      "resolved": 254,
+      "mean": 1.159527559055118,
+      "changed": 183,
+      "positive_years": 3,
+      "by_year": {
+        "2021": -0.8768750000000001,
+        "2022": 3.341612903225806,
+        "2023": 0.9118750000000002,
+        "2024": 1.3296875
+      },
+      "higher": 96,
+      "lower": 85,
+      "complete_rooms": 30,
+      "complete_mean_sum": 7.5040000000000004
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "arm": "watch_now",
+      "reference": "baseline",
+      "scope": "followthrough",
+      "attempts": 64,
+      "resolved": 58,
+      "mean": -3.3455172413793104,
+      "changed": 56,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -10.668750000000001,
+        "2022": 2.5840000000000005,
+        "2023": -7.670909090909091,
+        "2024": 1.3925000000000005
+      },
+      "higher": 26,
+      "lower": 30,
+      "complete_rooms": 26,
+      "complete_mean_sum": -5.523076923076923
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "arm": "watch_now",
+      "reference": "cost_watch_only",
+      "scope": "all",
+      "attempts": 320,
+      "resolved": 320,
+      "mean": -0.004374999999999995,
+      "changed": 8,
+      "positive_years": 1,
+      "by_year": {
+        "2021": -0.09,
+        "2022": 0.07250000000000004,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "higher": 3,
+      "lower": 5,
+      "complete_rooms": 32,
+      "complete_mean_sum": -0.0437499999999999
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "arm": "watch_now",
+      "reference": "cost_watch_only",
+      "scope": "transactions",
+      "attempts": 256,
+      "resolved": 256,
+      "mean": -0.024218750000000004,
+      "changed": 6,
+      "positive_years": 1,
+      "by_year": {
+        "2021": -0.11249999999999999,
+        "2022": 0.015625,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "higher": 2,
+      "lower": 4,
+      "complete_rooms": 32,
+      "complete_mean_sum": -0.19374999999999998
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "arm": "watch_now",
+      "reference": "cost_watch_only",
+      "scope": "followthrough",
+      "attempts": 64,
+      "resolved": 64,
+      "mean": 0.07500000000000004,
+      "changed": 2,
+      "positive_years": 1,
+      "by_year": {
+        "2021": 0.0,
+        "2022": 0.30000000000000016,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "higher": 1,
+      "lower": 1,
+      "complete_rooms": 32,
+      "complete_mean_sum": 0.15000000000000008
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "cost_watch_only",
+      "reference": "opportunity",
+      "scope": "all",
+      "attempts": 480,
+      "resolved": 437,
+      "mean": -0.13533180778032033,
+      "changed": 95,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -0.2786538461538461,
+        "2022": -0.44557692307692304,
+        "2023": 0.050270270270270194,
+        "2024": 0.08983050847457633
+      },
+      "higher": 42,
+      "lower": 52,
+      "complete_rooms": 31,
+      "complete_mean_sum": 1.650967741935484
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "cost_watch_only",
+      "reference": "opportunity",
+      "scope": "transactions",
+      "attempts": 384,
+      "resolved": 362,
+      "mean": -0.4197237569060773,
+      "changed": 75,
+      "positive_years": 1,
+      "by_year": {
+        "2021": -0.3088636363636363,
+        "2022": -0.5561363636363637,
+        "2023": -0.8371739130434783,
+        "2024": 0.012765957446808541
+      },
+      "higher": 30,
+      "lower": 44,
+      "complete_rooms": 34,
+      "complete_mean_sum": -0.003529411764705781
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "cost_watch_only",
+      "reference": "opportunity",
+      "scope": "followthrough",
+      "attempts": 96,
+      "resolved": 75,
+      "mean": 1.2373333333333334,
+      "changed": 20,
+      "positive_years": 3,
+      "by_year": {
+        "2021": -0.1125,
+        "2022": 0.16249999999999998,
+        "2023": 4.347368421052631,
+        "2024": 0.3916666666666669
+      },
+      "higher": 12,
+      "lower": 8,
+      "complete_rooms": 35,
+      "complete_mean_sum": 2.6399999999999997
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "opportunity",
+      "reference": "baseline",
+      "scope": "all",
+      "attempts": 480,
+      "resolved": 351,
+      "mean": 0.00205128205128221,
+      "changed": 263,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -0.27890109890109877,
+        "2022": -1.3409876543209878,
+        "2023": 0.261904761904762,
+        "2024": 1.1865263157894739
+      },
+      "higher": 132,
+      "lower": 130,
+      "complete_rooms": 8,
+      "complete_mean_sum": 3.0525000000000033
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "opportunity",
+      "reference": "baseline",
+      "scope": "transactions",
+      "attempts": 384,
+      "resolved": 309,
+      "mean": 0.035469255663430586,
+      "changed": 223,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 0.173421052631579,
+        "2022": -1.1008571428571428,
+        "2023": -0.0659999999999998,
+        "2024": 0.9653012048192772
+      },
+      "higher": 113,
+      "lower": 109,
+      "complete_rooms": 14,
+      "complete_mean_sum": 3.2600000000000025
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "opportunity",
+      "reference": "baseline",
+      "scope": "followthrough",
+      "attempts": 96,
+      "resolved": 42,
+      "mean": -0.24380952380952403,
+      "changed": 40,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -2.570666666666666,
+        "2022": -2.8690909090909105,
+        "2023": 6.819999999999997,
+        "2024": 2.716666666666668
+      },
+      "higher": 19,
+      "lower": 21,
+      "complete_rooms": 16,
+      "complete_mean_sum": -0.31000000000000005
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "watch_delayed",
+      "reference": "baseline",
+      "scope": "all",
+      "attempts": 480,
+      "resolved": 357,
+      "mean": -0.1747899159663865,
+      "changed": 267,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -0.9766292134831461,
+        "2022": -2.166746987951807,
+        "2023": 0.1298901098901101,
+        "2024": 2.048297872340426
+      },
+      "higher": 127,
+      "lower": 139,
+      "complete_rooms": 6,
+      "complete_mean_sum": 11.270000000000005
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "watch_delayed",
+      "reference": "baseline",
+      "scope": "transactions",
+      "attempts": 384,
+      "resolved": 311,
+      "mean": -0.4201929260450159,
+      "changed": 225,
+      "positive_years": 1,
+      "by_year": {
+        "2021": -0.7290666666666669,
+        "2022": -2.5154285714285707,
+        "2023": -0.4864285714285711,
+        "2024": 1.718780487804878
+      },
+      "higher": 107,
+      "lower": 117,
+      "complete_rooms": 13,
+      "complete_mean_sum": 4.610769230769235
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "watch_delayed",
+      "reference": "baseline",
+      "scope": "followthrough",
+      "attempts": 96,
+      "resolved": 46,
+      "mean": 1.4843478260869565,
+      "changed": 42,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -2.3028571428571416,
+        "2022": -0.2892307692307703,
+        "2023": 7.525714285714285,
+        "2024": 4.300000000000002
+      },
+      "higher": 20,
+      "lower": 22,
+      "complete_rooms": 17,
+      "complete_mean_sum": 5.014117647058824
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "watch_delayed",
+      "reference": "cost_watch_only",
+      "scope": "all",
+      "attempts": 480,
+      "resolved": 475,
+      "mean": 0.15410526315789472,
+      "changed": 32,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 0.0,
+        "2022": -0.5260869565217391,
+        "2023": 0.03916666666666666,
+        "2024": 1.075
+      },
+      "higher": 17,
+      "lower": 15,
+      "complete_rooms": 46,
+      "complete_mean_sum": 2.882608695652174
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "watch_delayed",
+      "reference": "cost_watch_only",
+      "scope": "transactions",
+      "attempts": 384,
+      "resolved": 382,
+      "mean": 0.035602094240837684,
+      "changed": 24,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 0.0,
+        "2022": -0.6436170212765957,
+        "2023": 0.031249999999999983,
+        "2024": 0.740625
+      },
+      "higher": 11,
+      "lower": 13,
+      "complete_rooms": 46,
+      "complete_mean_sum": 1.5869565217391304
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "watch_delayed",
+      "reference": "cost_watch_only",
+      "scope": "followthrough",
+      "attempts": 96,
+      "resolved": 93,
+      "mean": 0.6408602150537633,
+      "changed": 8,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.07083333333333337,
+        "2024": 2.4125
+      },
+      "higher": 6,
+      "lower": 2,
+      "complete_rooms": 46,
+      "complete_mean_sum": 1.2956521739130438
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "watch_now",
+      "reference": "baseline",
+      "scope": "all",
+      "attempts": 480,
+      "resolved": 348,
+      "mean": -0.23298850574712635,
+      "changed": 267,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 1.0242857142857142,
+        "2022": -1.9903797468354427,
+        "2023": -1.1595604395604397,
+        "2024": 1.0174468085106385
+      },
+      "higher": 130,
+      "lower": 136,
+      "complete_rooms": 6,
+      "complete_mean_sum": 5.470000000000003
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "watch_now",
+      "reference": "baseline",
+      "scope": "transactions",
+      "attempts": 384,
+      "resolved": 306,
+      "mean": -0.5608496732026143,
+      "changed": 228,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 0.5113888888888888,
+        "2022": -1.9452941176470584,
+        "2023": -1.695238095238095,
+        "2024": 0.8078048780487804
+      },
+      "higher": 112,
+      "lower": 115,
+      "complete_rooms": 13,
+      "complete_mean_sum": -0.5199999999999982
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "watch_now",
+      "reference": "baseline",
+      "scope": "followthrough",
+      "attempts": 96,
+      "resolved": 42,
+      "mean": 2.1557142857142852,
+      "changed": 39,
+      "positive_years": 3,
+      "by_year": {
+        "2021": 4.101666666666667,
+        "2022": -2.2690909090909104,
+        "2023": 5.268571428571426,
+        "2024": 2.450000000000001
+      },
+      "higher": 18,
+      "lower": 21,
+      "complete_rooms": 15,
+      "complete_mean_sum": 5.589333333333333
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "watch_now",
+      "reference": "cost_watch_only",
+      "scope": "all",
+      "attempts": 480,
+      "resolved": 463,
+      "mean": 0.24600431965442762,
+      "changed": 22,
+      "positive_years": 3,
+      "by_year": {
+        "2021": 0.9377358490566037,
+        "2022": 0.10916666666666666,
+        "2023": 0.011965811965811955,
+        "2024": 0.0
+      },
+      "higher": 15,
+      "lower": 7,
+      "complete_rooms": 42,
+      "complete_mean_sum": 1.5119047619047619
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "watch_now",
+      "reference": "cost_watch_only",
+      "scope": "transactions",
+      "attempts": 384,
+      "resolved": 374,
+      "mean": 0.1620320855614973,
+      "changed": 13,
+      "positive_years": 1,
+      "by_year": {
+        "2021": 0.9295454545454546,
+        "2022": 0.0,
+        "2023": -0.225531914893617,
+        "2024": 0.0
+      },
+      "higher": 9,
+      "lower": 4,
+      "complete_rooms": 42,
+      "complete_mean_sum": -0.02619047619047614
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "watch_now",
+      "reference": "cost_watch_only",
+      "scope": "followthrough",
+      "attempts": 96,
+      "resolved": 89,
+      "mean": 0.598876404494382,
+      "changed": 9,
+      "positive_years": 3,
+      "by_year": {
+        "2021": 0.9777777777777774,
+        "2022": 0.5458333333333333,
+        "2023": 0.9826086956521738,
+        "2024": 0.0
+      },
+      "higher": 6,
+      "lower": 3,
+      "complete_rooms": 43,
+      "complete_mean_sum": 1.5627906976744184
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "cost_watch_only",
+      "reference": "opportunity",
+      "scope": "all",
+      "attempts": 320,
+      "resolved": 310,
+      "mean": -0.1763225806451613,
+      "changed": 48,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 0.7236842105263158,
+        "2022": 0.12597402597402602,
+        "2023": -0.31153846153846154,
+        "2024": -1.2032911392405063
+      },
+      "higher": 25,
+      "lower": 23,
+      "complete_rooms": 25,
+      "complete_mean_sum": -4.9304
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "cost_watch_only",
+      "reference": "opportunity",
+      "scope": "transactions",
+      "attempts": 256,
+      "resolved": 251,
+      "mean": 0.05529880478087653,
+      "changed": 36,
+      "positive_years": 2,
+      "by_year": {
+        "2021": 0.7403225806451614,
+        "2022": 0.159016393442623,
+        "2023": -0.3796875,
+        "2024": -0.2721874999999999
+      },
+      "higher": 20,
+      "lower": 16,
+      "complete_rooms": 28,
+      "complete_mean_sum": -1.5185714285714285
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "cost_watch_only",
+      "reference": "opportunity",
+      "scope": "followthrough",
+      "attempts": 64,
+      "resolved": 59,
+      "mean": -1.161694915254237,
+      "changed": 12,
+      "positive_years": 1,
+      "by_year": {
+        "2021": 0.6500000000000001,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": -5.176
+      },
+      "higher": 5,
+      "lower": 7,
+      "complete_rooms": 28,
+      "complete_mean_sum": -1.8871428571428572
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "opportunity",
+      "reference": "baseline",
+      "scope": "all",
+      "attempts": 320,
+      "resolved": 265,
+      "mean": 0.7353962264150943,
+      "changed": 185,
+      "positive_years": 3,
+      "by_year": {
+        "2021": -3.0015384615384613,
+        "2022": 2.8964179104477608,
+        "2023": 0.0037142857142859905,
+        "2024": 3.105714285714286
+      },
+      "higher": 100,
+      "lower": 85,
+      "complete_rooms": 7,
+      "complete_mean_sum": 27.648571428571422
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "opportunity",
+      "reference": "baseline",
+      "scope": "transactions",
+      "attempts": 256,
+      "resolved": 225,
+      "mean": 0.3547555555555554,
+      "changed": 149,
+      "positive_years": 3,
+      "by_year": {
+        "2021": -3.1649122807017545,
+        "2022": 2.647777777777777,
+        "2023": 0.3129032258064519,
+        "2024": 1.8815384615384612
+      },
+      "higher": 78,
+      "lower": 71,
+      "complete_rooms": 13,
+      "complete_mean_sum": 12.727692307692307
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "opportunity",
+      "reference": "baseline",
+      "scope": "followthrough",
+      "attempts": 64,
+      "resolved": 40,
+      "mean": 2.8765,
+      "changed": 36,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -1.837500000000001,
+        "2022": 3.9292307692307693,
+        "2023": -2.3925,
+        "2024": 8.892727272727273
+      },
+      "higher": 22,
+      "lower": 14,
+      "complete_rooms": 15,
+      "complete_mean_sum": 7.457333333333334
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "watch_delayed",
+      "reference": "baseline",
+      "scope": "all",
+      "attempts": 320,
+      "resolved": 259,
+      "mean": 0.38378378378378386,
+      "changed": 180,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -2.2596774193548392,
+        "2022": 2.70089552238806,
+        "2023": -0.40647058823529386,
+        "2024": 1.3900000000000001
+      },
+      "higher": 96,
+      "lower": 84,
+      "complete_rooms": 6,
+      "complete_mean_sum": 21.039999999999996
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "watch_delayed",
+      "reference": "baseline",
+      "scope": "transactions",
+      "attempts": 256,
+      "resolved": 223,
+      "mean": 0.20080717488789238,
+      "changed": 147,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -2.7309090909090905,
+        "2022": 2.4051851851851853,
+        "2023": -0.07903225806451587,
+        "2024": 1.3461538461538463
+      },
+      "higher": 78,
+      "lower": 69,
+      "complete_rooms": 13,
+      "complete_mean_sum": 9.196923076923078
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "watch_delayed",
+      "reference": "baseline",
+      "scope": "followthrough",
+      "attempts": 64,
+      "resolved": 36,
+      "mean": 1.5172222222222225,
+      "changed": 33,
+      "positive_years": 3,
+      "by_year": {
+        "2021": 1.4428571428571413,
+        "2022": 3.92923076923077,
+        "2023": -3.7899999999999996,
+        "2024": 1.6180000000000008
+      },
+      "higher": 18,
+      "lower": 15,
+      "complete_rooms": 13,
+      "complete_mean_sum": 3.7323076923076948
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "watch_delayed",
+      "reference": "cost_watch_only",
+      "scope": "all",
+      "attempts": 320,
+      "resolved": 319,
+      "mean": -0.005956112852664595,
+      "changed": 6,
+      "positive_years": 0,
+      "by_year": {
+        "2021": -0.024050632911392388,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "higher": 2,
+      "lower": 4,
+      "complete_rooms": 31,
+      "complete_mean_sum": 0.0
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "watch_delayed",
+      "reference": "cost_watch_only",
+      "scope": "transactions",
+      "attempts": 256,
+      "resolved": 256,
+      "mean": -0.08125000000000002,
+      "changed": 5,
+      "positive_years": 0,
+      "by_year": {
+        "2021": -0.32499999999999996,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "higher": 1,
+      "lower": 4,
+      "complete_rooms": 32,
+      "complete_mean_sum": -0.6499999999999999
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "watch_delayed",
+      "reference": "cost_watch_only",
+      "scope": "followthrough",
+      "attempts": 64,
+      "resolved": 63,
+      "mean": 0.3,
+      "changed": 1,
+      "positive_years": 1,
+      "by_year": {
+        "2021": 1.26,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "higher": 1,
+      "lower": 0,
+      "complete_rooms": 31,
+      "complete_mean_sum": 0.0
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "watch_now",
+      "reference": "baseline",
+      "scope": "all",
+      "attempts": 320,
+      "resolved": 259,
+      "mean": 0.24169884169884157,
+      "changed": 186,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -3.0460317460317463,
+        "2022": 2.969090909090909,
+        "2023": -0.40647058823529386,
+        "2024": 1.3900000000000001
+      },
+      "higher": 98,
+      "lower": 88,
+      "complete_rooms": 6,
+      "complete_mean_sum": 8.806666666666665
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "watch_now",
+      "reference": "baseline",
+      "scope": "transactions",
+      "attempts": 256,
+      "resolved": 222,
+      "mean": 0.308918918918919,
+      "changed": 151,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -2.4836363636363634,
+        "2022": 2.643018867924528,
+        "2023": -0.07903225806451587,
+        "2024": 1.3461538461538463
+      },
+      "higher": 80,
+      "lower": 71,
+      "complete_rooms": 12,
+      "complete_mean_sum": 11.638333333333334
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "watch_now",
+      "reference": "baseline",
+      "scope": "followthrough",
+      "attempts": 64,
+      "resolved": 37,
+      "mean": -0.16162162162162136,
+      "changed": 35,
+      "positive_years": 2,
+      "by_year": {
+        "2021": -6.9125000000000005,
+        "2022": 4.298461538461539,
+        "2023": -3.7899999999999996,
+        "2024": 1.6180000000000008
+      },
+      "higher": 18,
+      "lower": 17,
+      "complete_rooms": 14,
+      "complete_mean_sum": -3.6842857142857133
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "watch_now",
+      "reference": "cost_watch_only",
+      "scope": "all",
+      "attempts": 320,
+      "resolved": 319,
+      "mean": 0.024451410658307218,
+      "changed": 7,
+      "positive_years": 1,
+      "by_year": {
+        "2021": -0.09,
+        "2022": 0.189873417721519,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "higher": 3,
+      "lower": 4,
+      "complete_rooms": 31,
+      "complete_mean_sum": -0.23225806451612901
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "watch_now",
+      "reference": "cost_watch_only",
+      "scope": "transactions",
+      "attempts": 256,
+      "resolved": 255,
+      "mean": 0.011764705882352948,
+      "changed": 5,
+      "positive_years": 1,
+      "by_year": {
+        "2021": -0.11249999999999999,
+        "2022": 0.16190476190476188,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "higher": 2,
+      "lower": 3,
+      "complete_rooms": 31,
+      "complete_mean_sum": -0.23225806451612901
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "watch_now",
+      "reference": "cost_watch_only",
+      "scope": "followthrough",
+      "attempts": 64,
+      "resolved": 64,
+      "mean": 0.07500000000000004,
+      "changed": 2,
+      "positive_years": 1,
+      "by_year": {
+        "2021": 0.0,
+        "2022": 0.30000000000000016,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "higher": 1,
+      "lower": 1,
+      "complete_rooms": 32,
+      "complete_mean_sum": 0.15000000000000008
+    }
+  ],
+  "common": [
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "scope": "all",
+      "n": 329,
+      "attempts": 480,
+      "means": [
+        {
+          "arm": "opportunity",
+          "reference": "baseline",
+          "mean": -0.026504559270516585,
+          "by_year": {
+            "2021": 0.0651948051948052,
+            "2022": -1.7362666666666666,
+            "2023": 0.02578313253012049,
+            "2024": 1.2163829787234044
+          }
+        },
+        {
+          "arm": "cost_watch_only",
+          "reference": "opportunity",
+          "mean": -0.30942249240121583,
+          "by_year": {
+            "2021": -0.3438961038961038,
+            "2022": -0.3122666666666667,
+            "2023": -0.39999999999999997,
+            "2024": -0.19893617021276594
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "cost_watch_only",
+          "mean": 0.11975683890577503,
+          "by_year": {
+            "2021": 1.2883116883116883,
+            "2022": 0.0,
+            "2023": -0.7204819277108433,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "cost_watch_only",
+          "mean": 0.2182370820668693,
+          "by_year": {
+            "2021": 0.0,
+            "2022": -0.37466666666666665,
+            "2023": 0.03614457831325297,
+            "2024": 1.0308510638297872
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "baseline",
+          "mean": -0.21617021276595738,
+          "by_year": {
+            "2021": 1.0096103896103896,
+            "2022": -2.0485333333333333,
+            "2023": -1.094698795180723,
+            "2024": 1.0174468085106385
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "baseline",
+          "mean": -0.11768996960486304,
+          "by_year": {
+            "2021": -0.2787012987012988,
+            "2022": -2.4231999999999996,
+            "2023": -0.33807228915662635,
+            "2024": 2.048297872340426
+          }
+        }
+      ]
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "scope": "transactions",
+      "n": 296,
+      "attempts": 384,
+      "means": [
+        {
+          "arm": "opportunity",
+          "reference": "baseline",
+          "mean": -0.1641216216216214,
+          "by_year": {
+            "2021": -0.23362318840579727,
+            "2022": -1.3493939393939391,
+            "2023": -0.31822784810126564,
+            "2024": 0.996829268292683
+          }
+        },
+        {
+          "arm": "cost_watch_only",
+          "reference": "opportunity",
+          "mean": -0.4618243243243244,
+          "by_year": {
+            "2021": -0.3576811594202898,
+            "2022": -0.5624242424242425,
+            "2023": -0.7518987341772152,
+            "2024": -0.18902439024390244
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "cost_watch_only",
+          "mean": 0.1277027027027027,
+          "by_year": {
+            "2021": 1.1855072463768115,
+            "2022": 0.0,
+            "2023": -0.5569620253164557,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "cost_watch_only",
+          "mean": 0.16756756756756755,
+          "by_year": {
+            "2021": 0.0,
+            "2022": -0.4257575757575757,
+            "2023": 0.03797468354430375,
+            "2024": 0.9109756097560974
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "baseline",
+          "mean": -0.4982432432432431,
+          "by_year": {
+            "2021": 0.5942028985507244,
+            "2022": -1.9118181818181814,
+            "2023": -1.6270886075949367,
+            "2024": 0.8078048780487807
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "baseline",
+          "mean": -0.4583783783783782,
+          "by_year": {
+            "2021": -0.5913043478260871,
+            "2022": -2.337575757575757,
+            "2023": -1.032151898734177,
+            "2024": 1.7187804878048785
+          }
+        }
+      ]
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "12_standard",
+      "scope": "followthrough",
+      "n": 33,
+      "attempts": 96,
+      "means": [
+        {
+          "arm": "opportunity",
+          "reference": "baseline",
+          "mean": 1.2078787878787878,
+          "by_year": {
+            "2021": 2.642500000000001,
+            "2022": -4.573333333333334,
+            "2023": 6.819999999999997,
+            "2024": 2.716666666666668
+          }
+        },
+        {
+          "arm": "cost_watch_only",
+          "reference": "opportunity",
+          "mean": 1.0575757575757576,
+          "by_year": {
+            "2021": -0.225,
+            "2022": 1.522222222222222,
+            "2023": 6.550000000000001,
+            "2024": -0.2666666666666666
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "cost_watch_only",
+          "mean": 0.04848484848484842,
+          "by_year": {
+            "2021": 2.175,
+            "2022": 0.0,
+            "2023": -3.95,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "cost_watch_only",
+          "mean": 0.6727272727272728,
+          "by_year": {
+            "2021": 0.0,
+            "2022": 0.0,
+            "2023": 0.0,
+            "2024": 1.8500000000000003
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "baseline",
+          "mean": 2.313939393939394,
+          "by_year": {
+            "2021": 4.592500000000001,
+            "2022": -3.051111111111113,
+            "2023": 9.419999999999996,
+            "2024": 2.450000000000001
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "baseline",
+          "mean": 2.9381818181818184,
+          "by_year": {
+            "2021": 2.4175000000000013,
+            "2022": -3.051111111111113,
+            "2023": 13.369999999999997,
+            "2024": 4.300000000000002
+          }
+        }
+      ]
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "scope": "all",
+      "n": 257,
+      "attempts": 320,
+      "means": [
+        {
+          "arm": "opportunity",
+          "reference": "baseline",
+          "mean": 0.7812451361867702,
+          "by_year": {
+            "2021": -2.929032258064516,
+            "2022": 2.9855384615384613,
+            "2023": -0.04911764705882332,
+            "2024": 3.091290322580645
+          }
+        },
+        {
+          "arm": "cost_watch_only",
+          "reference": "opportunity",
+          "mean": -0.38708171206225667,
+          "by_year": {
+            "2021": 0.7000000000000001,
+            "2022": -0.20153846153846142,
+            "2023": -0.3573529411764706,
+            "2024": -1.701290322580645
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "cost_watch_only",
+          "mean": 0.030350194552529186,
+          "by_year": {
+            "2021": -0.11612903225806451,
+            "2022": 0.2307692307692308,
+            "2023": 0.0,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "cost_watch_only",
+          "mean": -0.007392996108949425,
+          "by_year": {
+            "2021": -0.03064516129032256,
+            "2022": 0.0,
+            "2023": 0.0,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "baseline",
+          "mean": 0.4245136186770427,
+          "by_year": {
+            "2021": -2.3451612903225807,
+            "2022": 3.014769230769231,
+            "2023": -0.406470588235294,
+            "2024": 1.3900000000000001
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "baseline",
+          "mean": 0.3867704280155641,
+          "by_year": {
+            "2021": -2.259677419354839,
+            "2022": 2.7840000000000003,
+            "2023": -0.406470588235294,
+            "2024": 1.3900000000000001
+          }
+        }
+      ]
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "scope": "transactions",
+      "n": 221,
+      "attempts": 256,
+      "means": [
+        {
+          "arm": "opportunity",
+          "reference": "baseline",
+          "mean": 0.422262443438914,
+          "by_year": {
+            "2021": -3.0345454545454547,
+            "2022": 2.7496153846153844,
+            "2023": 0.3129032258064518,
+            "2024": 1.8815384615384612
+          }
+        },
+        {
+          "arm": "cost_watch_only",
+          "reference": "opportunity",
+          "mean": -0.12552036199095018,
+          "by_year": {
+            "2021": 0.6818181818181818,
+            "2022": -0.2519230769230768,
+            "2023": -0.39193548387096777,
+            "2024": -0.5353846153846153
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "cost_watch_only",
+          "mean": 0.013574660633484163,
+          "by_year": {
+            "2021": -0.1309090909090909,
+            "2022": 0.19615384615384615,
+            "2023": 0.0,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "cost_watch_only",
+          "mean": -0.09411764705882353,
+          "by_year": {
+            "2021": -0.3781818181818181,
+            "2022": 0.0,
+            "2023": 0.0,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "baseline",
+          "mean": 0.3103167420814478,
+          "by_year": {
+            "2021": -2.4836363636363634,
+            "2022": 2.6938461538461533,
+            "2023": -0.079032258064516,
+            "2024": 1.3461538461538463
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "baseline",
+          "mean": 0.20262443438914016,
+          "by_year": {
+            "2021": -2.7309090909090914,
+            "2022": 2.4976923076923074,
+            "2023": -0.079032258064516,
+            "2024": 1.3461538461538463
+          }
+        }
+      ]
+    },
+    {
+      "tier": "continuity_bye",
+      "format": "8_combined",
+      "scope": "followthrough",
+      "n": 36,
+      "attempts": 64,
+      "means": [
+        {
+          "arm": "opportunity",
+          "reference": "baseline",
+          "mean": 2.985,
+          "by_year": {
+            "2021": -2.100000000000001,
+            "2022": 3.9292307692307693,
+            "2023": -3.7899999999999996,
+            "2024": 9.382000000000001
+          }
+        },
+        {
+          "arm": "cost_watch_only",
+          "reference": "opportunity",
+          "mean": -1.992777777777778,
+          "by_year": {
+            "2021": 0.8428571428571432,
+            "2022": 1.3664283380001927e-16,
+            "2023": 0.0,
+            "2024": -7.764
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "cost_watch_only",
+          "mean": 0.13333333333333341,
+          "by_year": {
+            "2021": 0.0,
+            "2022": 0.3692307692307694,
+            "2023": 0.0,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "cost_watch_only",
+          "mean": 0.5249999999999999,
+          "by_year": {
+            "2021": 2.6999999999999997,
+            "2022": 0.0,
+            "2023": 0.0,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "baseline",
+          "mean": 1.125555555555556,
+          "by_year": {
+            "2021": -1.2571428571428565,
+            "2022": 4.298461538461539,
+            "2023": -3.7899999999999996,
+            "2024": 1.6180000000000008
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "baseline",
+          "mean": 1.5172222222222218,
+          "by_year": {
+            "2021": 1.4428571428571424,
+            "2022": 3.92923076923077,
+            "2023": -3.7899999999999996,
+            "2024": 1.6180000000000008
+          }
+        }
+      ]
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "scope": "all",
+      "n": 434,
+      "attempts": 480,
+      "means": [
+        {
+          "arm": "opportunity",
+          "reference": "baseline",
+          "mean": 0.2990783410138249,
+          "by_year": {
+            "2021": -0.13182608695652176,
+            "2022": -1.435463917525773,
+            "2023": 0.03428571428571423,
+            "2024": 2.3982905982905987
+          }
+        },
+        {
+          "arm": "cost_watch_only",
+          "reference": "opportunity",
+          "mean": -0.25520737327188947,
+          "by_year": {
+            "2021": -1.12,
+            "2022": -0.7189690721649484,
+            "2023": 0.5415238095238094,
+            "2024": 0.26427350427350427
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "cost_watch_only",
+          "mean": -0.041474654377880185,
+          "by_year": {
+            "2021": 0.31130434782608696,
+            "2022": 0.0,
+            "2023": -0.5123809523809524,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "cost_watch_only",
+          "mean": 0.18225806451612903,
+          "by_year": {
+            "2021": 0.0,
+            "2022": -0.6237113402061856,
+            "2023": 0.1009523809523809,
+            "2024": 1.1025641025641026
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "baseline",
+          "mean": 0.002396313364055347,
+          "by_year": {
+            "2021": -0.9405217391304349,
+            "2022": -2.1544329896907213,
+            "2023": 0.06342857142857113,
+            "2024": 2.6625641025641023
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "baseline",
+          "mean": 0.2261290322580646,
+          "by_year": {
+            "2021": -1.2518260869565219,
+            "2022": -2.778144329896907,
+            "2023": 0.6767619047619047,
+            "2024": 3.7651282051282053
+          }
+        }
+      ]
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "scope": "transactions",
+      "n": 360,
+      "attempts": 384,
+      "means": [
+        {
+          "arm": "opportunity",
+          "reference": "baseline",
+          "mean": 0.2624444444444446,
+          "by_year": {
+            "2021": 0.6237894736842102,
+            "2022": -1.5041975308641973,
+            "2023": 0.5582417582417584,
+            "2024": 1.1425806451612903
+          }
+        },
+        {
+          "arm": "cost_watch_only",
+          "reference": "opportunity",
+          "mean": -0.570388888888889,
+          "by_year": {
+            "2021": -1.0715789473684212,
+            "2022": -0.8795061728395062,
+            "2023": -0.5914285714285714,
+            "2024": 0.23139784946236558
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "cost_watch_only",
+          "mean": 0.0875,
+          "by_year": {
+            "2021": 0.7873684210526317,
+            "2022": 0.0,
+            "2023": -0.4758241758241758,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "cost_watch_only",
+          "mean": 0.037777777777777764,
+          "by_year": {
+            "2021": 0.0,
+            "2022": -0.7469135802469136,
+            "2023": 0.032967032967032926,
+            "2024": 0.764516129032258
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "baseline",
+          "mean": -0.22044444444444447,
+          "by_year": {
+            "2021": 0.3395789473684208,
+            "2022": -2.383703703703703,
+            "2023": -0.5090109890109891,
+            "2024": 1.373978494623656
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "baseline",
+          "mean": -0.27016666666666667,
+          "by_year": {
+            "2021": -0.4477894736842109,
+            "2022": -3.130617283950617,
+            "2023": -0.00021978021978009797,
+            "2024": 2.138494623655914
+          }
+        }
+      ]
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "12_standard",
+      "scope": "followthrough",
+      "n": 74,
+      "attempts": 96,
+      "means": [
+        {
+          "arm": "opportunity",
+          "reference": "baseline",
+          "mean": 0.4772972972972972,
+          "by_year": {
+            "2021": -3.7209999999999988,
+            "2022": -1.0875000000000001,
+            "2023": -3.371428571428573,
+            "2024": 7.264166666666667
+          }
+        },
+        {
+          "arm": "cost_watch_only",
+          "reference": "opportunity",
+          "mean": 1.2781081081081083,
+          "by_year": {
+            "2021": -1.3499999999999996,
+            "2022": 0.09375,
+            "2023": 7.905714285714287,
+            "2024": 0.3916666666666669
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "cost_watch_only",
+          "mean": -0.668918918918919,
+          "by_year": {
+            "2021": -1.9500000000000004,
+            "2022": 0.0,
+            "2023": -0.75,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "cost_watch_only",
+          "mean": 0.8851351351351351,
+          "by_year": {
+            "2021": 0.0,
+            "2022": 0.0,
+            "2023": 0.5428571428571428,
+            "2024": 2.4125
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "baseline",
+          "mean": 1.086486486486486,
+          "by_year": {
+            "2021": -7.020999999999999,
+            "2022": -0.9937500000000001,
+            "2023": 3.7842857142857125,
+            "2024": 7.655833333333334
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "baseline",
+          "mean": 2.6405405405405404,
+          "by_year": {
+            "2021": -5.071,
+            "2022": -0.9937500000000001,
+            "2023": 5.077142857142855,
+            "2024": 10.068333333333333
+          }
+        }
+      ]
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "scope": "all",
+      "n": 311,
+      "attempts": 320,
+      "means": [
+        {
+          "arm": "opportunity",
+          "reference": "baseline",
+          "mean": 0.8248874598070737,
+          "by_year": {
+            "2021": -3.016708860759494,
+            "2022": 3.457662337662337,
+            "2023": 0.1984000000000002,
+            "2024": 2.6717500000000003
+          }
+        },
+        {
+          "arm": "cost_watch_only",
+          "reference": "opportunity",
+          "mean": -0.3477813504823151,
+          "by_year": {
+            "2021": 0.8253164556962026,
+            "2022": -0.33896103896103896,
+            "2023": -0.5453333333333334,
+            "2024": -1.3295
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "cost_watch_only",
+          "mean": -0.00450160771704179,
+          "by_year": {
+            "2021": -0.0911392405063291,
+            "2022": 0.07532467532467536,
+            "2023": 0.0,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "cost_watch_only",
+          "mean": -0.006109324758842451,
+          "by_year": {
+            "2021": -0.024050632911392388,
+            "2022": 0.0,
+            "2023": 0.0,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "baseline",
+          "mean": 0.472604501607717,
+          "by_year": {
+            "2021": -2.2825316455696205,
+            "2022": 3.194025974025974,
+            "2023": -0.34693333333333326,
+            "2024": 1.34225
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "baseline",
+          "mean": 0.47099678456591626,
+          "by_year": {
+            "2021": -2.215443037974684,
+            "2022": 3.1187012987012985,
+            "2023": -0.34693333333333326,
+            "2024": 1.34225
+          }
+        }
+      ]
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "scope": "transactions",
+      "n": 254,
+      "attempts": 256,
+      "means": [
+        {
+          "arm": "opportunity",
+          "reference": "baseline",
+          "mean": 1.1725984251968502,
+          "by_year": {
+            "2021": -1.8690624999999998,
+            "2022": 3.7464516129032255,
+            "2023": 1.2915625000000002,
+            "2024": 1.6018749999999997
+          }
+        },
+        {
+          "arm": "cost_watch_only",
+          "reference": "opportunity",
+          "mean": 0.011338582677165449,
+          "by_year": {
+            "2021": 1.1046875,
+            "2022": -0.42096774193548386,
+            "2023": -0.3796875,
+            "2024": -0.2721874999999999
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "cost_watch_only",
+          "mean": -0.024409448818897634,
+          "by_year": {
+            "2021": -0.11249999999999999,
+            "2022": 0.016129032258064516,
+            "2023": 0.0,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "cost_watch_only",
+          "mean": -0.08188976377952756,
+          "by_year": {
+            "2021": -0.32499999999999996,
+            "2022": 0.0,
+            "2023": 0.0,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "baseline",
+          "mean": 1.159527559055118,
+          "by_year": {
+            "2021": -0.876875,
+            "2022": 3.341612903225806,
+            "2023": 0.9118750000000001,
+            "2024": 1.3296875
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "baseline",
+          "mean": 1.1020472440944882,
+          "by_year": {
+            "2021": -1.089375,
+            "2022": 3.3254838709677417,
+            "2023": 0.9118750000000001,
+            "2024": 1.3296875
+          }
+        }
+      ]
+    },
+    {
+      "tier": "extended_sensitivity",
+      "format": "8_combined",
+      "scope": "followthrough",
+      "n": 57,
+      "attempts": 64,
+      "means": [
+        {
+          "arm": "opportunity",
+          "reference": "baseline",
+          "mean": -0.7245614035087722,
+          "by_year": {
+            "2021": -7.913333333333335,
+            "2022": 2.264,
+            "2023": -6.161818181818182,
+            "2024": 6.951250000000001
+          }
+        },
+        {
+          "arm": "cost_watch_only",
+          "reference": "opportunity",
+          "mean": -1.9480701754385963,
+          "by_year": {
+            "2021": -0.36666666666666653,
+            "2022": 1.1842378929335003e-16,
+            "2023": -1.5090909090909093,
+            "2024": -5.55875
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "cost_watch_only",
+          "mean": 0.08421052631578951,
+          "by_year": {
+            "2021": 0.0,
+            "2022": 0.3200000000000002,
+            "2023": 0.0,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "cost_watch_only",
+          "mean": 0.33157894736842103,
+          "by_year": {
+            "2021": 1.26,
+            "2022": 0.0,
+            "2023": 0.0,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "baseline",
+          "mean": -2.5884210526315794,
+          "by_year": {
+            "2021": -8.280000000000001,
+            "2022": 2.5840000000000005,
+            "2023": -7.670909090909091,
+            "2024": 1.3925000000000005
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "baseline",
+          "mean": -2.3410526315789477,
+          "by_year": {
+            "2021": -7.0200000000000005,
+            "2022": 2.2640000000000007,
+            "2023": -7.670909090909091,
+            "2024": 1.3925000000000005
+          }
+        }
+      ]
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "scope": "all",
+      "n": 329,
+      "attempts": 480,
+      "means": [
+        {
+          "arm": "opportunity",
+          "reference": "baseline",
+          "mean": -0.026504559270516585,
+          "by_year": {
+            "2021": 0.0651948051948052,
+            "2022": -1.7362666666666666,
+            "2023": 0.02578313253012049,
+            "2024": 1.2163829787234044
+          }
+        },
+        {
+          "arm": "cost_watch_only",
+          "reference": "opportunity",
+          "mean": -0.30942249240121583,
+          "by_year": {
+            "2021": -0.3438961038961038,
+            "2022": -0.3122666666666667,
+            "2023": -0.39999999999999997,
+            "2024": -0.19893617021276594
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "cost_watch_only",
+          "mean": 0.11975683890577503,
+          "by_year": {
+            "2021": 1.2883116883116883,
+            "2022": 0.0,
+            "2023": -0.7204819277108433,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "cost_watch_only",
+          "mean": 0.2182370820668693,
+          "by_year": {
+            "2021": 0.0,
+            "2022": -0.37466666666666665,
+            "2023": 0.03614457831325297,
+            "2024": 1.0308510638297872
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "baseline",
+          "mean": -0.21617021276595738,
+          "by_year": {
+            "2021": 1.0096103896103896,
+            "2022": -2.0485333333333333,
+            "2023": -1.094698795180723,
+            "2024": 1.0174468085106385
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "baseline",
+          "mean": -0.11768996960486304,
+          "by_year": {
+            "2021": -0.2787012987012988,
+            "2022": -2.4231999999999996,
+            "2023": -0.33807228915662635,
+            "2024": 2.048297872340426
+          }
+        }
+      ]
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "scope": "transactions",
+      "n": 296,
+      "attempts": 384,
+      "means": [
+        {
+          "arm": "opportunity",
+          "reference": "baseline",
+          "mean": -0.1641216216216214,
+          "by_year": {
+            "2021": -0.23362318840579727,
+            "2022": -1.3493939393939391,
+            "2023": -0.31822784810126564,
+            "2024": 0.996829268292683
+          }
+        },
+        {
+          "arm": "cost_watch_only",
+          "reference": "opportunity",
+          "mean": -0.4618243243243244,
+          "by_year": {
+            "2021": -0.3576811594202898,
+            "2022": -0.5624242424242425,
+            "2023": -0.7518987341772152,
+            "2024": -0.18902439024390244
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "cost_watch_only",
+          "mean": 0.1277027027027027,
+          "by_year": {
+            "2021": 1.1855072463768115,
+            "2022": 0.0,
+            "2023": -0.5569620253164557,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "cost_watch_only",
+          "mean": 0.16756756756756755,
+          "by_year": {
+            "2021": 0.0,
+            "2022": -0.4257575757575757,
+            "2023": 0.03797468354430375,
+            "2024": 0.9109756097560974
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "baseline",
+          "mean": -0.4982432432432431,
+          "by_year": {
+            "2021": 0.5942028985507244,
+            "2022": -1.9118181818181814,
+            "2023": -1.6270886075949367,
+            "2024": 0.8078048780487807
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "baseline",
+          "mean": -0.4583783783783782,
+          "by_year": {
+            "2021": -0.5913043478260871,
+            "2022": -2.337575757575757,
+            "2023": -1.032151898734177,
+            "2024": 1.7187804878048785
+          }
+        }
+      ]
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "scope": "followthrough",
+      "n": 33,
+      "attempts": 96,
+      "means": [
+        {
+          "arm": "opportunity",
+          "reference": "baseline",
+          "mean": 1.2078787878787878,
+          "by_year": {
+            "2021": 2.642500000000001,
+            "2022": -4.573333333333334,
+            "2023": 6.819999999999997,
+            "2024": 2.716666666666668
+          }
+        },
+        {
+          "arm": "cost_watch_only",
+          "reference": "opportunity",
+          "mean": 1.0575757575757576,
+          "by_year": {
+            "2021": -0.225,
+            "2022": 1.522222222222222,
+            "2023": 6.550000000000001,
+            "2024": -0.2666666666666666
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "cost_watch_only",
+          "mean": 0.04848484848484842,
+          "by_year": {
+            "2021": 2.175,
+            "2022": 0.0,
+            "2023": -3.95,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "cost_watch_only",
+          "mean": 0.6727272727272728,
+          "by_year": {
+            "2021": 0.0,
+            "2022": 0.0,
+            "2023": 0.0,
+            "2024": 1.8500000000000003
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "baseline",
+          "mean": 2.313939393939394,
+          "by_year": {
+            "2021": 4.592500000000001,
+            "2022": -3.051111111111113,
+            "2023": 9.419999999999996,
+            "2024": 2.450000000000001
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "baseline",
+          "mean": 2.9381818181818184,
+          "by_year": {
+            "2021": 2.4175000000000013,
+            "2022": -3.051111111111113,
+            "2023": 13.369999999999997,
+            "2024": 4.300000000000002
+          }
+        }
+      ]
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "scope": "all",
+      "n": 257,
+      "attempts": 320,
+      "means": [
+        {
+          "arm": "opportunity",
+          "reference": "baseline",
+          "mean": 0.7812451361867702,
+          "by_year": {
+            "2021": -2.929032258064516,
+            "2022": 2.9855384615384613,
+            "2023": -0.04911764705882332,
+            "2024": 3.091290322580645
+          }
+        },
+        {
+          "arm": "cost_watch_only",
+          "reference": "opportunity",
+          "mean": -0.38708171206225667,
+          "by_year": {
+            "2021": 0.7000000000000001,
+            "2022": -0.20153846153846142,
+            "2023": -0.3573529411764706,
+            "2024": -1.701290322580645
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "cost_watch_only",
+          "mean": 0.030350194552529186,
+          "by_year": {
+            "2021": -0.11612903225806451,
+            "2022": 0.2307692307692308,
+            "2023": 0.0,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "cost_watch_only",
+          "mean": -0.007392996108949425,
+          "by_year": {
+            "2021": -0.03064516129032256,
+            "2022": 0.0,
+            "2023": 0.0,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "baseline",
+          "mean": 0.4245136186770427,
+          "by_year": {
+            "2021": -2.3451612903225807,
+            "2022": 3.014769230769231,
+            "2023": -0.406470588235294,
+            "2024": 1.3900000000000001
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "baseline",
+          "mean": 0.3867704280155641,
+          "by_year": {
+            "2021": -2.259677419354839,
+            "2022": 2.7840000000000003,
+            "2023": -0.406470588235294,
+            "2024": 1.3900000000000001
+          }
+        }
+      ]
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "scope": "transactions",
+      "n": 221,
+      "attempts": 256,
+      "means": [
+        {
+          "arm": "opportunity",
+          "reference": "baseline",
+          "mean": 0.422262443438914,
+          "by_year": {
+            "2021": -3.0345454545454547,
+            "2022": 2.7496153846153844,
+            "2023": 0.3129032258064518,
+            "2024": 1.8815384615384612
+          }
+        },
+        {
+          "arm": "cost_watch_only",
+          "reference": "opportunity",
+          "mean": -0.12552036199095018,
+          "by_year": {
+            "2021": 0.6818181818181818,
+            "2022": -0.2519230769230768,
+            "2023": -0.39193548387096777,
+            "2024": -0.5353846153846153
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "cost_watch_only",
+          "mean": 0.013574660633484163,
+          "by_year": {
+            "2021": -0.1309090909090909,
+            "2022": 0.19615384615384615,
+            "2023": 0.0,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "cost_watch_only",
+          "mean": -0.09411764705882353,
+          "by_year": {
+            "2021": -0.3781818181818181,
+            "2022": 0.0,
+            "2023": 0.0,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "baseline",
+          "mean": 0.3103167420814478,
+          "by_year": {
+            "2021": -2.4836363636363634,
+            "2022": 2.6938461538461533,
+            "2023": -0.079032258064516,
+            "2024": 1.3461538461538463
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "baseline",
+          "mean": 0.20262443438914016,
+          "by_year": {
+            "2021": -2.7309090909090914,
+            "2022": 2.4976923076923074,
+            "2023": -0.079032258064516,
+            "2024": 1.3461538461538463
+          }
+        }
+      ]
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "scope": "followthrough",
+      "n": 36,
+      "attempts": 64,
+      "means": [
+        {
+          "arm": "opportunity",
+          "reference": "baseline",
+          "mean": 2.985,
+          "by_year": {
+            "2021": -2.100000000000001,
+            "2022": 3.9292307692307693,
+            "2023": -3.7899999999999996,
+            "2024": 9.382000000000001
+          }
+        },
+        {
+          "arm": "cost_watch_only",
+          "reference": "opportunity",
+          "mean": -1.992777777777778,
+          "by_year": {
+            "2021": 0.8428571428571432,
+            "2022": 1.3664283380001927e-16,
+            "2023": 0.0,
+            "2024": -7.764
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "cost_watch_only",
+          "mean": 0.13333333333333341,
+          "by_year": {
+            "2021": 0.0,
+            "2022": 0.3692307692307694,
+            "2023": 0.0,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "cost_watch_only",
+          "mean": 0.5249999999999999,
+          "by_year": {
+            "2021": 2.6999999999999997,
+            "2022": 0.0,
+            "2023": 0.0,
+            "2024": 0.0
+          }
+        },
+        {
+          "arm": "watch_now",
+          "reference": "baseline",
+          "mean": 1.125555555555556,
+          "by_year": {
+            "2021": -1.2571428571428565,
+            "2022": 4.298461538461539,
+            "2023": -3.7899999999999996,
+            "2024": 1.6180000000000008
+          }
+        },
+        {
+          "arm": "watch_delayed",
+          "reference": "baseline",
+          "mean": 1.5172222222222218,
+          "by_year": {
+            "2021": 1.4428571428571424,
+            "2022": 3.92923076923077,
+            "2023": -3.7899999999999996,
+            "2024": 1.6180000000000008
+          }
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "format": "12_standard",
+      "policy": "baseline",
+      "focal": false,
+      "manager_weeks": 4224,
+      "submitting": 3995,
+      "moves": 2476,
+      "contested": 3581,
+      "first_lost": 3048,
+      "fallback_wins": 1529,
+      "no_claim": 229,
+      "claimed_but_no_move": 1519,
+      "bonus_moves": 0,
+      "now_qualified_moves": 25,
+      "delayed_qualified_moves": 9,
+      "now_candidate_weeks": 0,
+      "delayed_candidate_weeks": 0,
+      "mean_free": 0.0,
+      "mean_scored_free": 0.0
+    },
+    {
+      "format": "12_standard",
+      "policy": "baseline",
+      "focal": true,
+      "manager_weeks": 384,
+      "submitting": 364,
+      "moves": 225,
+      "contested": 333,
+      "first_lost": 290,
+      "fallback_wins": 151,
+      "no_claim": 20,
+      "claimed_but_no_move": 139,
+      "bonus_moves": 0,
+      "now_qualified_moves": 1,
+      "delayed_qualified_moves": 5,
+      "now_candidate_weeks": 175,
+      "delayed_candidate_weeks": 194,
+      "mean_free": 235.83072916666666,
+      "mean_scored_free": 172.43489583333334
+    },
+    {
+      "format": "12_standard",
+      "policy": "cost_watch_only",
+      "focal": false,
+      "manager_weeks": 4224,
+      "submitting": 3961,
+      "moves": 2498,
+      "contested": 3550,
+      "first_lost": 2984,
+      "fallback_wins": 1521,
+      "no_claim": 263,
+      "claimed_but_no_move": 1463,
+      "bonus_moves": 0,
+      "now_qualified_moves": 25,
+      "delayed_qualified_moves": 7,
+      "now_candidate_weeks": 0,
+      "delayed_candidate_weeks": 0,
+      "mean_free": 0.0,
+      "mean_scored_free": 0.0
+    },
+    {
+      "format": "12_standard",
+      "policy": "cost_watch_only",
+      "focal": true,
+      "manager_weeks": 384,
+      "submitting": 353,
+      "moves": 244,
+      "contested": 257,
+      "first_lost": 249,
+      "fallback_wins": 140,
+      "no_claim": 31,
+      "claimed_but_no_move": 109,
+      "bonus_moves": 0,
+      "now_qualified_moves": 5,
+      "delayed_qualified_moves": 2,
+      "now_candidate_weeks": 168,
+      "delayed_candidate_weeks": 196,
+      "mean_free": 235.671875,
+      "mean_scored_free": 172.42708333333334
+    },
+    {
+      "format": "12_standard",
+      "policy": "opportunity",
+      "focal": false,
+      "manager_weeks": 4224,
+      "submitting": 3962,
+      "moves": 2493,
+      "contested": 3556,
+      "first_lost": 2993,
+      "fallback_wins": 1524,
+      "no_claim": 262,
+      "claimed_but_no_move": 1469,
+      "bonus_moves": 0,
+      "now_qualified_moves": 24,
+      "delayed_qualified_moves": 9,
+      "now_candidate_weeks": 0,
+      "delayed_candidate_weeks": 0,
+      "mean_free": 0.0,
+      "mean_scored_free": 0.0
+    },
+    {
+      "format": "12_standard",
+      "policy": "opportunity",
+      "focal": true,
+      "manager_weeks": 384,
+      "submitting": 363,
+      "moves": 269,
+      "contested": 268,
+      "first_lost": 252,
+      "fallback_wins": 158,
+      "no_claim": 21,
+      "claimed_but_no_move": 94,
+      "bonus_moves": 0,
+      "now_qualified_moves": 6,
+      "delayed_qualified_moves": 2,
+      "now_candidate_weeks": 169,
+      "delayed_candidate_weeks": 199,
+      "mean_free": 235.64322916666666,
+      "mean_scored_free": 172.45052083333334
+    },
+    {
+      "format": "12_standard",
+      "policy": "watch_delayed",
+      "focal": false,
+      "manager_weeks": 4224,
+      "submitting": 3969,
+      "moves": 2505,
+      "contested": 3557,
+      "first_lost": 2995,
+      "fallback_wins": 1531,
+      "no_claim": 255,
+      "claimed_but_no_move": 1464,
+      "bonus_moves": 0,
+      "now_qualified_moves": 26,
+      "delayed_qualified_moves": 7,
+      "now_candidate_weeks": 0,
+      "delayed_candidate_weeks": 0,
+      "mean_free": 0.0,
+      "mean_scored_free": 0.0
+    },
+    {
+      "format": "12_standard",
+      "policy": "watch_delayed",
+      "focal": true,
+      "manager_weeks": 384,
+      "submitting": 355,
+      "moves": 247,
+      "contested": 261,
+      "first_lost": 251,
+      "fallback_wins": 143,
+      "no_claim": 29,
+      "claimed_but_no_move": 108,
+      "bonus_moves": 10,
+      "now_qualified_moves": 5,
+      "delayed_qualified_moves": 10,
+      "now_candidate_weeks": 169,
+      "delayed_candidate_weeks": 196,
+      "mean_free": 235.67447916666666,
+      "mean_scored_free": 172.38541666666666
+    },
+    {
+      "format": "12_standard",
+      "policy": "watch_now",
+      "focal": false,
+      "manager_weeks": 4224,
+      "submitting": 3959,
+      "moves": 2494,
+      "contested": 3547,
+      "first_lost": 2978,
+      "fallback_wins": 1513,
+      "no_claim": 265,
+      "claimed_but_no_move": 1465,
+      "bonus_moves": 0,
+      "now_qualified_moves": 21,
+      "delayed_qualified_moves": 7,
+      "now_candidate_weeks": 0,
+      "delayed_candidate_weeks": 0,
+      "mean_free": 0.0,
+      "mean_scored_free": 0.0
+    },
+    {
+      "format": "12_standard",
+      "policy": "watch_now",
+      "focal": true,
+      "manager_weeks": 384,
+      "submitting": 354,
+      "moves": 248,
+      "contested": 257,
+      "first_lost": 250,
+      "fallback_wins": 144,
+      "no_claim": 30,
+      "claimed_but_no_move": 106,
+      "bonus_moves": 15,
+      "now_qualified_moves": 15,
+      "delayed_qualified_moves": 2,
+      "now_candidate_weeks": 168,
+      "delayed_candidate_weeks": 196,
+      "mean_free": 235.671875,
+      "mean_scored_free": 172.41927083333334
+    },
+    {
+      "format": "8_combined",
+      "policy": "baseline",
+      "focal": false,
+      "manager_weeks": 1792,
+      "submitting": 1721,
+      "moves": 1208,
+      "contested": 1548,
+      "first_lost": 1281,
+      "fallback_wins": 768,
+      "no_claim": 71,
+      "claimed_but_no_move": 513,
+      "bonus_moves": 0,
+      "now_qualified_moves": 11,
+      "delayed_qualified_moves": 2,
+      "now_candidate_weeks": 0,
+      "delayed_candidate_weeks": 0,
+      "mean_free": 0.0,
+      "mean_scored_free": 0.0
+    },
+    {
+      "format": "8_combined",
+      "policy": "baseline",
+      "focal": true,
+      "manager_weeks": 256,
+      "submitting": 245,
+      "moves": 162,
+      "contested": 223,
+      "first_lost": 177,
+      "fallback_wins": 94,
+      "no_claim": 11,
+      "claimed_but_no_move": 83,
+      "bonus_moves": 0,
+      "now_qualified_moves": 1,
+      "delayed_qualified_moves": 2,
+      "now_candidate_weeks": 180,
+      "delayed_candidate_weeks": 177,
+      "mean_free": 272.36328125,
+      "mean_scored_free": 190.9140625
+    },
+    {
+      "format": "8_combined",
+      "policy": "cost_watch_only",
+      "focal": false,
+      "manager_weeks": 1792,
+      "submitting": 1715,
+      "moves": 1212,
+      "contested": 1525,
+      "first_lost": 1245,
+      "fallback_wins": 742,
+      "no_claim": 77,
+      "claimed_but_no_move": 503,
+      "bonus_moves": 0,
+      "now_qualified_moves": 15,
+      "delayed_qualified_moves": 3,
+      "now_candidate_weeks": 0,
+      "delayed_candidate_weeks": 0,
+      "mean_free": 0.0,
+      "mean_scored_free": 0.0
+    },
+    {
+      "format": "8_combined",
+      "policy": "cost_watch_only",
+      "focal": true,
+      "manager_weeks": 256,
+      "submitting": 241,
+      "moves": 172,
+      "contested": 167,
+      "first_lost": 157,
+      "fallback_wins": 88,
+      "no_claim": 15,
+      "claimed_but_no_move": 69,
+      "bonus_moves": 0,
+      "now_qualified_moves": 1,
+      "delayed_qualified_moves": 2,
+      "now_candidate_weeks": 183,
+      "delayed_candidate_weeks": 177,
+      "mean_free": 272.27734375,
+      "mean_scored_free": 191.0234375
+    },
+    {
+      "format": "8_combined",
+      "policy": "opportunity",
+      "focal": false,
+      "manager_weeks": 1792,
+      "submitting": 1716,
+      "moves": 1210,
+      "contested": 1531,
+      "first_lost": 1253,
+      "fallback_wins": 747,
+      "no_claim": 76,
+      "claimed_but_no_move": 506,
+      "bonus_moves": 0,
+      "now_qualified_moves": 14,
+      "delayed_qualified_moves": 3,
+      "now_candidate_weeks": 0,
+      "delayed_candidate_weeks": 0,
+      "mean_free": 0.0,
+      "mean_scored_free": 0.0
+    },
+    {
+      "format": "8_combined",
+      "policy": "opportunity",
+      "focal": true,
+      "manager_weeks": 256,
+      "submitting": 250,
+      "moves": 187,
+      "contested": 171,
+      "first_lost": 160,
+      "fallback_wins": 97,
+      "no_claim": 6,
+      "claimed_but_no_move": 63,
+      "bonus_moves": 0,
+      "now_qualified_moves": 1,
+      "delayed_qualified_moves": 1,
+      "now_candidate_weeks": 183,
+      "delayed_candidate_weeks": 177,
+      "mean_free": 272.2578125,
+      "mean_scored_free": 191.02734375
+    },
+    {
+      "format": "8_combined",
+      "policy": "watch_delayed",
+      "focal": false,
+      "manager_weeks": 1792,
+      "submitting": 1715,
+      "moves": 1213,
+      "contested": 1525,
+      "first_lost": 1245,
+      "fallback_wins": 743,
+      "no_claim": 77,
+      "claimed_but_no_move": 502,
+      "bonus_moves": 0,
+      "now_qualified_moves": 15,
+      "delayed_qualified_moves": 3,
+      "now_candidate_weeks": 0,
+      "delayed_candidate_weeks": 0,
+      "mean_free": 0.0,
+      "mean_scored_free": 0.0
+    },
+    {
+      "format": "8_combined",
+      "policy": "watch_delayed",
+      "focal": true,
+      "manager_weeks": 256,
+      "submitting": 241,
+      "moves": 174,
+      "contested": 166,
+      "first_lost": 157,
+      "fallback_wins": 90,
+      "no_claim": 15,
+      "claimed_but_no_move": 67,
+      "bonus_moves": 3,
+      "now_qualified_moves": 1,
+      "delayed_qualified_moves": 3,
+      "now_candidate_weeks": 183,
+      "delayed_candidate_weeks": 177,
+      "mean_free": 272.28125,
+      "mean_scored_free": 191.01171875
+    },
+    {
+      "format": "8_combined",
+      "policy": "watch_now",
+      "focal": false,
+      "manager_weeks": 1792,
+      "submitting": 1716,
+      "moves": 1213,
+      "contested": 1529,
+      "first_lost": 1249,
+      "fallback_wins": 746,
+      "no_claim": 76,
+      "claimed_but_no_move": 503,
+      "bonus_moves": 0,
+      "now_qualified_moves": 14,
+      "delayed_qualified_moves": 3,
+      "now_candidate_weeks": 0,
+      "delayed_candidate_weeks": 0,
+      "mean_free": 0.0,
+      "mean_scored_free": 0.0
+    },
+    {
+      "format": "8_combined",
+      "policy": "watch_now",
+      "focal": true,
+      "manager_weeks": 256,
+      "submitting": 241,
+      "moves": 172,
+      "contested": 166,
+      "first_lost": 157,
+      "fallback_wins": 88,
+      "no_claim": 15,
+      "claimed_but_no_move": 69,
+      "bonus_moves": 3,
+      "now_qualified_moves": 3,
+      "delayed_qualified_moves": 2,
+      "now_candidate_weeks": 183,
+      "delayed_candidate_weeks": 178,
+      "mean_free": 272.27734375,
+      "mean_scored_free": 191.0390625
+    }
+  ],
+  "pickup_followups": [
+    {
+      "format": "12_standard",
+      "policy": "baseline",
+      "scope": "all",
+      "n": 189,
+      "documented": 73,
+      "early": 16,
+      "unresolved": 39
+    },
+    {
+      "format": "12_standard",
+      "policy": "baseline",
+      "scope": "bonus",
+      "n": 0,
+      "documented": 0,
+      "early": 0,
+      "unresolved": 0
+    },
+    {
+      "format": "12_standard",
+      "policy": "cost_watch_only",
+      "scope": "all",
+      "n": 210,
+      "documented": 71,
+      "early": 8,
+      "unresolved": 35
+    },
+    {
+      "format": "12_standard",
+      "policy": "cost_watch_only",
+      "scope": "bonus",
+      "n": 0,
+      "documented": 0,
+      "early": 0,
+      "unresolved": 0
+    },
+    {
+      "format": "12_standard",
+      "policy": "opportunity",
+      "scope": "all",
+      "n": 233,
+      "documented": 77,
+      "early": 8,
+      "unresolved": 38
+    },
+    {
+      "format": "12_standard",
+      "policy": "opportunity",
+      "scope": "bonus",
+      "n": 0,
+      "documented": 0,
+      "early": 0,
+      "unresolved": 0
+    },
+    {
+      "format": "12_standard",
+      "policy": "watch_delayed",
+      "scope": "all",
+      "n": 214,
+      "documented": 73,
+      "early": 10,
+      "unresolved": 32
+    },
+    {
+      "format": "12_standard",
+      "policy": "watch_delayed",
+      "scope": "bonus",
+      "n": 10,
+      "documented": 5,
+      "early": 2,
+      "unresolved": 0
+    },
+    {
+      "format": "12_standard",
+      "policy": "watch_now",
+      "scope": "all",
+      "n": 213,
+      "documented": 75,
+      "early": 9,
+      "unresolved": 35
+    },
+    {
+      "format": "12_standard",
+      "policy": "watch_now",
+      "scope": "bonus",
+      "n": 15,
+      "documented": 7,
+      "early": 1,
+      "unresolved": 0
+    },
+    {
+      "format": "8_combined",
+      "policy": "baseline",
+      "scope": "all",
+      "n": 140,
+      "documented": 67,
+      "early": 6,
+      "unresolved": 24
+    },
+    {
+      "format": "8_combined",
+      "policy": "baseline",
+      "scope": "bonus",
+      "n": 0,
+      "documented": 0,
+      "early": 0,
+      "unresolved": 0
+    },
+    {
+      "format": "8_combined",
+      "policy": "cost_watch_only",
+      "scope": "all",
+      "n": 152,
+      "documented": 69,
+      "early": 3,
+      "unresolved": 25
+    },
+    {
+      "format": "8_combined",
+      "policy": "cost_watch_only",
+      "scope": "bonus",
+      "n": 0,
+      "documented": 0,
+      "early": 0,
+      "unresolved": 0
+    },
+    {
+      "format": "8_combined",
+      "policy": "opportunity",
+      "scope": "all",
+      "n": 162,
+      "documented": 75,
+      "early": 4,
+      "unresolved": 30
+    },
+    {
+      "format": "8_combined",
+      "policy": "opportunity",
+      "scope": "bonus",
+      "n": 0,
+      "documented": 0,
+      "early": 0,
+      "unresolved": 0
+    },
+    {
+      "format": "8_combined",
+      "policy": "watch_delayed",
+      "scope": "all",
+      "n": 154,
+      "documented": 70,
+      "early": 4,
+      "unresolved": 25
+    },
+    {
+      "format": "8_combined",
+      "policy": "watch_delayed",
+      "scope": "bonus",
+      "n": 3,
+      "documented": 2,
+      "early": 0,
+      "unresolved": 0
+    },
+    {
+      "format": "8_combined",
+      "policy": "watch_now",
+      "scope": "all",
+      "n": 152,
+      "documented": 71,
+      "early": 3,
+      "unresolved": 25
+    },
+    {
+      "format": "8_combined",
+      "policy": "watch_now",
+      "scope": "bonus",
+      "n": 3,
+      "documented": 3,
+      "early": 0,
+      "unresolved": 0
+    }
+  ],
+  "limits": [
+    "80 synthetic draft scenarios, 2021-24 reused seasons. Identical competitive baseline warmup W3-4 and fork W5; waiver W5-12, no acquisitions W13-14, score W5-14. All managers persistent rosters, one move/week maximum. Static rotating priority, up to 3 distinct precomputed claims, no same-round dropped player; no actual FAAB or ownership.",
+    "Week cutoff and audited prior history/schedule, same kickoff-aware base lineup for every arm. Shared sorted top 3 per group from base/role plus current and prior watch shortlist; known team bye/report OUT only. Three-calendar-week projected starter utility plus 20% bench credit, required positions, gain >1. Opportunity forecast same 005 blend. Cost .5 per transaction plus .75 if drop acquired within one week; watch bonus .75 priority only after gain clears hurdle.",
+    "Watch top 1 each RB/WR/TE per room among actual free eligible archived candidates, 3-week cooldown; 30% archived any-breakout threshold current watch, 10% next-cutoff immediate probability for previous watch. Archived synthetic majority-free pool limits coverage; scores not calibrated future value. Cost_watch_only records same watch but does not prioritize.",
+    "Outcomes paired by identical room/week, shared players cancel, unresolved differing players excluded; team contradictions exclude scenario-week. Inferred-bye and extended sensitivity separate. No outcome use in claims; repeated rooms/seasons not independent, no championship, ESPN or real acquisition superiority. Pickup diagnostic selection differs across policies, missing outcomes retained."
+  ]
+}
