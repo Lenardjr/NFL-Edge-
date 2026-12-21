@@ -161,9 +161,9 @@ def audit_depth():
     raw_dir=OUT/"depth_raw";raw_dir.mkdir(parents=True,exist_ok=True)
     audit=[];rows=[]
     for year,cut in [(2024,None),(2025,"2025-09-01T23:59:59Z"),(2026,"2026-08-29T23:59:59Z")]:
-        file=raw_dir/f"depth_charts_{year}.csv";rec={"season":year,"cutoff":cut}
+        file=raw_dir/f"depth_charts_{year}.csv.gz";rec={"season":year,"cutoff":cut}
         try:
-            receipt=download(URL+f"depth_charts/depth_charts_{year}.csv",file)
+            receipt=download(URL+f"depth_charts/depth_charts_{year}.csv.gz",file)
             receipt.pop("resolved_url",None);rec["receipt"]=receipt
             v=pd.read_csv(file,low_memory=False)
             rec.update(rows=len(v),columns=list(v.columns))
@@ -182,6 +182,9 @@ def audit_depth():
             rec.update(status="TIMESTAMP_QUALIFIED_AUDIT_ONLY" if len(snap) else "NO_PRE_CUTOFF_RB_ROWS",
                 rows_before_cutoff=len(before),rb_snapshot_rows=len(snap),teams=int(snap.team.nunique()),
                 earliest_selected=str(snap.parsed.min()),latest_selected=str(snap.parsed.max()))
+            # Descriptive case evidence only, never a model input or an evaluation.
+            case=snap[snap.team.map(a.team).isin(["CAR","CIN"])]
+            rec["car_cin_rb_depth"]=clean(case[["dt","team","player_name","pos_rank"]].sort_values(["team","pos_rank"]).to_dict("records"))
             snap["season"]=year
             rows.append(snap[["season","dt","team","gsis_id","player_name","pos_abb","pos_rank"]])
         except Exception as ex:
