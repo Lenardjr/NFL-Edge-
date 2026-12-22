@@ -1,0 +1,204 @@
+{
+  "experiment": "FI-DRAFT-012",
+  "status": "DESCRIPTIVE_REUSED_SEASONS_NO_PROMOTION",
+  "source_snapshot_run": 50849960133,
+  "peer_threshold": 0.2,
+  "evaluation_cohort": {
+    "slots": 168,
+    "resolved": 166,
+    "hits": 34,
+    "mean_surplus": -0.30943188986261894,
+    "mean_opp_change": -18.100527108433734,
+    "opp_growth_50": 39
+  },
+  "rebound_cohort": {
+    "slots": 33,
+    "resolved": 33,
+    "hits": 8,
+    "mean_surplus": 3.630293589929785,
+    "mean_opp_change": -7.325757575757576,
+    "opp_growth_50": 9
+  },
+  "rebound_by_status": {
+    "candidate_moved": {
+      "slots": 9,
+      "resolved": 9,
+      "hits": 3,
+      "mean_surplus": 7.804126394912203,
+      "mean_opp_change": -21.743055555555557,
+      "opp_growth_50": 2
+    },
+    "documented_departure": {
+      "slots": 6,
+      "resolved": 6,
+      "hits": 0,
+      "mean_surplus": -16.984612284751652,
+      "mean_opp_change": -11.041666666666666,
+      "opp_growth_50": 1
+    },
+    "documented_retained": {
+      "slots": 14,
+      "resolved": 14,
+      "hits": 4,
+      "mean_surplus": 19.19428019969137,
+      "mean_opp_change": 18.044642857142858,
+      "opp_growth_50": 5
+    },
+    "no_high_peer": {
+      "slots": 3,
+      "resolved": 3,
+      "hits": 1,
+      "mean_surplus": -7.328802499931896,
+      "mean_opp_change": -104.47916666666667,
+      "opp_growth_50": 0
+    },
+    "unknown": {
+      "slots": 1,
+      "resolved": 1,
+      "hits": 0,
+      "mean_surplus": -95.2632906739005,
+      "mean_opp_change": 81,
+      "opp_growth_50": 1
+    }
+  },
+  "season_2025_snapshot": {
+    "season": 2025,
+    "cutoff": "2025-08-25 00:00:00+00:00",
+    "earliest": "2025-08-24 07:14:21+00:00",
+    "latest": "2025-08-24 07:14:21+00:00",
+    "teams": 32,
+    "rows": 225,
+    "digest": "5cbc4d088a05c1c7b047ebdd2bacb480c97aac5849d46fc631fa041d09dd8ef7"
+  },
+  "season_2025_all": {
+    "slots": 21,
+    "resolved": 20,
+    "hits": 5,
+    "mean_surplus": 3.7546927594045996,
+    "mean_opp_change": -25.55,
+    "opp_growth_50": 5
+  },
+  "season_2025_status": {
+    "candidate_moved": {
+      "slots": 3,
+      "resolved": 3,
+      "hits": 1,
+      "mean_surplus": 29.18531117956825,
+      "mean_opp_change": 12,
+      "opp_growth_50": 1
+    },
+    "documented_departure": {
+      "slots": 2,
+      "resolved": 2,
+      "hits": 1,
+      "mean_surplus": -30.324730026854212,
+      "mean_opp_change": -4,
+      "opp_growth_50": 1
+    },
+    "documented_retained": {
+      "slots": 10,
+      "resolved": 10,
+      "hits": 2,
+      "mean_surplus": 33.77839215433108,
+      "mean_opp_change": 16.7,
+      "opp_growth_50": 3
+    },
+    "no_high_peer": {
+      "slots": 6,
+      "resolved": 5,
+      "hits": 1,
+      "mean_surplus": -57.919307968043015,
+      "mean_opp_change": -141.2,
+      "opp_growth_50": 0
+    }
+  },
+  "season_2025_rules": {
+    "vacancy_rb1": {
+      "slots": 2,
+      "resolved": 2,
+      "hits": 1,
+      "mean_surplus": -30.324730026854212,
+      "mean_opp_change": -4,
+      "opp_growth_50": 1
+    },
+    "vacancy_net_positive": {
+      "slots": 2,
+      "resolved": 2,
+      "hits": 1,
+      "mean_surplus": -30.324730026854212,
+      "mean_opp_change": -4,
+      "opp_growth_50": 1
+    },
+    "strict_rebound_vacancy": {
+      "slots": 1,
+      "resolved": 1,
+      "hits": 0,
+      "mean_surplus": -130.30787087565366,
+      "mean_opp_change": -97,
+      "opp_growth_50": 0
+    }
+  },
+  "season_2025_market_top5": {
+    "slots": 5,
+    "resolved": 5,
+    "hits": 1,
+    "mean_surplus": -40.533347235159475,
+    "mean_opp_change": -74.6,
+    "opp_growth_50": 2
+  },
+  "development_2026_snapshot": {
+    "season": 2026,
+    "cutoff": "2026-08-30 00:00:00+00:00",
+    "earliest": "2026-08-29 12:56:08+00:00",
+    "latest": "2026-08-29 12:56:08+00:00",
+    "teams": 32,
+    "rows": 219,
+    "digest": "fba3f08cd63ac14c10eb2f42c28f77cc3f3a467901f3df8ed0e6640c26d5db00"
+  },
+  "development_case": [
+    {
+      "name": "Chuba Hubbard",
+      "pid": "00-0036555",
+      "prior_team": "CAR",
+      "candidate_team": "CAR",
+      "rb_rank": 1,
+      "high_status": "documented_departure",
+      "high_peer_count": 1,
+      "prior_room_opp": 483,
+      "own_prior_opp": 173,
+      "departed_share": 0.5942028985507246,
+      "unresolved_share": 0,
+      "incoming_prior_opp": 15,
+      "net_context_opp": 272,
+      "departure_high_peer_ids": "00-0036139",
+      "departed_player_ids": "00-0036139;00-0036425",
+      "retained_player_ids": "00-0040644",
+      "unresolved_player_ids": ""
+    },
+    {
+      "name": "Chase Brown",
+      "pid": "00-0038597",
+      "prior_team": "CIN",
+      "candidate_team": "CIN",
+      "rb_rank": 1,
+      "high_status": "documented_retained",
+      "high_peer_count": 1,
+      "prior_room_opp": 445,
+      "own_prior_opp": 320,
+      "departed_share": 0,
+      "unresolved_share": 0,
+      "incoming_prior_opp": 0,
+      "net_context_opp": 0,
+      "departure_high_peer_ids": "",
+      "departed_player_ids": "",
+      "retained_player_ids": "00-0033526;00-0036569;00-0039266;00-0040208",
+      "unresolved_player_ids": ""
+    }
+  ],
+  "limits": [
+    "All 2020–25 development seasons reused. Older manual evidence selected for fixed 29 rebound candidates before grading, but retrospective, incomplete and not continuously observed. Documented retained means present on source date, not guaranteed season roster. No peer departure from mere absence.",
+    "2025 all 21 eligible RBs, timestamped provider depth chart, one evaluation year only. Candidate rank is snapshot ordinal, not actual role. Unmatched peer volume unknown; known elsewhere gives a lower bound, not allocated workload.",
+    "Incoming volume uses identified player prior-year opportunities on other teams; no future volume, ignores newcomers without history/rookies and injury status. Net context is descriptive, not guaranteed availability.",
+    "No calibrated probability, no independent test or production promotion. 2026 development case excludes outcomes."
+  ]
+}
