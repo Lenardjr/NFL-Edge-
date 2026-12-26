@@ -1,0 +1,1157 @@
+{
+  "experiment": "FI-DRAFT-014",
+  "status": "EXPLORATORY_REUSED_SEASONS_NO_PROMOTION",
+  "evaluation": [
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "residual_seed": [
+    2020,
+    2021
+  ],
+  "outcome_invariance_passed": true,
+  "model_inputs_receipt": "data/fi_draft_research/allocation-run-51869409314-1.json",
+  "allocation_predictions_sha256": "820b8fd7465c95a6a7a4dd4214ed27498a09cb40a498348f47a407d5bf35a790",
+  "band_edges": [
+    0,
+    24,
+    60,
+    124,
+    10000
+  ],
+  "shrink_pseudocount": 30,
+  "risk_penalty": 0.25,
+  "pair_threshold": 0.6,
+  "metrics": {
+    "all": {
+      "hybrid_direct": {
+        "slots": 195,
+        "resolved": 193,
+        "mae": 66.05703521814549,
+        "raw_mae": 65.21225176621871,
+        "crps": 46.352209253032136,
+        "central60_coverage": 0.538860103626943,
+        "central60_width": 122.03397897958486,
+        "outperform": {
+          "brier": 0.2783962819646894,
+          "forecast": 0.38060048542622243,
+          "observed": 0.5077720207253886,
+          "bins": [
+            {
+              "band": "(-0.001, 0.2]",
+              "n": 3,
+              "forecast": 0.146314023736552,
+              "observed": 1
+            },
+            {
+              "band": "(0.2, 0.4]",
+              "n": 112,
+              "forecast": 0.31863792618033165,
+              "observed": 0.5089285714285714
+            },
+            {
+              "band": "(0.4, 0.6]",
+              "n": 73,
+              "forecast": 0.4661590324601321,
+              "observed": 0.5068493150684932
+            },
+            {
+              "band": "(0.6, 0.8]",
+              "n": 5,
+              "forecast": 0.6599789028528953,
+              "observed": 0.2
+            }
+          ]
+        },
+        "breakout": {
+          "brier": 0.19248534722810265,
+          "forecast": 0.1627294034785834,
+          "observed": 0.25906735751295334,
+          "bins": [
+            {
+              "band": "(-0.001, 0.2]",
+              "n": 131,
+              "forecast": 0.11781127592034568,
+              "observed": 0.20610687022900764
+            },
+            {
+              "band": "(0.2, 0.4]",
+              "n": 60,
+              "forecast": 0.2520181736795809,
+              "observed": 0.36666666666666664
+            },
+            {
+              "band": "(0.4, 0.6]",
+              "n": 2,
+              "forecast": 0.4262036525132262,
+              "observed": 0.5
+            }
+          ]
+        },
+        "bust": {
+          "brier": 0.20826014134776547,
+          "forecast": 0.3335779275954224,
+          "observed": 0.24870466321243523,
+          "bins": [
+            {
+              "band": "(-0.001, 0.2]",
+              "n": 32,
+              "forecast": 0.1617084847326427,
+              "observed": 0.25
+            },
+            {
+              "band": "(0.2, 0.4]",
+              "n": 104,
+              "forecast": 0.29877817344177926,
+              "observed": 0.23076923076923078
+            },
+            {
+              "band": "(0.4, 0.6]",
+              "n": 53,
+              "forecast": 0.4806051787230785,
+              "observed": 0.2830188679245283
+            },
+            {
+              "band": "(0.6, 0.8]",
+              "n": 4,
+              "forecast": 0.6652160010509359,
+              "observed": 0.25
+            }
+          ]
+        }
+      },
+      "hybrid_factor": {
+        "slots": 195,
+        "resolved": 193,
+        "mae": 66.4802321287924,
+        "raw_mae": 66.04918484090159,
+        "crps": 46.60738528601763,
+        "central60_coverage": 0.5233160621761658,
+        "central60_width": 120.1257363323944,
+        "outperform": {
+          "brier": 0.2801897910745823,
+          "forecast": 0.3743312217325781,
+          "observed": 0.5077720207253886,
+          "bins": [
+            {
+              "band": "(-0.001, 0.2]",
+              "n": 9,
+              "forecast": 0.16451131831842508,
+              "observed": 0.5555555555555556
+            },
+            {
+              "band": "(0.2, 0.4]",
+              "n": 117,
+              "forecast": 0.323974957455619,
+              "observed": 0.4700854700854701
+            },
+            {
+              "band": "(0.4, 0.6]",
+              "n": 56,
+              "forecast": 0.4537371122817083,
+              "observed": 0.5714285714285714
+            },
+            {
+              "band": "(0.6, 0.8]",
+              "n": 10,
+              "forecast": 0.6645005470184923,
+              "observed": 0.6
+            },
+            {
+              "band": "(0.8, 1.001]",
+              "n": 1,
+              "forecast": 0.8059701492537314,
+              "observed": 0
+            }
+          ]
+        },
+        "breakout": {
+          "brier": 0.1926076266439035,
+          "forecast": 0.16422748768345025,
+          "observed": 0.25906735751295334,
+          "bins": [
+            {
+              "band": "(-0.001, 0.2]",
+              "n": 137,
+              "forecast": 0.1184885283471501,
+              "observed": 0.1897810218978102
+            },
+            {
+              "band": "(0.2, 0.4]",
+              "n": 50,
+              "forecast": 0.2532562428058155,
+              "observed": 0.4
+            },
+            {
+              "band": "(0.4, 0.6]",
+              "n": 5,
+              "forecast": 0.4387406469979635,
+              "observed": 0.8
+            },
+            {
+              "band": "(0.6, 0.8]",
+              "n": 1,
+              "forecast": 0.6064613640657472,
+              "observed": 0
+            }
+          ]
+        },
+        "bust": {
+          "brier": 0.2117939089617581,
+          "forecast": 0.33444905718059176,
+          "observed": 0.24870466321243523,
+          "bins": [
+            {
+              "band": "(-0.001, 0.2]",
+              "n": 33,
+              "forecast": 0.1568681067019697,
+              "observed": 0.18181818181818182
+            },
+            {
+              "band": "(0.2, 0.4]",
+              "n": 109,
+              "forecast": 0.30999052179313347,
+              "observed": 0.28440366972477066
+            },
+            {
+              "band": "(0.4, 0.6]",
+              "n": 43,
+              "forecast": 0.4728615987877319,
+              "observed": 0.20930232558139536
+            },
+            {
+              "band": "(0.6, 0.8]",
+              "n": 8,
+              "forecast": 0.6562506114206483,
+              "observed": 0.25
+            }
+          ]
+        }
+      },
+      "market": {
+        "slots": 195,
+        "resolved": 193,
+        "mae": 62.466356695176565,
+        "raw_mae": 62.4445211774679,
+        "crps": 43.78038420621862,
+        "central60_coverage": 0.5129533678756477,
+        "central60_width": 121.53304823747881,
+        "outperform": {
+          "brier": 0.25363065131172846,
+          "forecast": 0.41262674580145786,
+          "observed": 0.5077720207253886,
+          "bins": [
+            {
+              "band": "(0.2, 0.4]",
+              "n": 72,
+              "forecast": 0.36091549870950007,
+              "observed": 0.4166666666666667
+            },
+            {
+              "band": "(0.4, 0.6]",
+              "n": 121,
+              "forecast": 0.44339707464956496,
+              "observed": 0.5619834710743802
+            }
+          ]
+        },
+        "breakout": {
+          "brier": 0.1873595873138744,
+          "forecast": 0.17385189680010532,
+          "observed": 0.25906735751295334,
+          "bins": [
+            {
+              "band": "(-0.001, 0.2]",
+              "n": 109,
+              "forecast": 0.11719388140180853,
+              "observed": 0.1651376146788991
+            },
+            {
+              "band": "(0.2, 0.4]",
+              "n": 84,
+              "forecast": 0.2473724167812285,
+              "observed": 0.38095238095238093
+            }
+          ]
+        },
+        "bust": {
+          "brier": 0.19064939999533037,
+          "forecast": 0.28159614663066107,
+          "observed": 0.24870466321243523,
+          "bins": [
+            {
+              "band": "(0.2, 0.4]",
+              "n": 193,
+              "forecast": 0.28159614663066107,
+              "observed": 0.24870466321243523
+            }
+          ]
+        }
+      }
+    },
+    "discounted": {
+      "hybrid_direct": {
+        "slots": 109,
+        "resolved": 108,
+        "mae": 61.1973024950809,
+        "raw_mae": 60.20380370179329,
+        "crps": 43.23082891156342,
+        "central60_coverage": 0.5277777777777778,
+        "central60_width": 113.962338890084,
+        "outperform": {
+          "brier": 0.27441436612943754,
+          "forecast": 0.36952996984180875,
+          "observed": 0.5370370370370371,
+          "bins": [
+            {
+              "band": "(-0.001, 0.2]",
+              "n": 2,
+              "forecast": 0.13486700215672176,
+              "observed": 1
+            },
+            {
+              "band": "(0.2, 0.4]",
+              "n": 64,
+              "forecast": 0.3116651302692425,
+              "observed": 0.46875
+            },
+            {
+              "band": "(0.4, 0.6]",
+              "n": 40,
+              "forecast": 0.4606362885620019,
+              "observed": 0.65
+            },
+            {
+              "band": "(0.6, 0.8]",
+              "n": 2,
+              "forecast": 0.6337414294451538,
+              "observed": 0
+            }
+          ]
+        },
+        "breakout": {
+          "brier": 0.2070479374679045,
+          "forecast": 0.1544253981771061,
+          "observed": 0.26851851851851855,
+          "bins": [
+            {
+              "band": "(-0.001, 0.2]",
+              "n": 82,
+              "forecast": 0.12722039614584402,
+              "observed": 0.23170731707317074
+            },
+            {
+              "band": "(0.2, 0.4]",
+              "n": 26,
+              "forecast": 0.24022578919877877,
+              "observed": 0.38461538461538464
+            }
+          ]
+        },
+        "bust": {
+          "brier": 0.18422269020437484,
+          "forecast": 0.34069382154344974,
+          "observed": 0.25,
+          "bins": [
+            {
+              "band": "(-0.001, 0.2]",
+              "n": 12,
+              "forecast": 0.17829503385468667,
+              "observed": 0
+            },
+            {
+              "band": "(0.2, 0.4]",
+              "n": 65,
+              "forecast": 0.30426185430783853,
+              "observed": 0.23076923076923078
+            },
+            {
+              "band": "(0.4, 0.6]",
+              "n": 29,
+              "forecast": 0.46664543765927374,
+              "observed": 0.3793103448275862
+            },
+            {
+              "band": "(0.6, 0.8]",
+              "n": 2,
+              "forecast": 0.6728270491539426,
+              "observed": 0.5
+            }
+          ]
+        }
+      },
+      "hybrid_factor": {
+        "slots": 109,
+        "resolved": 108,
+        "mae": 61.33756239083855,
+        "raw_mae": 60.533400334944645,
+        "crps": 43.34238250396444,
+        "central60_coverage": 0.5277777777777778,
+        "central60_width": 111.32188064903079,
+        "outperform": {
+          "brier": 0.27746737439883173,
+          "forecast": 0.35374065721878933,
+          "observed": 0.5370370370370371,
+          "bins": [
+            {
+              "band": "(-0.001, 0.2]",
+              "n": 8,
+              "forecast": 0.1685766267793218,
+              "observed": 0.5
+            },
+            {
+              "band": "(0.2, 0.4]",
+              "n": 69,
+              "forecast": 0.3233472919961574,
+              "observed": 0.4492753623188406
+            },
+            {
+              "band": "(0.4, 0.6]",
+              "n": 29,
+              "forecast": 0.45718715101122254,
+              "observed": 0.7586206896551724
+            },
+            {
+              "band": "(0.6, 0.8]",
+              "n": 2,
+              "forecast": 0.6429937191671833,
+              "observed": 0.5
+            }
+          ]
+        },
+        "breakout": {
+          "brier": 0.208337545801089,
+          "forecast": 0.15318794078616357,
+          "observed": 0.26851851851851855,
+          "bins": [
+            {
+              "band": "(-0.001, 0.2]",
+              "n": 82,
+              "forecast": 0.12609384491469763,
+              "observed": 0.2073170731707317
+            },
+            {
+              "band": "(0.2, 0.4]",
+              "n": 26,
+              "forecast": 0.23863855084232538,
+              "observed": 0.46153846153846156
+            }
+          ]
+        },
+        "bust": {
+          "brier": 0.18452425410295079,
+          "forecast": 0.34080883803561846,
+          "observed": 0.25,
+          "bins": [
+            {
+              "band": "(-0.001, 0.2]",
+              "n": 12,
+              "forecast": 0.17544017675575863,
+              "observed": 0
+            },
+            {
+              "band": "(0.2, 0.4]",
+              "n": 70,
+              "forecast": 0.3154046232773628,
+              "observed": 0.2571428571428571
+            },
+            {
+              "band": "(0.4, 0.6]",
+              "n": 23,
+              "forecast": 0.46373925216845185,
+              "observed": 0.30434782608695654
+            },
+            {
+              "band": "(0.6, 0.8]",
+              "n": 3,
+              "forecast": 0.6525819858293006,
+              "observed": 0.6666666666666666
+            }
+          ]
+        }
+      },
+      "market": {
+        "slots": 109,
+        "resolved": 108,
+        "mae": 61.22872931715671,
+        "raw_mae": 60.67264353801949,
+        "crps": 42.672428332194876,
+        "central60_coverage": 0.48148148148148145,
+        "central60_width": 115.04091890267802,
+        "outperform": {
+          "brier": 0.25860880502755695,
+          "forecast": 0.4340423075341572,
+          "observed": 0.5370370370370371,
+          "bins": [
+            {
+              "band": "(0.2, 0.4]",
+              "n": 18,
+              "forecast": 0.387922358015816,
+              "observed": 0.5
+            },
+            {
+              "band": "(0.4, 0.6]",
+              "n": 90,
+              "forecast": 0.4432662974378254,
+              "observed": 0.5444444444444444
+            }
+          ]
+        },
+        "breakout": {
+          "brier": 0.20477558710020832,
+          "forecast": 0.17892637192196686,
+          "observed": 0.26851851851851855,
+          "bins": [
+            {
+              "band": "(-0.001, 0.2]",
+              "n": 69,
+              "forecast": 0.14395353114688983,
+              "observed": 0.2318840579710145
+            },
+            {
+              "band": "(0.2, 0.4]",
+              "n": 39,
+              "forecast": 0.2408013979086416,
+              "observed": 0.3333333333333333
+            }
+          ]
+        },
+        "bust": {
+          "brier": 0.19081406261904202,
+          "forecast": 0.26220095188372144,
+          "observed": 0.25,
+          "bins": [
+            {
+              "band": "(0.2, 0.4]",
+              "n": 108,
+              "forecast": 0.26220095188372144,
+              "observed": 0.25
+            }
+          ]
+        }
+      }
+    }
+  },
+  "watchlist": {
+    "hybrid_direct": {
+      "market_order": {
+        "slots": 20,
+        "resolved": 20,
+        "breakouts": 7,
+        "busts": 5,
+        "mean_surplus": -0.2790962446891285,
+        "mean_points": 192.35999999999999,
+        "mean_adp": 34.1
+      },
+      "expected_surplus": {
+        "slots": 20,
+        "resolved": 20,
+        "breakouts": 6,
+        "busts": 0,
+        "mean_surplus": 33.591735705089256,
+        "mean_points": 169.788,
+        "mean_adp": 90.69000000000001
+      },
+      "breakout_probability": {
+        "slots": 20,
+        "resolved": 20,
+        "breakouts": 6,
+        "busts": 3,
+        "mean_surplus": 10.970544064370582,
+        "mean_points": 158.733,
+        "mean_adp": 74.535
+      },
+      "risk_adjusted_surplus": {
+        "slots": 20,
+        "resolved": 20,
+        "breakouts": 6,
+        "busts": 0,
+        "mean_surplus": 33.591735705089256,
+        "mean_points": 169.788,
+        "mean_adp": 90.69000000000001
+      }
+    },
+    "hybrid_factor": {
+      "market_order": {
+        "slots": 20,
+        "resolved": 20,
+        "breakouts": 7,
+        "busts": 5,
+        "mean_surplus": -0.2790962446891285,
+        "mean_points": 192.35999999999999,
+        "mean_adp": 34.1
+      },
+      "expected_surplus": {
+        "slots": 20,
+        "resolved": 20,
+        "breakouts": 7,
+        "busts": 0,
+        "mean_surplus": 39.918603155183334,
+        "mean_points": 178.48300000000003,
+        "mean_adp": 87.53
+      },
+      "breakout_probability": {
+        "slots": 20,
+        "resolved": 20,
+        "breakouts": 7,
+        "busts": 3,
+        "mean_surplus": 22.67354519458339,
+        "mean_points": 172.08300000000003,
+        "mean_adp": 72.33500000000001
+      },
+      "risk_adjusted_surplus": {
+        "slots": 20,
+        "resolved": 20,
+        "breakouts": 7,
+        "busts": 0,
+        "mean_surplus": 39.918603155183334,
+        "mean_points": 178.48300000000003,
+        "mean_adp": 87.53
+      }
+    },
+    "market": {
+      "market_order": {
+        "slots": 20,
+        "resolved": 20,
+        "breakouts": 7,
+        "busts": 5,
+        "mean_surplus": -0.2790962446891285,
+        "mean_points": 192.35999999999999,
+        "mean_adp": 34.1
+      },
+      "expected_surplus": {
+        "slots": 20,
+        "resolved": 20,
+        "breakouts": 4,
+        "busts": 7,
+        "mean_surplus": 6.8023706536044894,
+        "mean_points": 151.01100000000002,
+        "mean_adp": 81.1
+      },
+      "breakout_probability": {
+        "slots": 20,
+        "resolved": 20,
+        "breakouts": 3,
+        "busts": 8,
+        "mean_surplus": -23.032135002638576,
+        "mean_points": 148.72,
+        "mean_adp": 51.31
+      },
+      "risk_adjusted_surplus": {
+        "slots": 20,
+        "resolved": 20,
+        "breakouts": 4,
+        "busts": 7,
+        "mean_surplus": 6.8023706536044894,
+        "mean_points": 151.01100000000002,
+        "mean_adp": 81.1
+      }
+    }
+  },
+  "matched_watchlist": [
+    {
+      "model": "hybrid_direct",
+      "policy": "hybrid",
+      "slots": 20,
+      "resolved": 20,
+      "breakouts": 6,
+      "busts": 0,
+      "mean_surplus": 33.591735705089256,
+      "mean_points": 169.788,
+      "mean_adp": 90.69,
+      "by_year": {
+        "2022": -17.3774872149259,
+        "2023": 64.88367786876988,
+        "2024": 32.27568936598652,
+        "2025": 54.58506280052652
+      }
+    },
+    {
+      "model": "hybrid_direct",
+      "policy": "matched_market",
+      "slots": 20,
+      "resolved": 20,
+      "breakouts": 5,
+      "busts": 3,
+      "mean_surplus": 29.537929202532602,
+      "mean_points": 161.33800000000002,
+      "mean_adp": 97.625,
+      "by_year": {
+        "2022": 17.27221831924629,
+        "2023": 16.974335530852976,
+        "2024": 74.36425567949223,
+        "2025": 9.540907280538903
+      }
+    },
+    {
+      "model": "hybrid_factor",
+      "policy": "hybrid",
+      "slots": 20,
+      "resolved": 20,
+      "breakouts": 7,
+      "busts": 0,
+      "mean_surplus": 39.918603155183334,
+      "mean_points": 178.48300000000003,
+      "mean_adp": 87.53,
+      "by_year": {
+        "2022": 2.639609728180747,
+        "2023": 61.993283747323176,
+        "2024": 41.52227455466694,
+        "2025": 53.51924459056246
+      }
+    },
+    {
+      "model": "hybrid_factor",
+      "policy": "matched_market",
+      "slots": 20,
+      "resolved": 20,
+      "breakouts": 4,
+      "busts": 2,
+      "mean_surplus": 30.304332370426813,
+      "mean_points": 164.89300000000003,
+      "mean_adp": 94.36999999999999,
+      "by_year": {
+        "2022": 17.634020644310556,
+        "2023": 13.923213547637591,
+        "2024": 49.75174987966449,
+        "2025": 39.90834541009462
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "model": "hybrid_direct",
+      "cohort": "near",
+      "slots": 619,
+      "resolved": 619,
+      "cheap_win_rate": 0.3974151857835218,
+      "pair_brier": 0.2602452987794489,
+      "mean_pwin": 0.41518084755930135,
+      "market_accuracy": 0.6025848142164781,
+      "mean": {
+        "overrides": 121,
+        "wins": 38,
+        "losses": 83,
+        "mean_gain": -8.038513731825525,
+        "mean_override_gain": -41.122644628099174,
+        "big_wins": 22,
+        "big_losses": 58,
+        "by_year": {
+          "2022": -15.384516129032258,
+          "2023": 1.997222222222222,
+          "2024": -12.47435582822086,
+          "2025": -2.9253968253968257
+        }
+      },
+      "risk60": {
+        "overrides": 26,
+        "wins": 4,
+        "losses": 22,
+        "mean_gain": -4.301680129240711,
+        "mean_override_gain": -102.41307692307693,
+        "big_wins": 2,
+        "big_losses": 17,
+        "by_year": {
+          "2022": -6.976559139784945,
+          "2023": 0,
+          "2024": -3.2672392638036807,
+          "2025": -6.607460317460318
+        }
+      }
+    },
+    {
+      "model": "hybrid_direct",
+      "cohort": "round2_wide",
+      "slots": 768,
+      "resolved": 762,
+      "cheap_win_rate": 0.24540682414698162,
+      "pair_brier": 0.19698062533279306,
+      "mean_pwin": 0.2860641633394877,
+      "market_accuracy": 0.7545931758530183,
+      "mean": {
+        "overrides": 10,
+        "wins": 1,
+        "losses": 9,
+        "mean_gain": -1.0023359580052495,
+        "mean_override_gain": -76.378,
+        "big_wins": 0,
+        "big_losses": 7,
+        "by_year": {
+          "2022": -0.2014999999999999,
+          "2023": -0.590391061452514,
+          "2024": -2.4712,
+          "2025": 0
+        }
+      },
+      "risk60": {
+        "overrides": 1,
+        "wins": 0,
+        "losses": 1,
+        "mean_gain": -0.03464566929133863,
+        "mean_override_gain": -26.400000000000034,
+        "big_wins": 0,
+        "big_losses": 0,
+        "by_year": {
+          "2022": 0,
+          "2023": 0,
+          "2024": -0.10560000000000014,
+          "2025": 0
+        }
+      }
+    },
+    {
+      "model": "hybrid_factor",
+      "cohort": "near",
+      "slots": 619,
+      "resolved": 619,
+      "cheap_win_rate": 0.3974151857835218,
+      "pair_brier": 0.2652210779675948,
+      "mean_pwin": 0.4117985513405615,
+      "market_accuracy": 0.6025848142164781,
+      "mean": {
+        "overrides": 140,
+        "wins": 50,
+        "losses": 90,
+        "mean_gain": -7.1124717285945085,
+        "mean_override_gain": -31.447285714285712,
+        "big_wins": 31,
+        "big_losses": 64,
+        "by_year": {
+          "2022": -14.493225806451614,
+          "2023": 8.087083333333332,
+          "2024": -16.19398773006135,
+          "2025": -1.8396825396825398
+        }
+      },
+      "risk60": {
+        "overrides": 41,
+        "wins": 10,
+        "losses": 31,
+        "mean_gain": -4.324943457189015,
+        "mean_override_gain": -65.29609756097562,
+        "big_wins": 5,
+        "big_losses": 23,
+        "by_year": {
+          "2022": -9.961720430107526,
+          "2023": -1.0494444444444446,
+          "2024": -1.9191411042944788,
+          "2025": -2.8596825396825403
+        }
+      }
+    },
+    {
+      "model": "hybrid_factor",
+      "cohort": "round2_wide",
+      "slots": 768,
+      "resolved": 762,
+      "cheap_win_rate": 0.24540682414698162,
+      "pair_brier": 0.2027794130026402,
+      "mean_pwin": 0.28947461468653735,
+      "market_accuracy": 0.7545931758530183,
+      "mean": {
+        "overrides": 21,
+        "wins": 3,
+        "losses": 18,
+        "mean_gain": -2.089002624671916,
+        "mean_override_gain": -75.8009523809524,
+        "big_wins": 1,
+        "big_losses": 15,
+        "by_year": {
+          "2022": -0.49399999999999994,
+          "2023": -0.34547486033519553,
+          "2024": -4.818800000000001,
+          "2025": -1.702857142857143
+        }
+      },
+      "risk60": {
+        "overrides": 3,
+        "wins": 0,
+        "losses": 3,
+        "mean_gain": -0.24881889763779536,
+        "mean_override_gain": -63.20000000000002,
+        "big_wins": 0,
+        "big_losses": 2,
+        "by_year": {
+          "2022": 0,
+          "2023": 0,
+          "2024": -0.7584000000000002,
+          "2025": 0
+        }
+      }
+    },
+    {
+      "model": "market",
+      "cohort": "near",
+      "slots": 619,
+      "resolved": 619,
+      "cheap_win_rate": 0.3974151857835218,
+      "pair_brier": 0.23934883085089242,
+      "mean_pwin": 0.4217306455019282,
+      "market_accuracy": 0.6025848142164781,
+      "mean": {
+        "overrides": 19,
+        "wins": 12,
+        "losses": 7,
+        "mean_gain": 1.4961550888529882,
+        "mean_override_gain": 48.743157894736825,
+        "big_wins": 9,
+        "big_losses": 5,
+        "by_year": {
+          "2022": 3.4108602150537632,
+          "2023": -2.3347222222222226,
+          "2024": 2.488343558282209,
+          "2025": 1.764285714285714
+        }
+      },
+      "risk60": {
+        "overrides": 0,
+        "wins": 0,
+        "losses": 0,
+        "mean_gain": 0,
+        "mean_override_gain": null,
+        "big_wins": 0,
+        "big_losses": 0,
+        "by_year": {
+          "2022": 0,
+          "2023": 0,
+          "2024": 0,
+          "2025": 0
+        }
+      }
+    },
+    {
+      "model": "market",
+      "cohort": "round2_wide",
+      "slots": 768,
+      "resolved": 762,
+      "cheap_win_rate": 0.24540682414698162,
+      "pair_brier": 0.1850803353333608,
+      "mean_pwin": 0.2546368320599452,
+      "market_accuracy": 0.7545931758530183,
+      "mean": {
+        "overrides": 0,
+        "wins": 0,
+        "losses": 0,
+        "mean_gain": 0,
+        "mean_override_gain": null,
+        "big_wins": 0,
+        "big_losses": 0,
+        "by_year": {
+          "2022": 0,
+          "2023": 0,
+          "2024": 0,
+          "2025": 0
+        }
+      },
+      "risk60": {
+        "overrides": 0,
+        "wins": 0,
+        "losses": 0,
+        "mean_gain": 0,
+        "mean_override_gain": null,
+        "big_wins": 0,
+        "big_losses": 0,
+        "by_year": {
+          "2022": 0,
+          "2023": 0,
+          "2024": 0,
+          "2025": 0
+        }
+      }
+    }
+  ],
+  "packages": [
+    {
+      "format": "12_standard",
+      "policy": "hybrid_mean",
+      "states": 144,
+      "common": 134,
+      "average_points": 405.4844776119403,
+      "market_points": 429.7228358208955,
+      "gain": -24.238358208955226,
+      "win_rate": 0.31343283582089554,
+      "tie_rate": 0.26865671641791045,
+      "by_year": {
+        "2022": -115.25833333333331,
+        "2023": 34.09888888888889,
+        "2024": -8.411538461538479,
+        "2025": -2.9861111111111205
+      }
+    },
+    {
+      "format": "12_standard",
+      "policy": "hybrid_risk",
+      "states": 144,
+      "common": 134,
+      "average_points": 414.65746268656716,
+      "market_points": 429.7228358208955,
+      "gain": -15.065373134328361,
+      "win_rate": 0.3880597014925373,
+      "tie_rate": 0.1865671641791045,
+      "by_year": {
+        "2022": -117.80277777777776,
+        "2023": 64.95944444444444,
+        "2024": -0.34230769230771113,
+        "2025": -2.9861111111111205
+      }
+    },
+    {
+      "format": "12_standard",
+      "policy": "always_rb_now",
+      "states": 144,
+      "common": 134,
+      "average_points": 442.6002985074627,
+      "market_points": 429.7228358208955,
+      "gain": 12.877462686567164,
+      "win_rate": 0.2537313432835821,
+      "tie_rate": 0.6268656716417911,
+      "by_year": {
+        "2022": 2.455555555555555,
+        "2023": 2.6522222222222243,
+        "2024": -48.67692307692308,
+        "2025": 77.98055555555555
+      }
+    },
+    {
+      "format": "12_standard",
+      "policy": "always_rec_now",
+      "states": 144,
+      "common": 134,
+      "average_points": 429.6194029850746,
+      "market_points": 429.7228358208955,
+      "gain": -0.10343283582088969,
+      "win_rate": 0.23880597014925373,
+      "tie_rate": 0.4925373134328358,
+      "by_year": {
+        "2022": -10.894444444444419,
+        "2023": 34.07888888888888,
+        "2024": -15.696153846153852,
+        "2025": -12.233333333333329
+      }
+    },
+    {
+      "format": "12_standard",
+      "policy": "hybrid_mean",
+      "states": 144,
+      "choose_wait": 76,
+      "resolved": 134
+    },
+    {
+      "format": "12_standard",
+      "policy": "hybrid_risk",
+      "states": 144,
+      "choose_wait": 84,
+      "resolved": 134
+    },
+    {
+      "format": "12_standard",
+      "policy": "market_mean",
+      "states": 144,
+      "choose_wait": 54,
+      "resolved": 142
+    },
+    {
+      "format": "8_combined",
+      "policy": "hybrid_mean",
+      "states": 96,
+      "common": 89,
+      "average_points": 458.3723595505619,
+      "market_points": 485.6408988764045,
+      "gain": -27.268539325842692,
+      "win_rate": 0.2247191011235955,
+      "tie_rate": 0.3595505617977528,
+      "by_year": {
+        "2022": -85.90833333333335,
+        "2023": 47.3175,
+        "2024": -31.083529411764697,
+        "2025": -40.51249999999999
+      }
+    },
+    {
+      "format": "8_combined",
+      "policy": "hybrid_risk",
+      "states": 96,
+      "common": 89,
+      "average_points": 446.6903370786516,
+      "market_points": 485.6408988764045,
+      "gain": -38.950561797752805,
+      "win_rate": 0.25842696629213485,
+      "tie_rate": 0.25842696629213485,
+      "by_year": {
+        "2022": -155.89583333333334,
+        "2023": 55.99666666666667,
+        "2024": -5.689411764705881,
+        "2025": -40.51249999999999
+      }
+    },
+    {
+      "format": "8_combined",
+      "policy": "always_rb_now",
+      "states": 96,
+      "common": 89,
+      "average_points": 462.1267415730337,
+      "market_points": 485.6408988764045,
+      "gain": -23.51415730337079,
+      "win_rate": 0.011235955056179775,
+      "tie_rate": 0.8426966292134831,
+      "by_year": {
+        "2022": 0,
+        "2023": -18.190000000000005,
+        "2024": -14.352941176470582,
+        "2025": -58.84166666666666
+      }
+    },
+    {
+      "format": "8_combined",
+      "policy": "always_rec_now",
+      "states": 96,
+      "common": 89,
+      "average_points": 516.6966292134831,
+      "market_points": 485.6408988764045,
+      "gain": 31.055730337078653,
+      "win_rate": 0.47191011235955055,
+      "tie_rate": 0.30337078651685395,
+      "by_year": {
+        "2022": 4.5099999999999865,
+        "2023": 116.7891666666667,
+        "2024": -60.471764705882364,
+        "2025": 36.699999999999996
+      }
+    },
+    {
+      "format": "8_combined",
+      "policy": "hybrid_mean",
+      "states": 96,
+      "choose_wait": 28,
+      "resolved": 93
+    },
+    {
+      "format": "8_combined",
+      "policy": "hybrid_risk",
+      "states": 96,
+      "choose_wait": 29,
+      "resolved": 93
+    },
+    {
+      "format": "8_combined",
+      "policy": "market_mean",
+      "states": 96,
+      "choose_wait": 17,
+      "resolved": 96
+    }
+  ],
+  "package_draws": 48,
+  "package_reps": 3,
+  "package_seed": 20261225,
+  "limitations": [
+    "All years reused; initial residual sample only two seasons, no unseen validation.",
+    "Marginal empirical residual distributions with 30 pooled pseudo-observations; clipped at zero, no injury diagnosis, no true parametric certainty.",
+    "Outperform = points above prior-fit market, bust = at least 50 points below; not medical or actual ESPN rankings. Breakout = >=200 and >=50 above market.",
+    "Pair probability assumes independent player residual draws; pair rows share outcomes and are not independent observations. No inferential claims.",
+    "Synthetic round-two board from noisy 12-team archival ADP; opponent roster constraints absent, availability not validated against actual drafts. 48 inner draws; two-pick sum only, not weekly starters or league wins.",
+    "Risk coefficient and probability threshold chosen for transparent sensitivity, not calibrated to user utility. Market uses same residual method and broad coverage; missing RB history uses market fallback; unresolved outcomes not zero-filled.",
+    "No 2026 outcomes used, no customer/production promotion."
+  ]
+}
