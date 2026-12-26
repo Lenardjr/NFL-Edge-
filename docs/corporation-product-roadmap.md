@@ -12,6 +12,16 @@ Help a fantasy manager make defensible decisions before and during a season: exp
 - Trade Desk: league-specific roster and replacement impact, trade comparisons, uncertainty.
 - Research/track record: point-in-time predictions, baselines, resolved outcomes, sample sizes, calibration and missed calls. Keep the public track record honest.
 
+## Draft IQ feature — Scare Factor (weekly game-breaking upside)
+User objective: identify players whose weekly ceiling makes an opponent nervous, including inexpensive emerging players, rather than only ranking established stars by season totals.
+- Estimate weekly PPR scoring distributions, 20/25/30/40+ point game probabilities, expected boom weeks, floor and low-score frequency, and a high-percentile ceiling (e.g., p90). Separate probability conditional on participation from unconditional weekly value, with missed games/uncertain status handled explicitly.
+- Normalize relative to position and league scoring/settings; raw 30/40 PPR thresholds are illustrative for full PPR, not universal. Distinguish reliable elite ceiling from rare boom-or-bust volatility.
+- Test predictors known before the draft: prior weekly ceilings and frequency, touch/target share, red-zone opportunities, explosive plays, role and usage trend, team offense, QB/coordinator/competition change when provenance supports it. Include uncertainty for rookies and players with small samples.
+- Compare ceiling expectation against acquisition cost (ADP/auction dollars) and position/league replacement value. Flag affordable potential matchup-winners, not just expensive elite players. Keep highest-ceiling tier separate from best ceiling-per-cost tier.
+- Validate using walk-forward historical weekly outcomes and later frozen prospective predictions. Compare against prior-year boom rates and ADP/position benchmarks; assess calibration, expected vs observed boom counts and price-matched lift. Do not equate one past 40-point week with repeatable upside.
+- Eventually assess incremental matchup win impact given the actual roster, opposing lineup and scoring settings, retaining floor, availability and correlation of player outcomes. Do not claim actual win probability until independently validated.
+- Display evidence and uncertainty; use watchlist tags until validated. This is a planned research/product capability, not a deployed score.
+
 ## Delivery stages
 1. Research and reproducibility: preserve verified inputs, training cutoffs, tests, and versioned evidence. Established baselines remain the default where experimental policies fail.
 2. Frozen prospective validation: choose primary criteria and eligible populations in advance; log every prediction before deadlines, including abstentions. Evaluate one truly unseen completed season and ongoing weekly replay where available. No retuning on the holdout.
