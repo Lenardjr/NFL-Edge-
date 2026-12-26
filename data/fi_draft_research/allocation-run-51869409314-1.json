@@ -1,0 +1,1162 @@
+{
+  "experiment": "FI-DRAFT-013",
+  "status": "EXPLORATORY_REUSED_SEASONS_NO_PROMOTION",
+  "evaluation": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "models": {
+    "market_factor": [
+      "market",
+      "log_adp"
+    ],
+    "history_factor": [
+      "recent_records",
+      "recent_opp_rate",
+      "recent_non_td_eff",
+      "recent_td_eff",
+      "peak_records",
+      "peak_opp_rate",
+      "point_drop",
+      "late_opp_change",
+      "draft_age",
+      "recent_off_games",
+      "recent_mean_off_share",
+      "recent_reserve_games"
+    ],
+    "hybrid_factor": [
+      "market",
+      "log_adp",
+      "recent_records",
+      "recent_opp_rate",
+      "recent_non_td_eff",
+      "recent_td_eff",
+      "peak_records",
+      "peak_opp_rate",
+      "point_drop",
+      "late_opp_change",
+      "draft_age",
+      "recent_off_games",
+      "recent_mean_off_share",
+      "recent_reserve_games"
+    ],
+    "hybrid_room_factor": [
+      "market",
+      "log_adp",
+      "recent_records",
+      "recent_opp_rate",
+      "recent_non_td_eff",
+      "recent_td_eff",
+      "peak_records",
+      "peak_opp_rate",
+      "point_drop",
+      "late_opp_change",
+      "draft_age",
+      "recent_off_games",
+      "recent_mean_off_share",
+      "recent_reserve_games",
+      "team_rb_opp",
+      "own_prior_room_share",
+      "trade_departed_share",
+      "trade_incoming_opp",
+      "drafted_peer_top100"
+    ],
+    "hybrid_snap_factor": [
+      "market",
+      "log_adp",
+      "recent_records",
+      "recent_opp_rate",
+      "recent_non_td_eff",
+      "recent_td_eff",
+      "peak_records",
+      "peak_opp_rate",
+      "point_drop",
+      "late_opp_change",
+      "draft_age",
+      "recent_off_games",
+      "recent_mean_off_share",
+      "recent_reserve_games",
+      "team_rb_opp",
+      "own_prior_room_share",
+      "trade_departed_share",
+      "trade_incoming_opp",
+      "drafted_peer_top100"
+    ],
+    "hybrid_direct": [
+      "market",
+      "log_adp",
+      "recent_records",
+      "recent_opp_rate",
+      "recent_non_td_eff",
+      "recent_td_eff",
+      "peak_records",
+      "peak_opp_rate",
+      "point_drop",
+      "late_opp_change",
+      "draft_age",
+      "recent_off_games",
+      "recent_mean_off_share",
+      "recent_reserve_games",
+      "team_rb_opp",
+      "own_prior_room_share",
+      "trade_departed_share",
+      "trade_incoming_opp",
+      "drafted_peer_top100"
+    ]
+  },
+  "alpha": 10,
+  "train_coverage": [
+    {
+      "season": 2020,
+      "train": 93,
+      "snap_train": 93,
+      "test": 52
+    },
+    {
+      "season": 2021,
+      "train": 144,
+      "snap_train": 144,
+      "test": 57
+    },
+    {
+      "season": 2022,
+      "train": 200,
+      "snap_train": 200,
+      "test": 42
+    },
+    {
+      "season": 2023,
+      "train": 242,
+      "snap_train": 241,
+      "test": 52
+    },
+    {
+      "season": 2024,
+      "train": 294,
+      "snap_train": 293,
+      "test": 51
+    },
+    {
+      "season": 2025,
+      "train": 344,
+      "snap_train": 343,
+      "test": 50
+    }
+  ],
+  "metrics": {
+    "all_prior_history": {
+      "history_factor": {
+        "slots": 304,
+        "resolved": 300,
+        "points_mae": 66.60137251838131,
+        "points_bias": -3.1027666311549185,
+        "opp_n": 300,
+        "opp_mae": 75.9729269572653,
+        "opp_bias": -5.608278660397066,
+        "recorded_games_mae": 3.129758616881097,
+        "offensive_games_mae": null,
+        "snap_share_mae": null,
+        "snap_qualified_n": 0,
+        "by_year": {
+          "2020": 71.25544807196688,
+          "2021": 53.94614791233362,
+          "2022": 74.70806580661338,
+          "2023": 63.93157639539738,
+          "2024": 71.15117114009172,
+          "2025": 67.46245565939569
+        }
+      },
+      "hybrid_direct": {
+        "slots": 304,
+        "resolved": 300,
+        "points_mae": 63.30587659356154,
+        "points_bias": 1.664943402140224,
+        "opp_n": 300,
+        "opp_mae": 70.32095730550515,
+        "opp_bias": 0.44460909525562026,
+        "recorded_games_mae": null,
+        "offensive_games_mae": null,
+        "snap_share_mae": null,
+        "snap_qualified_n": 0,
+        "by_year": {
+          "2020": 67.29357366298272,
+          "2021": 53.104038042430886,
+          "2022": 65.37851833698096,
+          "2023": 63.12472231560541,
+          "2024": 67.12264622717846,
+          "2025": 65.33569283584913
+        }
+      },
+      "hybrid_factor": {
+        "slots": 304,
+        "resolved": 300,
+        "points_mae": 63.01582021225334,
+        "points_bias": -2.257052267618977,
+        "opp_n": 300,
+        "opp_mae": 70.15495849042335,
+        "opp_bias": -4.933060032791857,
+        "recorded_games_mae": 3.12376924762785,
+        "offensive_games_mae": null,
+        "snap_share_mae": null,
+        "snap_qualified_n": 0,
+        "by_year": {
+          "2020": 65.46069248666637,
+          "2021": 50.33496558146442,
+          "2022": 67.29559783793631,
+          "2023": 62.926735536431345,
+          "2024": 70.59113667228807,
+          "2025": 63.65980578758873
+        }
+      },
+      "hybrid_room_factor": {
+        "slots": 304,
+        "resolved": 300,
+        "points_mae": 63.600972645657954,
+        "points_bias": -2.1748840409033057,
+        "opp_n": 300,
+        "opp_mae": 71.08461010303213,
+        "opp_bias": -4.575748973556668,
+        "recorded_games_mae": 3.1461516842199093,
+        "offensive_games_mae": null,
+        "snap_share_mae": null,
+        "snap_qualified_n": 0,
+        "by_year": {
+          "2020": 67.24355852024888,
+          "2021": 51.24163046879698,
+          "2022": 67.3476704331076,
+          "2023": 62.639774003820555,
+          "2024": 69.99135465969,
+          "2025": 65.22246660282394
+        }
+      },
+      "hybrid_snap_factor": {
+        "slots": 304,
+        "resolved": 300,
+        "points_mae": 63.6411554252077,
+        "points_bias": -1.8401212690829531,
+        "opp_n": 300,
+        "opp_mae": 71.10459078125142,
+        "opp_bias": -4.126817811750158,
+        "recorded_games_mae": null,
+        "offensive_games_mae": 3.0943654754242798,
+        "snap_share_mae": 0.10186516026870172,
+        "snap_qualified_n": 299,
+        "by_year": {
+          "2020": 67.55685613576958,
+          "2021": 51.490818074029185,
+          "2022": 68.50667286807975,
+          "2023": 62.26680358338747,
+          "2024": 69.10174377631692,
+          "2025": 65.1677534057364
+        }
+      },
+      "market": {
+        "slots": 304,
+        "resolved": 300,
+        "points_mae": 60.24584673438623,
+        "points_bias": 2.4036972773427747,
+        "opp_n": 0,
+        "opp_mae": null,
+        "opp_bias": null,
+        "recorded_games_mae": null,
+        "offensive_games_mae": null,
+        "snap_share_mae": null,
+        "snap_qualified_n": 0,
+        "by_year": {
+          "2020": 62.217284433474276,
+          "2021": 50.872855838524586,
+          "2022": 56.560270437004505,
+          "2023": 66.03671320008515,
+          "2024": 62.25316392680202,
+          "2025": 63.87130502352219
+        }
+      },
+      "market_factor": {
+        "slots": 304,
+        "resolved": 300,
+        "points_mae": 62.44087560841782,
+        "points_bias": 2.451934438094566,
+        "opp_n": 300,
+        "opp_mae": 69.5886929287281,
+        "opp_bias": -2.7383861981714834,
+        "recorded_games_mae": 3.080515072165826,
+        "offensive_games_mae": null,
+        "snap_share_mae": null,
+        "snap_qualified_n": 0,
+        "by_year": {
+          "2020": 68.9767121999738,
+          "2021": 53.483815514237946,
+          "2022": 55.82982943816831,
+          "2023": 64.19961642182619,
+          "2024": 67.44450670155086,
+          "2025": 64.56935645130174
+        }
+      },
+      "prior_season": {
+        "slots": 304,
+        "resolved": 300,
+        "points_mae": 76.03484583333334,
+        "points_bias": 15.478712499999999,
+        "opp_n": 300,
+        "opp_mae": 84.554375,
+        "opp_bias": 14.766875,
+        "recorded_games_mae": 3.67,
+        "offensive_games_mae": null,
+        "snap_share_mae": null,
+        "snap_qualified_n": 0,
+        "by_year": {
+          "2020": 85.47875,
+          "2021": 73.97138392857144,
+          "2022": 77.7195238095238,
+          "2023": 77.17653846153846,
+          "2024": 76.756,
+          "2025": 65.17224489795919
+        }
+      }
+    },
+    "discounted": {
+      "history_factor": {
+        "slots": 168,
+        "resolved": 166,
+        "points_mae": 58.60635497694874,
+        "points_bias": 3.6945406547599364,
+        "opp_n": 166,
+        "opp_mae": 70.71782678229019,
+        "opp_bias": 0.5203958900233607,
+        "recorded_games_mae": 2.8584215011167142,
+        "offensive_games_mae": null,
+        "snap_share_mae": null,
+        "snap_qualified_n": 0,
+        "by_year": {
+          "2020": 64.6064111239893,
+          "2021": 46.6930354567834,
+          "2022": 63.52616119243447,
+          "2023": 63.82435342113642,
+          "2024": 59.25485135431418,
+          "2025": 52.145400002554005
+        }
+      },
+      "hybrid_direct": {
+        "slots": 168,
+        "resolved": 166,
+        "points_mae": 57.24481626005721,
+        "points_bias": -1.5850572717896594,
+        "opp_n": 166,
+        "opp_mae": 68.46406161394505,
+        "opp_bias": -3.765883743696899,
+        "recorded_games_mae": null,
+        "offensive_games_mae": null,
+        "snap_share_mae": null,
+        "snap_qualified_n": 0,
+        "by_year": {
+          "2020": 55.01687114321836,
+          "2021": 48.671876912190235,
+          "2022": 59.62758463148606,
+          "2023": 65.64761331888059,
+          "2024": 57.95047222763555,
+          "2025": 55.53893469689723
+        }
+      },
+      "hybrid_factor": {
+        "slots": 168,
+        "resolved": 166,
+        "points_mae": 56.897414958001555,
+        "points_bias": -5.505060179779594,
+        "opp_n": 166,
+        "opp_mae": 68.12237053107387,
+        "opp_bias": -9.363278605639112,
+        "recorded_games_mae": 2.8664212642887446,
+        "offensive_games_mae": null,
+        "snap_share_mae": null,
+        "snap_qualified_n": 0,
+        "by_year": {
+          "2020": 54.273763672085785,
+          "2021": 46.25660880119447,
+          "2022": 57.6704362546286,
+          "2023": 65.21097457111716,
+          "2024": 60.82621311945188,
+          "2025": 56.489704527959795
+        }
+      },
+      "hybrid_room_factor": {
+        "slots": 168,
+        "resolved": 166,
+        "points_mae": 57.12809668648951,
+        "points_bias": -5.246716930834357,
+        "opp_n": 166,
+        "opp_mae": 68.94319840577514,
+        "opp_bias": -8.907268067001995,
+        "recorded_games_mae": 2.862396837253178,
+        "offensive_games_mae": null,
+        "snap_share_mae": null,
+        "snap_qualified_n": 0,
+        "by_year": {
+          "2020": 55.14749391133206,
+          "2021": 48.088646482393834,
+          "2022": 57.97394893153168,
+          "2023": 64.85148652139034,
+          "2024": 60.05077904246246,
+          "2025": 55.72290219504448
+        }
+      },
+      "hybrid_snap_factor": {
+        "slots": 168,
+        "resolved": 166,
+        "points_mae": 57.25449391540582,
+        "points_bias": -5.466113281823654,
+        "opp_n": 166,
+        "opp_mae": 69.28281358487334,
+        "opp_bias": -9.147684489854008,
+        "recorded_games_mae": null,
+        "offensive_games_mae": 2.8072668783908847,
+        "snap_share_mae": 0.10912712570222993,
+        "snap_qualified_n": 165,
+        "by_year": {
+          "2020": 55.2533075477458,
+          "2021": 48.285994076789734,
+          "2022": 58.627570200187584,
+          "2023": 65.08667435049517,
+          "2024": 59.673750603854245,
+          "2025": 55.615840709205315
+        }
+      },
+      "market": {
+        "slots": 168,
+        "resolved": 166,
+        "points_mae": 56.81853424898283,
+        "points_bias": 0.30943188986261894,
+        "opp_n": 0,
+        "opp_mae": null,
+        "opp_bias": null,
+        "recorded_games_mae": null,
+        "offensive_games_mae": null,
+        "snap_share_mae": null,
+        "snap_qualified_n": 0,
+        "by_year": {
+          "2020": 53.550131445541915,
+          "2021": 45.99425009166233,
+          "2022": 56.71019206911522,
+          "2023": 68.01974889237519,
+          "2024": 55.69997170712727,
+          "2025": 61.47695860886485
+        }
+      },
+      "market_factor": {
+        "slots": 168,
+        "resolved": 166,
+        "points_mae": 58.3364206735443,
+        "points_bias": -2.5560070207161285,
+        "opp_n": 166,
+        "opp_mae": 69.558398463335,
+        "opp_bias": -8.928303044779392,
+        "recorded_games_mae": 2.9172364787635883,
+        "offensive_games_mae": null,
+        "snap_share_mae": null,
+        "snap_qualified_n": 0,
+        "by_year": {
+          "2020": 59.1616917814966,
+          "2021": 45.741806775264855,
+          "2022": 55.723107663633925,
+          "2023": 67.56937389764684,
+          "2024": 59.57744108091278,
+          "2025": 63.02872978396088
+        }
+      },
+      "prior_season": {
+        "slots": 168,
+        "resolved": 166,
+        "points_mae": 71.7924548192771,
+        "points_bias": 16.120602409638554,
+        "opp_n": 166,
+        "opp_mae": 84.23606927710843,
+        "opp_bias": 18.100527108433734,
+        "recorded_games_mae": 3.4713855421686746,
+        "offensive_games_mae": null,
+        "snap_share_mae": null,
+        "snap_qualified_n": 0,
+        "by_year": {
+          "2020": 82.2109375,
+          "2021": 69.459375,
+          "2022": 74.93925925925926,
+          "2023": 68.48750000000001,
+          "2024": 67.53655172413794,
+          "2025": 67.91700000000002
+        }
+      }
+    }
+  },
+  "discounted_top5": {
+    "history_factor": {
+      "slots": 30,
+      "resolved": 30,
+      "hits": 7,
+      "mean_surplus": 17.320843887618526,
+      "mean_actual": 153.9715833333333,
+      "volume_hits": 8
+    },
+    "hybrid_direct": {
+      "slots": 30,
+      "resolved": 30,
+      "hits": 9,
+      "mean_surplus": 28.076333576311363,
+      "mean_actual": 169.48345833333332,
+      "volume_hits": 9
+    },
+    "hybrid_factor": {
+      "slots": 30,
+      "resolved": 30,
+      "hits": 8,
+      "mean_surplus": 33.03322194029169,
+      "mean_actual": 170.18679166666666,
+      "volume_hits": 9
+    },
+    "hybrid_room_factor": {
+      "slots": 30,
+      "resolved": 30,
+      "hits": 8,
+      "mean_surplus": 25.9548589725006,
+      "mean_actual": 167.5167916666667,
+      "volume_hits": 8
+    },
+    "hybrid_snap_factor": {
+      "slots": 30,
+      "resolved": 30,
+      "hits": 8,
+      "mean_surplus": 32.057641328168884,
+      "mean_actual": 172.01345833333335,
+      "volume_hits": 9
+    },
+    "market": {
+      "slots": 30,
+      "resolved": 30,
+      "hits": 7,
+      "mean_surplus": -6.280186084091779,
+      "mean_actual": 182.74229166666663,
+      "volume_hits": 11
+    },
+    "market_factor": {
+      "slots": 30,
+      "resolved": 29,
+      "hits": 6,
+      "mean_surplus": 23.61137740396756,
+      "mean_actual": 145.68547413793107,
+      "volume_hits": 5
+    },
+    "prior_season": {
+      "slots": 30,
+      "resolved": 29,
+      "hits": 6,
+      "mean_surplus": 3.5375135353494405,
+      "mean_actual": 154.84918103448277,
+      "volume_hits": 7
+    }
+  },
+  "depth_snapshot_2025": {
+    "season": 2025,
+    "cutoff": "2025-08-25 00:00:00+00:00",
+    "earliest": "2025-08-24 07:14:21+00:00",
+    "latest": "2025-08-24 07:14:21+00:00",
+    "teams": 32,
+    "rows": 225,
+    "digest": "5cbc4d088a05c1c7b047ebdd2bacb480c97aac5849d46fc631fa041d09dd8ef7"
+  },
+  "depth_snapshot_2026": {
+    "season": 2026,
+    "cutoff": "2026-08-30 00:00:00+00:00",
+    "earliest": "2026-08-29 12:56:08+00:00",
+    "latest": "2026-08-29 12:56:08+00:00",
+    "teams": 32,
+    "rows": 219,
+    "digest": "fba3f08cd63ac14c10eb2f42c28f77cc3f3a467901f3df8ed0e6640c26d5db00"
+  },
+  "depth_pilot": {
+    "history_heavy": {
+      "coverage": 21,
+      "slots": 21,
+      "metrics": {
+        "slots": 21,
+        "resolved": 20,
+        "points_mae": 59.914628200094945,
+        "points_bias": 15.606674657361012,
+        "opp_n": 20,
+        "opp_mae": 65.74270305699514,
+        "opp_bias": 10.62717852926556,
+        "recorded_games_mae": null,
+        "offensive_games_mae": null,
+        "snap_share_mae": null,
+        "snap_qualified_n": 0,
+        "by_year": {
+          "2025": 59.914628200094945
+        }
+      },
+      "common_baselines": {
+        "history_factor": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 52.145400002554005,
+          "points_bias": -10.588575767585652,
+          "opp_n": 20,
+          "opp_mae": 59.369243515799965,
+          "opp_bias": -23.432791520831703,
+          "recorded_games_mae": 2.987012607264498,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 52.145400002554005
+          }
+        },
+        "hybrid_direct": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 55.53893469689723,
+          "points_bias": -11.803366790604509,
+          "opp_n": 20,
+          "opp_mae": 62.441724278840546,
+          "opp_bias": -21.63415687188273,
+          "recorded_games_mae": null,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 55.53893469689723
+          }
+        },
+        "hybrid_factor": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 56.489704527959795,
+          "points_bias": -16.249630538368127,
+          "opp_n": 20,
+          "opp_mae": 62.73302675959587,
+          "opp_bias": -28.776128607062038,
+          "recorded_games_mae": 2.969741516775589,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 56.489704527959795
+          }
+        },
+        "hybrid_room_factor": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 55.72290219504448,
+          "points_bias": -16.58810263955032,
+          "opp_n": 20,
+          "opp_mae": 63.586280452326584,
+          "opp_bias": -28.787941224281802,
+          "recorded_games_mae": 2.878884077281727,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 55.72290219504448
+          }
+        },
+        "hybrid_snap_factor": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 55.615840709205315,
+          "points_bias": -17.24997060393265,
+          "opp_n": 20,
+          "opp_mae": 63.342305978759,
+          "opp_bias": -29.593389359676774,
+          "recorded_games_mae": null,
+          "offensive_games_mae": 2.799942860006789,
+          "snap_share_mae": 0.08463993124803951,
+          "snap_qualified_n": 20,
+          "by_year": {
+            "2025": 55.615840709205315
+          }
+        },
+        "market": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 61.47695860886485,
+          "points_bias": -3.7546927594045996,
+          "opp_n": 0,
+          "opp_mae": null,
+          "opp_bias": null,
+          "recorded_games_mae": null,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 61.47695860886485
+          }
+        },
+        "market_factor": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 63.02872978396088,
+          "points_bias": -12.017448302563817,
+          "opp_n": 20,
+          "opp_mae": 70.59497211488635,
+          "opp_bias": -22.62225255540239,
+          "recorded_games_mae": 3.2573541822745042,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 63.02872978396088
+          }
+        },
+        "prior_season": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 67.91700000000002,
+          "points_bias": 27.006999999999998,
+          "opp_n": 20,
+          "opp_mae": 78.45,
+          "opp_bias": 25.55,
+          "recorded_games_mae": 3.2,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 67.91700000000002
+          }
+        }
+      },
+      "top5": {
+        "slots": 5,
+        "resolved": 4,
+        "hits": 2,
+        "mean_surplus": 22.675900042707276,
+        "mean_actual": 172.94,
+        "volume_hits": 3
+      }
+    },
+    "balanced": {
+      "coverage": 21,
+      "slots": 21,
+      "metrics": {
+        "slots": 21,
+        "resolved": 20,
+        "points_mae": 61.31787256093664,
+        "points_bias": 14.73766411042991,
+        "opp_n": 20,
+        "opp_mae": 69.78519222531602,
+        "opp_bias": 9.980623887292655,
+        "recorded_games_mae": null,
+        "offensive_games_mae": null,
+        "snap_share_mae": null,
+        "snap_qualified_n": 0,
+        "by_year": {
+          "2025": 61.31787256093664
+        }
+      },
+      "common_baselines": {
+        "history_factor": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 52.145400002554005,
+          "points_bias": -10.588575767585652,
+          "opp_n": 20,
+          "opp_mae": 59.369243515799965,
+          "opp_bias": -23.432791520831703,
+          "recorded_games_mae": 2.987012607264498,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 52.145400002554005
+          }
+        },
+        "hybrid_direct": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 55.53893469689723,
+          "points_bias": -11.803366790604509,
+          "opp_n": 20,
+          "opp_mae": 62.441724278840546,
+          "opp_bias": -21.63415687188273,
+          "recorded_games_mae": null,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 55.53893469689723
+          }
+        },
+        "hybrid_factor": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 56.489704527959795,
+          "points_bias": -16.249630538368127,
+          "opp_n": 20,
+          "opp_mae": 62.73302675959587,
+          "opp_bias": -28.776128607062038,
+          "recorded_games_mae": 2.969741516775589,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 56.489704527959795
+          }
+        },
+        "hybrid_room_factor": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 55.72290219504448,
+          "points_bias": -16.58810263955032,
+          "opp_n": 20,
+          "opp_mae": 63.586280452326584,
+          "opp_bias": -28.787941224281802,
+          "recorded_games_mae": 2.878884077281727,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 55.72290219504448
+          }
+        },
+        "hybrid_snap_factor": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 55.615840709205315,
+          "points_bias": -17.24997060393265,
+          "opp_n": 20,
+          "opp_mae": 63.342305978759,
+          "opp_bias": -29.593389359676774,
+          "recorded_games_mae": null,
+          "offensive_games_mae": 2.799942860006789,
+          "snap_share_mae": 0.08463993124803951,
+          "snap_qualified_n": 20,
+          "by_year": {
+            "2025": 55.615840709205315
+          }
+        },
+        "market": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 61.47695860886485,
+          "points_bias": -3.7546927594045996,
+          "opp_n": 0,
+          "opp_mae": null,
+          "opp_bias": null,
+          "recorded_games_mae": null,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 61.47695860886485
+          }
+        },
+        "market_factor": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 63.02872978396088,
+          "points_bias": -12.017448302563817,
+          "opp_n": 20,
+          "opp_mae": 70.59497211488635,
+          "opp_bias": -22.62225255540239,
+          "recorded_games_mae": 3.2573541822745042,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 63.02872978396088
+          }
+        },
+        "prior_season": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 67.91700000000002,
+          "points_bias": 27.006999999999998,
+          "opp_n": 20,
+          "opp_mae": 78.45,
+          "opp_bias": 25.55,
+          "recorded_games_mae": 3.2,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 67.91700000000002
+          }
+        }
+      },
+      "top5": {
+        "slots": 5,
+        "resolved": 4,
+        "hits": 2,
+        "mean_surplus": 22.675900042707276,
+        "mean_actual": 172.94,
+        "volume_hits": 3
+      }
+    },
+    "rank_heavy": {
+      "coverage": 21,
+      "slots": 21,
+      "metrics": {
+        "slots": 21,
+        "resolved": 20,
+        "points_mae": 63.297155432179956,
+        "points_bias": 13.868653563498805,
+        "opp_n": 20,
+        "opp_mae": 74.67356409015342,
+        "opp_bias": 9.334069245319741,
+        "recorded_games_mae": null,
+        "offensive_games_mae": null,
+        "snap_share_mae": null,
+        "snap_qualified_n": 0,
+        "by_year": {
+          "2025": 63.297155432179956
+        }
+      },
+      "common_baselines": {
+        "history_factor": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 52.145400002554005,
+          "points_bias": -10.588575767585652,
+          "opp_n": 20,
+          "opp_mae": 59.369243515799965,
+          "opp_bias": -23.432791520831703,
+          "recorded_games_mae": 2.987012607264498,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 52.145400002554005
+          }
+        },
+        "hybrid_direct": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 55.53893469689723,
+          "points_bias": -11.803366790604509,
+          "opp_n": 20,
+          "opp_mae": 62.441724278840546,
+          "opp_bias": -21.63415687188273,
+          "recorded_games_mae": null,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 55.53893469689723
+          }
+        },
+        "hybrid_factor": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 56.489704527959795,
+          "points_bias": -16.249630538368127,
+          "opp_n": 20,
+          "opp_mae": 62.73302675959587,
+          "opp_bias": -28.776128607062038,
+          "recorded_games_mae": 2.969741516775589,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 56.489704527959795
+          }
+        },
+        "hybrid_room_factor": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 55.72290219504448,
+          "points_bias": -16.58810263955032,
+          "opp_n": 20,
+          "opp_mae": 63.586280452326584,
+          "opp_bias": -28.787941224281802,
+          "recorded_games_mae": 2.878884077281727,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 55.72290219504448
+          }
+        },
+        "hybrid_snap_factor": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 55.615840709205315,
+          "points_bias": -17.24997060393265,
+          "opp_n": 20,
+          "opp_mae": 63.342305978759,
+          "opp_bias": -29.593389359676774,
+          "recorded_games_mae": null,
+          "offensive_games_mae": 2.799942860006789,
+          "snap_share_mae": 0.08463993124803951,
+          "snap_qualified_n": 20,
+          "by_year": {
+            "2025": 55.615840709205315
+          }
+        },
+        "market": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 61.47695860886485,
+          "points_bias": -3.7546927594045996,
+          "opp_n": 0,
+          "opp_mae": null,
+          "opp_bias": null,
+          "recorded_games_mae": null,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 61.47695860886485
+          }
+        },
+        "market_factor": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 63.02872978396088,
+          "points_bias": -12.017448302563817,
+          "opp_n": 20,
+          "opp_mae": 70.59497211488635,
+          "opp_bias": -22.62225255540239,
+          "recorded_games_mae": 3.2573541822745042,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 63.02872978396088
+          }
+        },
+        "prior_season": {
+          "slots": 21,
+          "resolved": 20,
+          "points_mae": 67.91700000000002,
+          "points_bias": 27.006999999999998,
+          "opp_n": 20,
+          "opp_mae": 78.45,
+          "opp_bias": 25.55,
+          "recorded_games_mae": 3.2,
+          "offensive_games_mae": null,
+          "snap_share_mae": null,
+          "snap_qualified_n": 0,
+          "by_year": {
+            "2025": 67.91700000000002
+          }
+        }
+      },
+      "top5": {
+        "slots": 5,
+        "resolved": 4,
+        "hits": 2,
+        "mean_surplus": 27.72311010009298,
+        "mean_actual": 165.725,
+        "volume_hits": 2
+      }
+    }
+  },
+  "scenario_assumptions": {
+    "rank_mix": {
+      "history_heavy": 0.25,
+      "balanced": 0.5,
+      "rank_heavy": 0.75
+    },
+    "unknown_reserve": 0.1,
+    "median_budget_shrink": 0.25,
+    "efficiency_pseudo_opportunities": 100,
+    "rank_weight": "exp(-0.9*(rank-1)); FB .04"
+  },
+  "development_case_2026": [
+    {
+      "season": 2026,
+      "team": "CAR",
+      "pid": "00-0036555",
+      "name": "Chuba Hubbard",
+      "position": "RB",
+      "rank": 1,
+      "scenario": "history_heavy",
+      "prior_weighted_volume": 226,
+      "ppr_per_opp": 0.7533146723876231,
+      "projected_opp": 324.4309007542222,
+      "projected_points": 244.39855771408835,
+      "budget": 478.625,
+      "case_name": "Chuba Hubbard"
+    },
+    {
+      "season": 2026,
+      "team": "CAR",
+      "pid": "00-0036555",
+      "name": "Chuba Hubbard",
+      "position": "RB",
+      "rank": 1,
+      "scenario": "balanced",
+      "prior_weighted_volume": 226,
+      "ppr_per_opp": 0.7533146723876231,
+      "projected_opp": 301.8830464167946,
+      "projected_points": 227.41292821084525,
+      "budget": 478.625,
+      "case_name": "Chuba Hubbard"
+    },
+    {
+      "season": 2026,
+      "team": "CAR",
+      "pid": "00-0036555",
+      "name": "Chuba Hubbard",
+      "position": "RB",
+      "rank": 1,
+      "scenario": "rank_heavy",
+      "prior_weighted_volume": 226,
+      "ppr_per_opp": 0.7533146723876231,
+      "projected_opp": 279.3351920793671,
+      "projected_points": 210.4272987076022,
+      "budget": 478.625,
+      "case_name": "Chuba Hubbard"
+    },
+    {
+      "season": 2026,
+      "team": "CIN",
+      "pid": "00-0038597",
+      "name": "Chase Brown",
+      "position": "RB",
+      "rank": 1,
+      "scenario": "history_heavy",
+      "prior_weighted_volume": 275.2857142857143,
+      "ppr_per_opp": 0.86792852628804,
+      "projected_opp": 280.15529577169065,
+      "projected_points": 243.15477299091341,
+      "budget": 450.125,
+      "case_name": "Chase Brown"
+    },
+    {
+      "season": 2026,
+      "team": "CIN",
+      "pid": "00-0038597",
+      "name": "Chase Brown",
+      "position": "RB",
+      "rank": 1,
+      "scenario": "balanced",
+      "prior_weighted_volume": 275.2857142857143,
+      "ppr_per_opp": 0.86792852628804,
+      "projected_opp": 267.05297039386966,
+      "projected_points": 231.78289103479486,
+      "budget": 450.125,
+      "case_name": "Chase Brown"
+    },
+    {
+      "season": 2026,
+      "team": "CIN",
+      "pid": "00-0038597",
+      "name": "Chase Brown",
+      "position": "RB",
+      "rank": 1,
+      "scenario": "rank_heavy",
+      "prior_weighted_volume": 275.2857142857143,
+      "ppr_per_opp": 0.86792852628804,
+      "projected_opp": 253.95064501604864,
+      "projected_points": 220.41100907867627,
+      "budget": 450.125,
+      "case_name": "Chase Brown"
+    }
+  ],
+  "limitations": [
+    "Reused seasons, exploratory, no independent holdout. Fit all prior-history RBs from prior years only; report discounted and all prior-history separately. 2 discounted outcomes unresolved; no zero imputation.",
+    "Recorded statistical weeks are not games healthy/active; snap model uses target training rows with corroborated coverage only, selection bias possible. No medical inference. Multiplying point components estimates a projection, not a calibrated distribution.",
+    "2018 seed prior-snap features sparse. Trade-only room contains no full free-agent roster; prior-team proxy may be wrong. No ADP team tags.",
+    "Preseason depth pilot one year, fixed scenario assumptions and incomplete chart membership. Not trained on historical depth ordinal. Team budget conserved including 10% reserve. Scenario spread not a probability interval; rank/touch split assumptions not empirically calibrated.",
+    "2026 case selected retrospectively, uses prior weekly and timestamped Aug 29 chart only, never 2026 outcomes or numeric ADP. Not claimed historical prediction."
+  ]
+}
