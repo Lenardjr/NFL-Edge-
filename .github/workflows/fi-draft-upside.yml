@@ -1,0 +1,86 @@
+name: FI draft value and weekly ceiling research
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_draft_upside.py'
+      - 'draft_audit.py'
+      - 'pages/3_Draft_Research_Audit.py'
+      - 'tests/test_draft_audit.py'
+      - 'data/fi_draft_upside_research/**'
+      - '.github/workflows/fi-draft-upside.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  research:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.3.5 pandas==2.2.3 scikit-learn==1.8.0 streamlit==1.41.1
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17003184561
+          merge-multiple: true
+          path: fi_draft_research
+          run-id: 49807230055
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027615967
+          merge-multiple: true
+          path: fi_draft_expanded
+          run-id: 49856068945
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Replay price matched research from immutable source artifacts
+        run: python research/fi_draft_upside.py
+      - name: Verify archive and full research metrics
+        run: |
+          cmp fi_draft_upside/draft-audit-2020-25.csv data/fi_draft_upside_research/draft-audit-2020-25.csv
+          python - <<'PY'
+          import json, math
+          from pathlib import Path
+          x=json.loads(Path("fi_draft_upside/summary.json").read_text())
+          y=json.loads(Path("data/fi_draft_upside_research/local-validation.json").read_text())
+          def eq(a,b,k=""):
+              if isinstance(a,dict):
+                  assert a.keys()==b.keys(),k
+                  for key in a:eq(a[key],b[key],k+"/"+key)
+              elif isinstance(a,list):
+                  assert len(a)==len(b),k
+                  for i,(m,n) in enumerate(zip(a,b)):eq(m,n,k+"/"+str(i))
+              elif isinstance(a,float):
+                  assert math.isclose(a,b,rel_tol=0,abs_tol=1e-6),(k,a,b)
+              else:assert a==b,(k,a,b)
+          eq(x,y)
+          print("DRAFT_UPSIDE_RESEARCH_PARITY_PASS")
+          PY
+          python -m unittest discover -s tests -p 'test_draft_audit.py' -v
+      - name: Test archived audit filters and outcomes
+        run: |
+          python - <<'PY'
+          from streamlit.testing.v1 import AppTest
+          a=AppTest.from_file("pages/3_Draft_Research_Audit.py",default_timeout=30).run()
+          assert not a.exception and not a.error
+          next(x for x in a.selectbox if x.label=="Season").set_value(2024)
+          next(x for x in a.selectbox if x.label=="Position").set_value("RB")
+          next(x for x in a.selectbox if x.label=="Decisions").set_value("Challenger event gains")
+          a.run()
+          assert not a.exception and not a.error
+          assert "Chase Brown" in a.dataframe[0].value["Challenger choice"].tolist()
+          print("DRAFT_AUDIT_UI_PASS")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-draft-upside
+          path: fi_draft_upside/
+          retention-days: 90
