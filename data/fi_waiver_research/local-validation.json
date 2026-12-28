@@ -1,0 +1,273 @@
+{
+  "experiment": "FI-PRODUCT-002",
+  "status": "RESEARCH_WATCHLIST_ONLY",
+  "source_runs": {
+    "hidden_upside": 50821380893,
+    "weekly": 52228450016,
+    "availability": 50825043439
+  },
+  "source_sha256": {
+    "upside_scored.csv": "97ba325554cc5c8a52b53af4afbbd8d8d7b10d2ab557555aae4402aa307025ec",
+    "weekly_replay.csv.gz": "cbea28160bec40c1c9c5e12f1192cba333fba44e26b8446e6ff16ecb5283ab04",
+    "candidate_funnel.csv.gz": "e6b4b6bca0882684384390a22d4ec3348c5311a25891d6494c325fcc86aeb3ac",
+    "weekly-demo-2024-w12.csv": "a7d5c598b8a5a3deac00e31351ca5ac95036bea6f1951c805e3a56df6ab11044"
+  },
+  "matched_player_weeks": 5885,
+  "rankable_current": 5357,
+  "demo_rows": 198,
+  "demo_two_future_games": 158,
+  "demo_schedule_gap": 40,
+  "demo_rank_pool": {
+    "RB": 53,
+    "TE": 36,
+    "WR": 69
+  },
+  "demo_sha256": "44096225de9a8c6c3b6a6cd6047156efc8e5f0c390c7269b9e1a7b4b32565f6a",
+  "comparison": {
+    "confirmed_synthetic_free": {
+      "candidate_room_rows": 149516,
+      "models": {
+        "recent": {
+          "all": {
+            "alerts": 3840,
+            "unique_player_weeks": 574,
+            "documented": 554,
+            "strict_early": 225,
+            "unresolved": 492
+          },
+          "by_year": {
+            "2021": {
+              "alerts": 960,
+              "unique_player_weeks": 135,
+              "documented": 179,
+              "strict_early": 104,
+              "unresolved": 139
+            },
+            "2022": {
+              "alerts": 960,
+              "unique_player_weeks": 147,
+              "documented": 92,
+              "strict_early": 45,
+              "unresolved": 140
+            },
+            "2023": {
+              "alerts": 960,
+              "unique_player_weeks": 157,
+              "documented": 122,
+              "strict_early": 37,
+              "unresolved": 138
+            },
+            "2024": {
+              "alerts": 960,
+              "unique_player_weeks": 135,
+              "documented": 161,
+              "strict_early": 39,
+              "unresolved": 75
+            }
+          }
+        },
+        "recent_model": {
+          "all": {
+            "alerts": 3840,
+            "unique_player_weeks": 281,
+            "documented": 425,
+            "strict_early": 250,
+            "unresolved": 360
+          },
+          "by_year": {
+            "2021": {
+              "alerts": 960,
+              "unique_player_weeks": 74,
+              "documented": 62,
+              "strict_early": 14,
+              "unresolved": 120
+            },
+            "2022": {
+              "alerts": 960,
+              "unique_player_weeks": 62,
+              "documented": 44,
+              "strict_early": 29,
+              "unresolved": 48
+            },
+            "2023": {
+              "alerts": 960,
+              "unique_player_weeks": 65,
+              "documented": 138,
+              "strict_early": 114,
+              "unresolved": 105
+            },
+            "2024": {
+              "alerts": 960,
+              "unique_player_weeks": 80,
+              "documented": 181,
+              "strict_early": 93,
+              "unresolved": 87
+            }
+          }
+        },
+        "role_model": {
+          "all": {
+            "alerts": 3840,
+            "unique_player_weeks": 321,
+            "documented": 461,
+            "strict_early": 244,
+            "unresolved": 379
+          },
+          "by_year": {
+            "2021": {
+              "alerts": 960,
+              "unique_player_weeks": 93,
+              "documented": 135,
+              "strict_early": 90,
+              "unresolved": 116
+            },
+            "2022": {
+              "alerts": 960,
+              "unique_player_weeks": 72,
+              "documented": 54,
+              "strict_early": 43,
+              "unresolved": 67
+            },
+            "2023": {
+              "alerts": 960,
+              "unique_player_weeks": 78,
+              "documented": 69,
+              "strict_early": 32,
+              "unresolved": 115
+            },
+            "2024": {
+              "alerts": 960,
+              "unique_player_weeks": 78,
+              "documented": 203,
+              "strict_early": 79,
+              "unresolved": 81
+            }
+          }
+        }
+      }
+    },
+    "prior_actionable_subset": {
+      "candidate_room_rows": 3971,
+      "models": {
+        "recent": {
+          "all": {
+            "alerts": 619,
+            "unique_player_weeks": 248,
+            "documented": 127,
+            "strict_early": 47,
+            "unresolved": 63
+          },
+          "by_year": {
+            "2021": {
+              "alerts": 185,
+              "unique_player_weeks": 65,
+              "documented": 53,
+              "strict_early": 24,
+              "unresolved": 22
+            },
+            "2022": {
+              "alerts": 147,
+              "unique_player_weeks": 59,
+              "documented": 17,
+              "strict_early": 10,
+              "unresolved": 12
+            },
+            "2023": {
+              "alerts": 130,
+              "unique_player_weeks": 68,
+              "documented": 20,
+              "strict_early": 4,
+              "unresolved": 27
+            },
+            "2024": {
+              "alerts": 157,
+              "unique_player_weeks": 56,
+              "documented": 37,
+              "strict_early": 9,
+              "unresolved": 2
+            }
+          }
+        },
+        "recent_model": {
+          "all": {
+            "alerts": 619,
+            "unique_player_weeks": 227,
+            "documented": 93,
+            "strict_early": 34,
+            "unresolved": 58
+          },
+          "by_year": {
+            "2021": {
+              "alerts": 185,
+              "unique_player_weeks": 57,
+              "documented": 26,
+              "strict_early": 7,
+              "unresolved": 30
+            },
+            "2022": {
+              "alerts": 147,
+              "unique_player_weeks": 59,
+              "documented": 12,
+              "strict_early": 5,
+              "unresolved": 8
+            },
+            "2023": {
+              "alerts": 130,
+              "unique_player_weeks": 58,
+              "documented": 13,
+              "strict_early": 4,
+              "unresolved": 12
+            },
+            "2024": {
+              "alerts": 157,
+              "unique_player_weeks": 53,
+              "documented": 42,
+              "strict_early": 18,
+              "unresolved": 8
+            }
+          }
+        },
+        "role_model": {
+          "all": {
+            "alerts": 619,
+            "unique_player_weeks": 251,
+            "documented": 108,
+            "strict_early": 49,
+            "unresolved": 53
+          },
+          "by_year": {
+            "2021": {
+              "alerts": 185,
+              "unique_player_weeks": 71,
+              "documented": 43,
+              "strict_early": 22,
+              "unresolved": 28
+            },
+            "2022": {
+              "alerts": 147,
+              "unique_player_weeks": 62,
+              "documented": 15,
+              "strict_early": 9,
+              "unresolved": 6
+            },
+            "2023": {
+              "alerts": 130,
+              "unique_player_weeks": 60,
+              "documented": 16,
+              "strict_early": 8,
+              "unresolved": 12
+            },
+            "2024": {
+              "alerts": 157,
+              "unique_player_weeks": 58,
+              "documented": 34,
+              "strict_early": 10,
+              "unresolved": 7
+            }
+          }
+        }
+      }
+    }
+  },
+  "outcome_mutation_test": "PASS"
+}
