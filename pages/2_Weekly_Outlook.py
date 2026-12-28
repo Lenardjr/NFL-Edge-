@@ -2,6 +2,7 @@
 import streamlit as st
 import pandas as pd
 from weekly_board import load_board, annotated, alternatives, POSITIONS
+from waiver_hub import load_watchlist, free_watchlist
 
 st.set_page_config(page_title="Weekly Outlook | The Corporation",layout="wide",page_icon="🏈")
 st.title("The Corporation · Weekly Outlook")
@@ -28,7 +29,7 @@ c2.metric("Need status / history check",int(q.projection.isna().sum()))
 c3.metric("Confirmed free agents",len(free))
 c4.metric("Opponent players",len(opp))
 
-a,b,c=st.tabs(["NFL player board","My matchup","Free agent alternatives"])
+a,b,c,d=st.tabs(["NFL player board","My matchup","Start this week","Stash / monitor"])
 with a:
     st.subheader("League-wide weekly rankings")
     c1,c2,c3=st.columns([1,2,2])
@@ -71,3 +72,32 @@ with c:
         if alts.empty:st.info("No confirmed free agent at this position meets the selected filter. Do not force a move.")
         else:st.dataframe(alts[["name","position","projection","projection_gap","p20","lower_range_gap","p90","ceiling_gap","outlook"]].rename(columns={"name":"Player","position":"Pos","projection":"Baseline PPR","projection_gap":"Points difference","p20":"Lower","lower_range_gap":"Lower difference","p90":"Ceiling","ceiling_gap":"Ceiling difference","outlook":"Status / risk"}).round(1),hide_index=True,use_container_width=True)
         st.caption("Comparison is same-position and historical only; doesn't authorize a waiver claim, guarantee availability, or suggest automatically benching a starter.")
+
+with d:
+    st.subheader("Future contributor watchlist")
+    st.caption("Frozen role-based research ranking for lower-recent-output players: RB, WR and TE only. Separate from this week's projection. A candidate is not a prediction of a breakout or an automatic claim.")
+    try:
+        watch=load_watchlist(raw)
+    except Exception as e:
+        st.error(f"Unable to verify waiver snapshot: {e}")
+        watch=None
+    if watch is not None:
+        st.caption("Historical coverage: 198 players; 158 with two future games scheduled by proxy. Mixed historical results: 244 early hits vs 225 for the weekly baseline, but 461 sustained hits vs 554 (3,840 repeated synthetic ranking slots each). No superiority established.")
+        wp=st.selectbox("Watchlist position",["All","RB","WR","TE"])
+        candidates=free_watchlist(q,watch,wp)
+        if not free:
+            st.info("Mark confirmed free agents in the ownership panel. Other players will not be treated as free.")
+        elif candidates.empty:
+            st.info("None of the confirmed free agents at this position has archived watchlist coverage. That is not evidence of low upside.")
+        else:
+            st.caption(f"{len(candidates)} covered in this view. QB and players outside the fixed low-recent-output cohort have no stash score; use Start this week for immediate QB alternatives.")
+            ranked=candidates[candidates.games2.eq(2)]
+            gaps=candidates[candidates.games2.eq(1)]
+            show={"name":"Player","position":"Pos","watch_rank":"Watchlist rank","position_pool":"Position pool","projection":"This week PPR","ppr2":"Prior 2-week PPR","opp2":"Weighted role","opp_change":"Role change","share2":"Role share","share_change":"Share change","weekly_note":"Weekly status / risk","schedule_note":"Future schedule"}
+            for label,x in [("Two-week research candidates",ranked),("Monitor only: future schedule gap",gaps)]:
+                if not x.empty:
+                    st.markdown("**"+label+"**")
+                    view=x[list(show)].rename(columns=show).copy()
+                    for col in ["Role share","Share change"]:view[col]=view[col]*100
+                    st.dataframe(view.round(1),hide_index=True,use_container_width=True)
+            st.caption("Ranks are within the full covered position pool, not across positions or among only your free agents. Weighted role = 0.65 carries + 1.5 targets per calendar week from prior records; role change compares the last two weeks with the preceding two. Role share and change use percentages / percentage points; zero share change may reflect inadequate share history. Prior 2-week PPR is the recorded total divided by two calendar weeks, not a games-played average. Missing records, injuries, depth charts, team assignment and real future availability are not resolved. A current bye can be monitored but is not a start. No drop is suggested.")
