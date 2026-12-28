@@ -5,7 +5,7 @@ import pandas as pd
 import numpy as np
 
 DEFAULT=Path(__file__).parent/"data/fi_weekly_research/weekly-demo-2024-w12.csv"
-SHA="4efcf9b3743264d567ad67d04663407f32c98c7dd44f1a6cd210258aa7f594d0"
+SHA="a7d5c598b8a5a3deac00e31351ca5ac95036bea6f1951c805e3a56df6ab11044"
 POSITIONS=("QB","RB","WR","TE")
 LOW={"QB":12.,"RB":8.,"WR":8.,"TE":6.}
 
