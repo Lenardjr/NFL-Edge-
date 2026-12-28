@@ -1,0 +1,91 @@
+name: FI waiver watchlist integration
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_waiver_hub.py'
+      - 'waiver_hub.py'
+      - 'pages/2_Weekly_Outlook.py'
+      - 'tests/test_waiver_hub.py'
+      - 'data/fi_waiver_research/**'
+      - '.github/workflows/fi-waiver-hub.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  research:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6 streamlit==1.41.1
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17447080974
+          merge-multiple: true
+          path: fi_season_hidden_upside_ci
+          run-id: 50821380893
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 18021549865
+          merge-multiple: true
+          path: fi_weekly_board
+          run-id: 52228450016
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17447837479
+          merge-multiple: true
+          path: fi_season_availability_value
+          run-id: 50825043439
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Reproduce archive and check hold-fixed ranking comparison
+        run: |
+          python research/fi_waiver_hub.py
+          cmp fi_waiver_hub/waiver-demo-2024-w12.csv data/fi_waiver_research/waiver-demo-2024-w12.csv
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          a=json.loads(Path("fi_waiver_hub/summary.json").read_text())
+          b=json.loads(Path("data/fi_waiver_research/local-validation.json").read_text())
+          for k in ["matched_player_weeks","rankable_current","demo_rows","demo_two_future_games","demo_schedule_gap","demo_sha256","comparison","outcome_mutation_test"]:
+              assert a[k]==b[k], k
+          print("WAIVER_ARCHIVE_PARITY_PASS")
+          PY
+          python -m unittest discover -s tests -p 'test_waiver_hub.py' -v
+      - name: Verify shared ownership UI with both horizons
+        run: |
+          python - <<'PY'
+          from streamlit.testing.v1 import AppTest
+          from weekly_board import load_board
+          from waiver_hub import load_watchlist
+          b=load_board(); w=load_watchlist(b)
+          a=AppTest.from_file("pages/2_Weekly_Outlook.py",default_timeout=30).run()
+          assert not a.exception, a.exception
+          q=b.query("position=='QB' and projection==projection").sort_values("projection")
+          rb=w.query("position=='RB' and games2==2").sort_values("watch_rank").pid.iloc[0]
+          gap=w.query("games2==1").pid.iloc[0]
+          next(x for x in a.multiselect if x.label=="Your roster").set_value([q.pid.iloc[0]])
+          next(x for x in a.multiselect if x.label=="Confirmed free agents").set_value([q.pid.iloc[-1],rb,gap])
+          a.run()
+          assert not a.exception, a.exception
+          assert not a.error, a.error
+          assert any("Points difference" in t.value.columns for t in a.dataframe)
+          name=b.loc[b.pid.eq(rb),"name"].iloc[0]
+          assert any("Watchlist rank" in t.value.columns and name in set(t.value["Player"]) for t in a.dataframe)
+          gap_name=b.loc[b.pid.eq(gap),"name"].iloc[0]
+          assert any("Future schedule" in t.value.columns and gap_name in set(t.value["Player"]) for t in a.dataframe)
+          print("WAIVER_UI_SMOKE_PASS")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-waiver-hub
+          path: fi_waiver_hub/
+          retention-days: 90
