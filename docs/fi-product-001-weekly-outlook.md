@@ -1,0 +1,22 @@
+# FI-PRODUCT-001 — Weekly Player Outlook (Phase 15)
+**Status: working historical prototype, research branch only; no live promotion.**
+[Validated Actions run 52228450016](https://github.com/Lenardjr/NFL-Edge-/actions/runs/52228450016) passed replay, export parity at declared five-decimal tolerance, ownership unit tests, and Streamlit smoke test including manual roster and confirmed-free-agent comparison. Artifact 18021549865; [metrics](../data/fi_weekly_research/week-board-run-52228450016-1.json). Exact SHA differs between regenerated and committed snapshots, but every player identity and text field matched and all numeric values were within 0.000011; summary numeric differences below 1e-8. Original strict byte check failed before numeric stabilization; no hidden substitution.
+
+## Product
+[Weekly Outlook page](../pages/2_Weekly_Outlook.py) alongside the existing Draft Desk on the research branch. Historical snapshot 2024 W12, 11/20/2024 12:00 ET decision cutoff. 541 known preseason/prior-record players; rank 278 (QB 30, RB 81, WR 113, TE 54), 263 unranked for possible bye, uncertain team or thin recorded history. No current-week outcomes in published snapshot. Manual ownership categories are your roster, opponent, other rostered, confirmed free, or unassigned; no inference that unassigned players are free. Same-position candidate comparison and research range/ceiling/role context. No real league import, live scoring, data refresh or prospective accuracy guarantee.
+
+## Historical research
+2018–20 seed, 2021–24 evaluation; weeks 3–14, 48 week states, 24,201 known player-week rows per method. 12,097 resolved eligible player-weeks per method. Before Wednesday cutoff confirm last week's kickoffs plus six hours; current week stats not used. Player universe preseason mapped/unmapped ADP identifiers and previous scoring observations. Team and bye proxies from last stat record, carry forward only from immediately prior week or known preceding-week bye; no roster/status inference from target-week data. Fewer than two observed rows or stale team = unranked. Prior point estimate from blend/17, recent observed four-week scores with 3-game prior, original role acquisition fixed 25% opportunity proxy, opponent adjustment 15% of prior defense position-group total allowed relative to league (4-game shrinkage, clipped +/-3). These are fixed exploratory heuristics, not a verified opponent or player-health model.
+Residual empirical distribution fits prior years only; condition on position and 5-point forecast band, shrink by 40 pooled pseudo-observations; quantiles conditional on a recorded scoring row, no injury probability. Missing outcomes not zero-imputed. Mutation checks against 2024 target/future stats and actual labels passed. Base model used for prototype; alternate models and percentiles labeled research-only, probabilities withheld.
+
+| Pos | Resolved | Recent raw MAE | Role raw MAE | Matchup raw MAE | Recent residual-corrected MAE | Matchup residual-corrected MAE |
+|---|---:|---:|---:|---:|---:|---:|
+| QB | 1314 | 6.72 | 6.36 | 6.34 | 6.04 | 5.97 |
+| RB | 3245 | 4.75 | 4.67 | 4.67 | 5.02 | 4.90 |
+| WR | 5193 | 4.76 | 4.69 | 4.71 | 4.96 | 4.93 |
+| TE | 2345 | 4.08 | 3.99 | 3.99 | 4.09 | 4.05 |
+
+QB top-12 by the residual-corrected matchup forecast per week: 576 slots, 555 recorded; 108 actual below 12 PPR. At experimental P(low score) >=25%, warned 32/134 resolved flagged (23.9%) vs 76/421 (18.1%) elsewhere. Weak distinction, does not predict current injury/absence or justify automatic bench moves. The QB examples supplied by user are current-week anecdotes, not graded because no verified current pregame and actual league ownership snapshot. No ESPN weekly benchmark in this replay.
+
+## Next product milestone
+Unify the existing early/durable waiver-upside model with the weekly board (keep immediate-start value and multiweek stash value separate); add time-stamped roster, injury/status, news and kickoff data feeds, authorized league import/manual entry, and frozen forward evaluations. Confirm free agent and roster depth constraints before suggestions. Benchmark against contemporaneous public or authorized projections when available. Continue draft projection and Scare Factor research as shared player evidence rather than separate products. Fix coverage for role changes and backup-QB ranges before using ceilings as advice. Add league settings including non-PPR/half-PPR, superflex and other positions after tests. Commercial and prospective readiness remain gating conditions.
