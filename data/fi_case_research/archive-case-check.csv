@@ -1,0 +1,16 @@
+case_id,player,season,position,training_eligible,archive_status,adp_status,pid,weekly_input_sha256,w17_total,w17_recorded_weeks,w17_ppr_per_record,w17_finish,full_total,full_recorded_weeks,full_ppr_per_record,full_finish,archive_adp,archive_pos_adp
+FP01,Alvin Kamara,2017,RB,False,scoring records matched,matched archived 12-team PPR ADP,00-0033906,a836f41ec8afd5255a3b6029bb00e7b39219976509c56356c669bde44ab61df5,320.400000,16.000000,20.025000,RB3,320.400000,16.000000,20.025000,RB3,140.000000,RB52
+FP02,Chuba Hubbard,2026,RB,False,outside existing scoring archive,not checked,,,,,,,,,,,,
+FP03,Cooper Kupp,2021,WR,False,scoring records matched,matched archived 12-team PPR ADP,00-0033908,cdd5cb7f9f46b7fab689f366024d425d7e4379f13f35f154b88f67657961142e,412.900000,16.000000,25.806250,WR1,439.500000,17.000000,25.852941,WR1,41.300000,WR16
+FP04,Arian Foster,2010,RB,False,outside existing scoring archive,not checked,,,,,,,,,,,,
+FP05,Odell Beckham Jr.,2014,WR,False,outside existing scoring archive,not checked,,,,,,,,,,,,
+FP06,Kyren Williams,2023,RB,False,scoring records matched,absent from archived ADP cohort; not proof universally undrafted,00-0037840,10b5a3be2c6c42baf43246b5ddfd65773b8015af6445dd11c68dde6e3142b0e6,255.000000,12.000000,21.250000,RB5,255.000000,12.000000,21.250000,RB7,,
+FP07,Peyton Hillis,2010,RB,False,outside existing scoring archive,not checked,,,,,,,,,,,,
+FP08,Christian McCaffrey,2019,RB,False,scoring records matched,matched archived 12-team PPR ADP,00-0033280,8270011443ba945e6eb3f5cd19e06cb73228f8b089c7318e36b352752578117f,471.200000,16.000000,29.450000,RB1,471.200000,16.000000,29.450000,RB1,3.200000,RB3
+FP09,James Conner,2018,RB,False,scoring records matched,matched archived 12-team PPR ADP,00-0033553,8793f1e497a475e13df15a615cad8225c3c87eb0b568b49318c7bd12f6895cb8,280.000000,13.000000,21.538462,RB6,280.000000,13.000000,21.538462,RB6,157.100000,RB56
+FP10,Rob Gronkowski,2011,TE,False,outside existing scoring archive,not checked,,,,,,,,,,,,
+FP11,Todd Gurley,2017,RB,False,scoring records matched,matched archived 12-team PPR ADP,00-0032241,a836f41ec8afd5255a3b6029bb00e7b39219976509c56356c669bde44ab61df5,383.300000,15.000000,25.553333,RB1,383.300000,15.000000,25.553333,RB1,19.400000,RB11
+FP12,Knowshon Moreno,2013,RB,False,outside existing scoring archive,not checked,,,,,,,,,,,,
+FP13,Devonta Freeman,2015,RB,False,scoring records matched,2015 ADP not in existing archive,00-0031285,35c803f467f8c7a779625e238e9b84e09c734d010dbe61c975d2a5b1a5b39465,316.400000,15.000000,21.093333,RB1,316.400000,15.000000,21.093333,RB1,,
+FP14,Victor Cruz,2011,WR,False,outside existing scoring archive,not checked,,,,,,,,,,,,
+FP15,Jahmyr Gibbs,2026,RB,False,outside existing scoring archive,not checked,,,,,,,,,,,,
