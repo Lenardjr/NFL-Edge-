@@ -1,6 +1,6 @@
 # FI-PRODUCT-002 — Two-horizon waiver research
 
-Status: research prototype. No live roster integration or model promotion.
+Status: research prototype — [cloud validation run 52229648844](https://github.com/Lenardjr/NFL-Edge-/actions/runs/52229648844) succeeded, including pinned-artifact replay, identical export and metrics, six waiver tests, and Streamlit ownership/horizon smoke test. Artifact 18023981851. No live roster integration or model promotion.
 
 The weekly board and frozen FI-SEASON-011 role-watchlist now share player IDs, season/week, cutoff and position. The full research join matched 5,885/5,885 candidate player-weeks with exact position, last team and last record. 5,357 had a rankable current weekly estimate. The 2024 W12 demo includes 198 low-recent-output RB/WR/TE candidates; 158 have two subsequent scheduled games by last-team proxy (53 RB, 69 WR, 36 TE); 40 with a future schedule gap remain monitor-only. Only user-marked free agents appear. In the archive, current bye players can be monitored, not recommended to start. No stash model for QB; immediate QB comparisons remain available in Start this week. The fixed model is a research ranking, not a calibrated probability. Export has a strict feature whitelist; mutating future labels leaves it unchanged.
 
