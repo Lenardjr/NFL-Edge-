@@ -12,6 +12,16 @@ Help a fantasy manager make defensible decisions before and during a season: exp
 - Trade Desk: league-specific roster and replacement impact, trade comparisons, uncertainty.
 - Research/track record: point-in-time predictions, baselines, resolved outcomes, sample sizes, calibration and missed calls. Keep the public track record honest.
 
+## Product scope locked — preseason + in-season, one player intelligence layer
+Primary goal: a usable product for a fantasy manager throughout the year, not a collection of independent backtests. Prioritize the shared data and decision engine before additional standalone research.
+- Preseason (Draft IQ): league scoring/format, player valuations, draft cost, risk and ceiling, side-by-side comparisons and draft timing. Preserve the existing draft desk; no unvalidated policy override.
+- Weekly Player Outlook: league-wide NFL player-by-player weekly ranks across QB/RB/WR/TE initially, later K/DST and IDP where supported; points outlook, upside/downside, role, opponent, bye/kickoff, availability/status uncertainty, and evidence timestamp. Explicitly flag missing or stale evidence instead of giving a fake rank. Include QB risk even for established starters.
+- Free Agent Intelligence: same weekly engine filtered by verified league ownership and usable free agents, with roster-context replacement value, early multiweek signals and acquisition alternatives. Never treat missing ownership as available. Show comparison versus user's player, not automatic drops.
+- Matchup Center: own and opponent roster threats, risk warnings and practical alternatives from bench or confirmed free agents. No claim of matchup win probability without independently validated joint distributions. Integrate actual league settings/rosters only through authorized imports or manual inputs.
+- Maintain a common player ID, position and as-of snapshot contract so draft, weekly, waiver and matchup views share evidence. Support full-PPR first; extend scoring formats, superflex/2QB, combined receiver and league depth after tests.
+- Product acceptance: a user can find a player, see the outlook and uncertainty, compare at least one alternative, and understand why the model flags the player. A result may be 'no defensible upgrade.' Compare outlook/ranking, acquisition timing and matchup outcomes separately; log missed warnings. Live injury, ownership and news feeds must be timestamped; no retroactive use.
+- Delivery sequence: 1) working shared historical board and manual ownership comparison; 2) verified live inputs/roster integration and confidence gates; 3) prospective 2027 draft plus weekly validation, real user beta; 4) paid readiness. Continue research explicitly tied to those milestones. No release/accuracy guarantee.
+
 ## Draft IQ feature — Scare Factor (weekly game-breaking upside)
 User objective: identify players whose weekly ceiling makes an opponent nervous, including inexpensive emerging players, rather than only ranking established stars by season totals.
 - Estimate weekly PPR scoring distributions, 20/25/30/40+ point game probabilities, expected boom weeks, floor and low-score frequency, and a high-percentile ceiling (e.g., p90). Separate probability conditional on participation from unconditional weekly value, with missed games/uncertain status handled explicitly.
