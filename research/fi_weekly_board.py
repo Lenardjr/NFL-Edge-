@@ -115,7 +115,7 @@ def residuals(train,model,point,pos):
     ix=np.argsort(v,kind="stable")
     return v[ix],w[ix],len(t),n
 
-def quantile(v,w,p):return float(v[min(np.searchsorted(np.cumsum(w),p,side="left"),len(v)-1)])
+def quantile(v,w,p):return float(v[min(np.searchsorted(np.round(np.cumsum(w),12),p,side="left"),len(v)-1)])
 
 def score_panel(panel):
     output=[]
@@ -136,7 +136,7 @@ def score_panel(panel):
                     anchor=key[1]*5.+2.5
                     err,w,n,k=residuals(train,model,anchor,r.position)
                     cache[key]=(err-anchor,w,n,k)
-                err,w,n,k=cache[key];v=err+point
+                err,w,n,k=cache[key];v=np.round(err+point,10)
                 rows.append(dict(mean=float(w@v),p20=quantile(v,w,.2),p80=quantile(v,w,.8),p90=quantile(v,w,.9),
                     p_low=float(w[v<LOW[r.position]].sum()),p_boom=float(w[v>=BOOM[r.position]].sum()),p30=float(w[v>=30].sum()),p40=float(w[v>=40].sum()),
                     residual_n=n,band_n=k))
@@ -181,6 +181,9 @@ def demo_board(pred):
     q["projection"]=g.recent
     not_ranked=g["mean"].isna()
     q.loc[not_ranked,["projection","p20","p80","p90","role","matchup"]]=np.nan
+    for col in q.select_dtypes(include=["float"]).columns:
+        q[col]=q[col].round(5)
+        q.loc[q[col].eq(0),col]=0.
     return q.sort_values(["position","projection","pid"],ascending=[True,False,True])
 
 def main():
