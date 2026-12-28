@@ -60,8 +60,8 @@ jobs:
           assert not app.exception, app.exception
           b=load_board()
           q=b.query("position=='QB' and projection==projection").sort_values("projection")
-          app.multiselect[0].set_value([q.pid.iloc[0]])
-          app.multiselect[2].set_value([q.pid.iloc[-1]])
+          next(x for x in app.multiselect if x.label=='Your roster').set_value([q.pid.iloc[0]])
+          next(x for x in app.multiselect if x.label=='Confirmed free agents').set_value([q.pid.iloc[-1]])
           app.run()
           assert not app.exception, app.exception
           assert any("Points difference" in t.value.columns for t in app.dataframe)
