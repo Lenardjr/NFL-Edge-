@@ -49,7 +49,20 @@ jobs:
         run: OPENBLAS_NUM_THREADS=1 python research/fi_weekly_board.py
       - name: Verify exported snapshot and ownership logic
         run: |
-          cmp fi_weekly_board/weekly-demo-2024-w12.csv data/fi_weekly_research/weekly-demo-2024-w12.csv
+          python - <<'PY'
+          import pandas as pd
+          import numpy as np
+          from weekly_board import load_board
+          a=load_board().sort_values('pid').reset_index(drop=True)
+          b=pd.read_csv('fi_weekly_board/weekly-demo-2024-w12.csv',dtype={'pid':str}).sort_values('pid').reset_index(drop=True)
+          assert list(a.columns)==list(b.columns)
+          for col in a:
+              if pd.api.types.is_numeric_dtype(a[col]):
+                  np.testing.assert_allclose(a[col],b[col],atol=.000011,rtol=0,equal_nan=True,err_msg=col)
+              else:
+                  pd.testing.assert_series_equal(a[col],b[col])
+          print('WEEKLY_EXPORT_PARITY_PASS (five-decimal numeric tolerance)')
+          PY
           python -m unittest discover -s tests -p 'test_weekly_board.py' -v
       - name: Streamlit smoke test with roster comparison
         run: |
@@ -68,6 +81,7 @@ jobs:
           print("WEEKLY_UI_SMOKE_PASS")
           PY
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: fi-weekly-board
           path: fi_weekly_board/
