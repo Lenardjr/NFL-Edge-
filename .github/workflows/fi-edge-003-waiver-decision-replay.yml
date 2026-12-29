@@ -1,0 +1,79 @@
+name: FI Edge 003 competitive waiver decision replay
+on:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_waiver_edge_replay.py'
+      - '.github/workflows/fi-edge-003-waiver-decision-replay.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0 scikit-learn==1.8.0
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+          artifact-ids: 17003184561
+          path: fi_draft_research
+          run-id: 49807230055
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+          artifact-ids: 17027615967
+          path: fi_draft_expanded
+          run-id: 49856068945
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+          artifact-ids: 17027799441
+          path: fi_draft_role
+          run-id: 49859236730
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+          artifact-ids: 18110837588
+          path: fi_breakout_frontier
+          run-id: 52441619264
+          github-token: ${{ github.token }}
+      - name: Reproduce fixed-policy replay
+        run: |
+          python research/fi_waiver_edge_replay.py
+          python - <<'PY'
+          import json, math
+          from pathlib import Path
+          a=json.loads(Path("fi_waiver_edge_replay/summary.json").read_text())
+          b=json.loads(Path("data/fi_edge_research/fi-edge-003-local-receipt.json").read_text())
+          def same(x,y,path=""):
+              if isinstance(x,dict):
+                  assert x.keys()==y.keys(),path
+                  for k in x:same(x[k],y[k],path+"/"+k)
+              elif isinstance(x,list):
+                  assert len(x)==len(y),path
+                  for i,(v,w) in enumerate(zip(x,y)):same(v,w,path+"/"+str(i))
+              elif isinstance(x,float):assert math.isclose(x,y,rel_tol=1e-7,abs_tol=1e-7),(path,x,y)
+              else:assert x==y,(path,x,y)
+          for k in ("draft_scenarios","roster_weeks","paired_rows","claims_rows","pickup_rows","skips","tests_pass","rules"):
+              same(a[k],b[k],k)
+          for k in ("metrics","common","claims","pickups"):
+              rows=[x for x in a[k] if x["scope"] in ("2021-24","2025") and x.get("tier","recorded")=="recorded"]
+              same(rows,b[k],k)
+          print("LOCAL RECEIPT PARITY PASS")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fi-edge-waiver-decision-replay
+          path: fi_waiver_edge_replay/
+          retention-days: 90
