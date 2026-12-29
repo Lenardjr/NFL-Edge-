@@ -1,0 +1,1257 @@
+{
+  "experiment": "FI-EDGE-003",
+  "status": "EXPLORATORY_COMPETITIVE_SYNTHETIC",
+  "source_score_sha": "e7442c75e8a857caf2afea8c5a172755a3e718947e2fbc96d447e6b56b7c3116",
+  "rules": {
+    "gate": 0.15,
+    "top_per_pos": 1,
+    "short_per_model_pos": 3,
+    "bonus": 0.75,
+    "min_gain": 1.0,
+    "claim_cost": 0.5,
+    "reversal_cost": 0.75,
+    "max_claims": 3,
+    "seed": 20261218,
+    "bench_weight": 0.2
+  },
+  "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "draft_scenarios": 100,
+  "roster_weeks": 4000,
+  "paired_rows": 10000,
+  "claims_rows": 41600,
+  "pickup_rows": 2081,
+  "skips": [],
+  "tests_pass": true,
+  "file_sha": {
+    "pickup_followups.csv.gz": "d45db15f6843a923af852bd1cc6ebbfd3237b3a9a643b0a7387ae86bfb583cf5",
+    "paired.csv.gz": "0aa5bf4fc149651c72280dcc0ddba2c2f6d9a3b54d1d080794903a12b784517e",
+    "focal_rosters.csv.gz": "86b3ead674284ff76b20932cb24a3691a675b71d04df8fe76c2c7c98c2e1bcfb",
+    "claims.csv.gz": "91d1dfefc0738cf78eb3f84c87c90a4ecd248ae265ec95309ab9de637a1ecf8c"
+  },
+  "limitations": [
+    "5 reused historical seasons; 2025 chronological replication not pristine holdout; scenarios share outcomes, not independent.",
+    "Synthetic persistent ownership, seeded ADP dispersion, two formats; no real ownership or FAAB; predetermined rotating priority; up to three frozen claims, one move per manager/week, no same-round reclaims.",
+    "No injury/news/current roster data; prior stats with last known team bye proxy; common points-based lineup at first kickoff, empty slots zero. Paired shared starter cancels missing scores; differing unresolved left unknown. Inferred bye sensitivity only.",
+    "Top one per source-position free candidate with >=15% score can receive .75 priority bonus after common hurdle; shared top-three union shortlist with baseline and opportunity, no automatic acquisition; operator-defined rules. No profit/ESPN/title claims."
+  ],
+  "metrics": [
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "market_watch",
+      "reference": "opportunity_value",
+      "scope": "2021-24",
+      "n": 480,
+      "resolved": 435,
+      "mean": -0.2386666666666666,
+      "net_resolved": -103.81999999999998,
+      "changed": 128,
+      "changed_resolved": 83,
+      "positive": 36,
+      "negative": 47,
+      "by_year": {
+        "2021": 0.05281553398058262,
+        "2022": -0.43449541284403664,
+        "2023": -0.05420560747663555,
+        "2024": -0.48362068965517235
+      },
+      "complete_rooms": 31,
+      "complete_mean_delta": -0.20903225806451556
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "market_watch",
+      "reference": "opportunity_value",
+      "scope": "2025",
+      "n": 120,
+      "resolved": 112,
+      "mean": -0.18875,
+      "net_resolved": -21.14,
+      "changed": 21,
+      "changed_resolved": 13,
+      "positive": 6,
+      "negative": 7,
+      "by_year": {
+        "2025": -0.18875000000000003
+      },
+      "complete_rooms": 8,
+      "complete_mean_delta": -0.1499999999999999
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "opportunity_value",
+      "reference": "recent_value",
+      "scope": "2021-24",
+      "n": 480,
+      "resolved": 333,
+      "mean": -0.201981981981982,
+      "net_resolved": -67.26,
+      "changed": 359,
+      "changed_resolved": 212,
+      "positive": 104,
+      "negative": 106,
+      "by_year": {
+        "2021": -1.0455,
+        "2022": -0.51575,
+        "2023": 1.3850602409638555,
+        "2024": -0.6368888888888887
+      },
+      "complete_rooms": 4,
+      "complete_mean_delta": 1.7600000000000025
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "opportunity_value",
+      "reference": "recent_value",
+      "scope": "2025",
+      "n": 120,
+      "resolved": 81,
+      "mean": -1.0160493827160493,
+      "net_resolved": -82.29999999999998,
+      "changed": 97,
+      "changed_resolved": 58,
+      "positive": 27,
+      "negative": 31,
+      "by_year": {
+        "2025": -1.0160493827160495
+      },
+      "complete_rooms": 1,
+      "complete_mean_delta": 7.6599999999999975
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "role_watch",
+      "reference": "market_watch",
+      "scope": "2021-24",
+      "n": 480,
+      "resolved": 452,
+      "mean": -0.027433628318584067,
+      "net_resolved": -12.399999999999999,
+      "changed": 49,
+      "changed_resolved": 21,
+      "positive": 11,
+      "negative": 10,
+      "by_year": {
+        "2021": -0.019642857142857146,
+        "2022": 0.06695652173913044,
+        "2023": -0.05803571428571427,
+        "2024": -0.10088495575221237
+      },
+      "complete_rooms": 40,
+      "complete_mean_delta": -0.48250000000000004
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "role_watch",
+      "reference": "market_watch",
+      "scope": "2025",
+      "n": 120,
+      "resolved": 115,
+      "mean": 0.011304347826086886,
+      "net_resolved": 1.2999999999999918,
+      "changed": 25,
+      "changed_resolved": 20,
+      "positive": 10,
+      "negative": 10,
+      "by_year": {
+        "2025": 0.011304347826086886
+      },
+      "complete_rooms": 9,
+      "complete_mean_delta": -1.5222222222222224
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "role_watch",
+      "reference": "opportunity_value",
+      "scope": "2021-24",
+      "n": 480,
+      "resolved": 423,
+      "mean": -0.2631678486997635,
+      "net_resolved": -111.31999999999996,
+      "changed": 154,
+      "changed_resolved": 97,
+      "positive": 44,
+      "negative": 53,
+      "by_year": {
+        "2021": 0.03410526315789483,
+        "2022": -0.37771428571428567,
+        "2023": -0.31403508771929817,
+        "2024": -0.35871559633027517
+      },
+      "complete_rooms": 28,
+      "complete_mean_delta": -1.8349999999999993
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "role_watch",
+      "reference": "opportunity_value",
+      "scope": "2025",
+      "n": 120,
+      "resolved": 113,
+      "mean": -0.0791150442477877,
+      "net_resolved": -8.94000000000001,
+      "changed": 35,
+      "changed_resolved": 28,
+      "positive": 15,
+      "negative": 13,
+      "by_year": {
+        "2025": -0.07911504424778767
+      },
+      "complete_rooms": 7,
+      "complete_mean_delta": -1.3285714285714287
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "role_watch",
+      "reference": "recent_value",
+      "scope": "2021-24",
+      "n": 480,
+      "resolved": 335,
+      "mean": -0.34185074626865686,
+      "net_resolved": -114.52000000000004,
+      "changed": 363,
+      "changed_resolved": 218,
+      "positive": 105,
+      "negative": 111,
+      "by_year": {
+        "2021": -1.088831168831169,
+        "2022": -1.6225882352941179,
+        "2023": 1.3446341463414633,
+        "2024": -0.033186813186813165
+      },
+      "complete_rooms": 5,
+      "complete_mean_delta": -0.09199999999999946
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "arm": "role_watch",
+      "reference": "recent_value",
+      "scope": "2025",
+      "n": 120,
+      "resolved": 79,
+      "mean": -0.9253164556962025,
+      "net_resolved": -73.1,
+      "changed": 100,
+      "changed_resolved": 59,
+      "positive": 29,
+      "negative": 30,
+      "by_year": {
+        "2025": -0.9253164556962027
+      },
+      "complete_rooms": 1,
+      "complete_mean_delta": 6.459999999999998
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "market_watch",
+      "reference": "opportunity_value",
+      "scope": "2021-24",
+      "n": 320,
+      "resolved": 308,
+      "mean": 0.06253246753246759,
+      "net_resolved": 19.26000000000002,
+      "changed": 39,
+      "changed_resolved": 27,
+      "positive": 14,
+      "negative": 13,
+      "by_year": {
+        "2021": 0.13506849315068498,
+        "2022": 0.561842105263158,
+        "2023": -0.15063291139240492,
+        "2024": -0.26749999999999996
+      },
+      "complete_rooms": 27,
+      "complete_mean_delta": -0.35555555555555535
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "market_watch",
+      "reference": "opportunity_value",
+      "scope": "2025",
+      "n": 80,
+      "resolved": 80,
+      "mean": 0.0,
+      "net_resolved": 0.0,
+      "changed": 0,
+      "changed_resolved": 0,
+      "positive": 0,
+      "negative": 0,
+      "by_year": {
+        "2025": 0.0
+      },
+      "complete_rooms": 8,
+      "complete_mean_delta": 0.0
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "opportunity_value",
+      "reference": "recent_value",
+      "scope": "2021-24",
+      "n": 320,
+      "resolved": 239,
+      "mean": 1.0863598326359831,
+      "net_resolved": 259.64,
+      "changed": 242,
+      "changed_resolved": 161,
+      "positive": 84,
+      "negative": 77,
+      "by_year": {
+        "2021": -2.011764705882353,
+        "2022": 1.7140625,
+        "2023": 2.962424242424242,
+        "2024": 0.983103448275862
+      },
+      "complete_rooms": 5,
+      "complete_mean_delta": 21.363999999999997
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "opportunity_value",
+      "reference": "recent_value",
+      "scope": "2025",
+      "n": 80,
+      "resolved": 52,
+      "mean": 0.6665384615384616,
+      "net_resolved": 34.660000000000004,
+      "changed": 62,
+      "changed_resolved": 34,
+      "positive": 18,
+      "negative": 16,
+      "by_year": {
+        "2025": 0.6665384615384617
+      },
+      "complete_rooms": 1,
+      "complete_mean_delta": 0.0
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "role_watch",
+      "reference": "market_watch",
+      "scope": "2021-24",
+      "n": 320,
+      "resolved": 316,
+      "mean": -0.1829113924050633,
+      "net_resolved": -57.800000000000004,
+      "changed": 18,
+      "changed_resolved": 14,
+      "positive": 6,
+      "negative": 8,
+      "by_year": {
+        "2021": 0.021794871794871832,
+        "2022": -0.762820512820513,
+        "2023": 0.0,
+        "2024": 0.0
+      },
+      "complete_rooms": 30,
+      "complete_mean_delta": -0.16666666666666666
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "role_watch",
+      "reference": "market_watch",
+      "scope": "2025",
+      "n": 80,
+      "resolved": 80,
+      "mean": 0.0,
+      "net_resolved": 0.0,
+      "changed": 0,
+      "changed_resolved": 0,
+      "positive": 0,
+      "negative": 0,
+      "by_year": {
+        "2025": 0.0
+      },
+      "complete_rooms": 8,
+      "complete_mean_delta": 0.0
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "role_watch",
+      "reference": "opportunity_value",
+      "scope": "2021-24",
+      "n": 320,
+      "resolved": 308,
+      "mean": -0.12512987012987006,
+      "net_resolved": -38.53999999999998,
+      "changed": 39,
+      "changed_resolved": 27,
+      "positive": 13,
+      "negative": 14,
+      "by_year": {
+        "2021": 0.1628169014084508,
+        "2022": -0.2153846153846154,
+        "2023": -0.15063291139240492,
+        "2024": -0.26749999999999996
+      },
+      "complete_rooms": 27,
+      "complete_mean_delta": -0.35555555555555535
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "role_watch",
+      "reference": "opportunity_value",
+      "scope": "2025",
+      "n": 80,
+      "resolved": 80,
+      "mean": 0.0,
+      "net_resolved": 0.0,
+      "changed": 0,
+      "changed_resolved": 0,
+      "positive": 0,
+      "negative": 0,
+      "by_year": {
+        "2025": 0.0
+      },
+      "complete_rooms": 8,
+      "complete_mean_delta": 0.0
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "role_watch",
+      "reference": "recent_value",
+      "scope": "2021-24",
+      "n": 320,
+      "resolved": 242,
+      "mean": 0.7590082644628097,
+      "net_resolved": 183.67999999999995,
+      "changed": 237,
+      "changed_resolved": 159,
+      "positive": 77,
+      "negative": 82,
+      "by_year": {
+        "2021": -2.6086792452830188,
+        "2022": 1.6046875000000003,
+        "2023": 2.7405970149253727,
+        "2024": 0.6141379310344829
+      },
+      "complete_rooms": 6,
+      "complete_mean_delta": 13.069999999999999
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "arm": "role_watch",
+      "reference": "recent_value",
+      "scope": "2025",
+      "n": 80,
+      "resolved": 52,
+      "mean": 0.6665384615384616,
+      "net_resolved": 34.660000000000004,
+      "changed": 62,
+      "changed_resolved": 34,
+      "positive": 18,
+      "negative": 16,
+      "by_year": {
+        "2025": 0.6665384615384617
+      },
+      "complete_rooms": 1,
+      "complete_mean_delta": 0.0
+    }
+  ],
+  "common": [
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "scope": "2021-24",
+      "n": 315,
+      "total": 480,
+      "means": [
+        {
+          "arm": "opportunity_value",
+          "reference": "recent_value",
+          "mean": -0.30780952380952376
+        },
+        {
+          "arm": "market_watch",
+          "reference": "opportunity_value",
+          "mean": -0.15244444444444447
+        },
+        {
+          "arm": "role_watch",
+          "reference": "opportunity_value",
+          "mean": -0.09403174603174602
+        },
+        {
+          "arm": "role_watch",
+          "reference": "market_watch",
+          "mean": 0.058412698412698416
+        },
+        {
+          "arm": "role_watch",
+          "reference": "recent_value",
+          "mean": -0.40184126984126994
+        }
+      ]
+    },
+    {
+      "tier": "recorded",
+      "format": "12_standard",
+      "scope": "2025",
+      "n": 78,
+      "total": 120,
+      "means": [
+        {
+          "arm": "opportunity_value",
+          "reference": "recent_value",
+          "mean": -1.0551282051282052
+        },
+        {
+          "arm": "market_watch",
+          "reference": "opportunity_value",
+          "mean": 0.26538461538461544
+        },
+        {
+          "arm": "role_watch",
+          "reference": "opportunity_value",
+          "mean": -0.04615384615384615
+        },
+        {
+          "arm": "role_watch",
+          "reference": "market_watch",
+          "mean": -0.3115384615384616
+        },
+        {
+          "arm": "role_watch",
+          "reference": "recent_value",
+          "mean": -1.1012820512820518
+        }
+      ]
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "scope": "2021-24",
+      "n": 234,
+      "total": 320,
+      "means": [
+        {
+          "arm": "opportunity_value",
+          "reference": "recent_value",
+          "mean": 0.9462393162393161
+        },
+        {
+          "arm": "market_watch",
+          "reference": "opportunity_value",
+          "mean": 0.11564102564102574
+        },
+        {
+          "arm": "role_watch",
+          "reference": "opportunity_value",
+          "mean": -0.13008547008547003
+        },
+        {
+          "arm": "role_watch",
+          "reference": "market_watch",
+          "mean": -0.2457264957264958
+        },
+        {
+          "arm": "role_watch",
+          "reference": "recent_value",
+          "mean": 0.816153846153846
+        }
+      ]
+    },
+    {
+      "tier": "recorded",
+      "format": "8_combined",
+      "scope": "2025",
+      "n": 52,
+      "total": 80,
+      "means": [
+        {
+          "arm": "opportunity_value",
+          "reference": "recent_value",
+          "mean": 0.6665384615384617
+        },
+        {
+          "arm": "market_watch",
+          "reference": "opportunity_value",
+          "mean": 0.0
+        },
+        {
+          "arm": "role_watch",
+          "reference": "opportunity_value",
+          "mean": 0.0
+        },
+        {
+          "arm": "role_watch",
+          "reference": "market_watch",
+          "mean": 0.0
+        },
+        {
+          "arm": "role_watch",
+          "reference": "recent_value",
+          "mean": 0.6665384615384617
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "format": "12_standard",
+      "policy": "market_watch",
+      "scope": "2021-24",
+      "weeks": 384,
+      "submitted": 358,
+      "moves": 267,
+      "lost_first": 234,
+      "bonus_moves": 45,
+      "market_signal_weeks": 384,
+      "role_signal_weeks": 384,
+      "mean_free": 236.47395833333334,
+      "mean_scored_free": 165.33072916666666
+    },
+    {
+      "format": "12_standard",
+      "policy": "market_watch",
+      "scope": "2025",
+      "weeks": 96,
+      "submitted": 85,
+      "moves": 59,
+      "lost_first": 56,
+      "bonus_moves": 10,
+      "market_signal_weeks": 96,
+      "role_signal_weeks": 96,
+      "mean_free": 245.42708333333334,
+      "mean_scored_free": 176.11458333333334
+    },
+    {
+      "format": "12_standard",
+      "policy": "opportunity_value",
+      "scope": "2021-24",
+      "weeks": 384,
+      "submitted": 356,
+      "moves": 264,
+      "lost_first": 229,
+      "bonus_moves": 0,
+      "market_signal_weeks": 384,
+      "role_signal_weeks": 384,
+      "mean_free": 236.48697916666666,
+      "mean_scored_free": 165.34375
+    },
+    {
+      "format": "12_standard",
+      "policy": "opportunity_value",
+      "scope": "2025",
+      "weeks": 96,
+      "submitted": 85,
+      "moves": 58,
+      "lost_first": 56,
+      "bonus_moves": 0,
+      "market_signal_weeks": 96,
+      "role_signal_weeks": 96,
+      "mean_free": 245.35416666666666,
+      "mean_scored_free": 176.15625
+    },
+    {
+      "format": "12_standard",
+      "policy": "recent_value",
+      "scope": "2021-24",
+      "weeks": 384,
+      "submitted": 336,
+      "moves": 207,
+      "lost_first": 261,
+      "bonus_moves": 0,
+      "market_signal_weeks": 384,
+      "role_signal_weeks": 384,
+      "mean_free": 236.61458333333334,
+      "mean_scored_free": 165.453125
+    },
+    {
+      "format": "12_standard",
+      "policy": "recent_value",
+      "scope": "2025",
+      "weeks": 96,
+      "submitted": 83,
+      "moves": 50,
+      "lost_first": 64,
+      "bonus_moves": 0,
+      "market_signal_weeks": 96,
+      "role_signal_weeks": 96,
+      "mean_free": 245.34375,
+      "mean_scored_free": 176.05208333333334
+    },
+    {
+      "format": "12_standard",
+      "policy": "role_watch",
+      "scope": "2021-24",
+      "weeks": 384,
+      "submitted": 357,
+      "moves": 268,
+      "lost_first": 232,
+      "bonus_moves": 50,
+      "market_signal_weeks": 384,
+      "role_signal_weeks": 384,
+      "mean_free": 236.44010416666666,
+      "mean_scored_free": 165.33333333333334
+    },
+    {
+      "format": "12_standard",
+      "policy": "role_watch",
+      "scope": "2025",
+      "weeks": 96,
+      "submitted": 85,
+      "moves": 60,
+      "lost_first": 54,
+      "bonus_moves": 16,
+      "market_signal_weeks": 96,
+      "role_signal_weeks": 96,
+      "mean_free": 245.45833333333334,
+      "mean_scored_free": 176.125
+    },
+    {
+      "format": "8_combined",
+      "policy": "market_watch",
+      "scope": "2021-24",
+      "weeks": 256,
+      "submitted": 236,
+      "moves": 182,
+      "lost_first": 157,
+      "bonus_moves": 19,
+      "market_signal_weeks": 256,
+      "role_signal_weeks": 256,
+      "mean_free": 272.8515625,
+      "mean_scored_free": 176.09765625
+    },
+    {
+      "format": "8_combined",
+      "policy": "market_watch",
+      "scope": "2025",
+      "weeks": 64,
+      "submitted": 62,
+      "moves": 42,
+      "lost_first": 42,
+      "bonus_moves": 1,
+      "market_signal_weeks": 64,
+      "role_signal_weeks": 64,
+      "mean_free": 283.328125,
+      "mean_scored_free": 187.4375
+    },
+    {
+      "format": "8_combined",
+      "policy": "opportunity_value",
+      "scope": "2021-24",
+      "weeks": 256,
+      "submitted": 236,
+      "moves": 180,
+      "lost_first": 156,
+      "bonus_moves": 0,
+      "market_signal_weeks": 256,
+      "role_signal_weeks": 256,
+      "mean_free": 272.8515625,
+      "mean_scored_free": 176.1015625
+    },
+    {
+      "format": "8_combined",
+      "policy": "opportunity_value",
+      "scope": "2025",
+      "weeks": 64,
+      "submitted": 62,
+      "moves": 42,
+      "lost_first": 42,
+      "bonus_moves": 0,
+      "market_signal_weeks": 64,
+      "role_signal_weeks": 64,
+      "mean_free": 283.328125,
+      "mean_scored_free": 187.4375
+    },
+    {
+      "format": "8_combined",
+      "policy": "recent_value",
+      "scope": "2021-24",
+      "weeks": 256,
+      "submitted": 227,
+      "moves": 140,
+      "lost_first": 168,
+      "bonus_moves": 0,
+      "market_signal_weeks": 256,
+      "role_signal_weeks": 256,
+      "mean_free": 272.8984375,
+      "mean_scored_free": 176.140625
+    },
+    {
+      "format": "8_combined",
+      "policy": "recent_value",
+      "scope": "2025",
+      "weeks": 64,
+      "submitted": 61,
+      "moves": 39,
+      "lost_first": 48,
+      "bonus_moves": 0,
+      "market_signal_weeks": 64,
+      "role_signal_weeks": 64,
+      "mean_free": 283.21875,
+      "mean_scored_free": 187.390625
+    },
+    {
+      "format": "8_combined",
+      "policy": "role_watch",
+      "scope": "2021-24",
+      "weeks": 256,
+      "submitted": 235,
+      "moves": 181,
+      "lost_first": 153,
+      "bonus_moves": 15,
+      "market_signal_weeks": 256,
+      "role_signal_weeks": 256,
+      "mean_free": 272.875,
+      "mean_scored_free": 176.10546875
+    },
+    {
+      "format": "8_combined",
+      "policy": "role_watch",
+      "scope": "2025",
+      "weeks": 64,
+      "submitted": 62,
+      "moves": 42,
+      "lost_first": 42,
+      "bonus_moves": 1,
+      "market_signal_weeks": 64,
+      "role_signal_weeks": 64,
+      "mean_free": 283.328125,
+      "mean_scored_free": 187.4375
+    }
+  ],
+  "pickups": [
+    {
+      "format": "12_standard",
+      "policy": "market_watch",
+      "scope": "2021-24",
+      "subset": "all",
+      "moves": 267,
+      "started_next3": 259,
+      "known_start_points": 6312.04,
+      "unknown_starts": 42,
+      "skill_moves": 227,
+      "documented": 75,
+      "unresolved": 43
+    },
+    {
+      "format": "12_standard",
+      "policy": "market_watch",
+      "scope": "2021-24",
+      "subset": "bonus",
+      "moves": 45,
+      "started_next3": 43,
+      "known_start_points": 765.4999999999999,
+      "unknown_starts": 6,
+      "skill_moves": 45,
+      "documented": 6,
+      "unresolved": 4
+    },
+    {
+      "format": "12_standard",
+      "policy": "market_watch",
+      "scope": "2025",
+      "subset": "all",
+      "moves": 59,
+      "started_next3": 55,
+      "known_start_points": 1243.1,
+      "unknown_starts": 5,
+      "skill_moves": 49,
+      "documented": 11,
+      "unresolved": 8
+    },
+    {
+      "format": "12_standard",
+      "policy": "market_watch",
+      "scope": "2025",
+      "subset": "bonus",
+      "moves": 10,
+      "started_next3": 9,
+      "known_start_points": 94.9,
+      "unknown_starts": 3,
+      "skill_moves": 10,
+      "documented": 3,
+      "unresolved": 4
+    },
+    {
+      "format": "12_standard",
+      "policy": "opportunity_value",
+      "scope": "2021-24",
+      "subset": "all",
+      "moves": 264,
+      "started_next3": 255,
+      "known_start_points": 6145.12,
+      "unknown_starts": 43,
+      "skill_moves": 224,
+      "documented": 75,
+      "unresolved": 45
+    },
+    {
+      "format": "12_standard",
+      "policy": "opportunity_value",
+      "scope": "2021-24",
+      "subset": "bonus",
+      "moves": 0,
+      "started_next3": 0,
+      "known_start_points": 0.0,
+      "unknown_starts": 0,
+      "skill_moves": 0,
+      "documented": 0,
+      "unresolved": 0
+    },
+    {
+      "format": "12_standard",
+      "policy": "opportunity_value",
+      "scope": "2025",
+      "subset": "all",
+      "moves": 58,
+      "started_next3": 55,
+      "known_start_points": 1326.8,
+      "unknown_starts": 2,
+      "skill_moves": 49,
+      "documented": 11,
+      "unresolved": 7
+    },
+    {
+      "format": "12_standard",
+      "policy": "opportunity_value",
+      "scope": "2025",
+      "subset": "bonus",
+      "moves": 0,
+      "started_next3": 0,
+      "known_start_points": 0.0,
+      "unknown_starts": 0,
+      "skill_moves": 0,
+      "documented": 0,
+      "unresolved": 0
+    },
+    {
+      "format": "12_standard",
+      "policy": "recent_value",
+      "scope": "2021-24",
+      "subset": "all",
+      "moves": 207,
+      "started_next3": 198,
+      "known_start_points": 5212.32,
+      "unknown_starts": 24,
+      "skill_moves": 169,
+      "documented": 64,
+      "unresolved": 31
+    },
+    {
+      "format": "12_standard",
+      "policy": "recent_value",
+      "scope": "2021-24",
+      "subset": "bonus",
+      "moves": 0,
+      "started_next3": 0,
+      "known_start_points": 0.0,
+      "unknown_starts": 0,
+      "skill_moves": 0,
+      "documented": 0,
+      "unresolved": 0
+    },
+    {
+      "format": "12_standard",
+      "policy": "recent_value",
+      "scope": "2025",
+      "subset": "all",
+      "moves": 50,
+      "started_next3": 49,
+      "known_start_points": 1277.7200000000003,
+      "unknown_starts": 4,
+      "skill_moves": 38,
+      "documented": 14,
+      "unresolved": 9
+    },
+    {
+      "format": "12_standard",
+      "policy": "recent_value",
+      "scope": "2025",
+      "subset": "bonus",
+      "moves": 0,
+      "started_next3": 0,
+      "known_start_points": 0.0,
+      "unknown_starts": 0,
+      "skill_moves": 0,
+      "documented": 0,
+      "unresolved": 0
+    },
+    {
+      "format": "12_standard",
+      "policy": "role_watch",
+      "scope": "2021-24",
+      "subset": "all",
+      "moves": 268,
+      "started_next3": 260,
+      "known_start_points": 6171.299999999999,
+      "unknown_starts": 46,
+      "skill_moves": 228,
+      "documented": 72,
+      "unresolved": 46
+    },
+    {
+      "format": "12_standard",
+      "policy": "role_watch",
+      "scope": "2021-24",
+      "subset": "bonus",
+      "moves": 50,
+      "started_next3": 49,
+      "known_start_points": 901.6999999999999,
+      "unknown_starts": 7,
+      "skill_moves": 50,
+      "documented": 8,
+      "unresolved": 4
+    },
+    {
+      "format": "12_standard",
+      "policy": "role_watch",
+      "scope": "2025",
+      "subset": "all",
+      "moves": 60,
+      "started_next3": 56,
+      "known_start_points": 1243.28,
+      "unknown_starts": 4,
+      "skill_moves": 50,
+      "documented": 13,
+      "unresolved": 7
+    },
+    {
+      "format": "12_standard",
+      "policy": "role_watch",
+      "scope": "2025",
+      "subset": "bonus",
+      "moves": 16,
+      "started_next3": 15,
+      "known_start_points": 263.3,
+      "unknown_starts": 2,
+      "skill_moves": 16,
+      "documented": 6,
+      "unresolved": 3
+    },
+    {
+      "format": "8_combined",
+      "policy": "market_watch",
+      "scope": "2021-24",
+      "subset": "all",
+      "moves": 182,
+      "started_next3": 174,
+      "known_start_points": 5615.779999999999,
+      "unknown_starts": 32,
+      "skill_moves": 158,
+      "documented": 78,
+      "unresolved": 23
+    },
+    {
+      "format": "8_combined",
+      "policy": "market_watch",
+      "scope": "2021-24",
+      "subset": "bonus",
+      "moves": 19,
+      "started_next3": 19,
+      "known_start_points": 445.3,
+      "unknown_starts": 2,
+      "skill_moves": 19,
+      "documented": 8,
+      "unresolved": 1
+    },
+    {
+      "format": "8_combined",
+      "policy": "market_watch",
+      "scope": "2025",
+      "subset": "all",
+      "moves": 42,
+      "started_next3": 42,
+      "known_start_points": 1384.42,
+      "unknown_starts": 6,
+      "skill_moves": 38,
+      "documented": 20,
+      "unresolved": 8
+    },
+    {
+      "format": "8_combined",
+      "policy": "market_watch",
+      "scope": "2025",
+      "subset": "bonus",
+      "moves": 1,
+      "started_next3": 1,
+      "known_start_points": 8.5,
+      "unknown_starts": 1,
+      "skill_moves": 1,
+      "documented": 0,
+      "unresolved": 1
+    },
+    {
+      "format": "8_combined",
+      "policy": "opportunity_value",
+      "scope": "2021-24",
+      "subset": "all",
+      "moves": 180,
+      "started_next3": 170,
+      "known_start_points": 5507.619999999999,
+      "unknown_starts": 30,
+      "skill_moves": 156,
+      "documented": 72,
+      "unresolved": 24
+    },
+    {
+      "format": "8_combined",
+      "policy": "opportunity_value",
+      "scope": "2021-24",
+      "subset": "bonus",
+      "moves": 0,
+      "started_next3": 0,
+      "known_start_points": 0.0,
+      "unknown_starts": 0,
+      "skill_moves": 0,
+      "documented": 0,
+      "unresolved": 0
+    },
+    {
+      "format": "8_combined",
+      "policy": "opportunity_value",
+      "scope": "2025",
+      "subset": "all",
+      "moves": 42,
+      "started_next3": 42,
+      "known_start_points": 1384.42,
+      "unknown_starts": 6,
+      "skill_moves": 38,
+      "documented": 20,
+      "unresolved": 8
+    },
+    {
+      "format": "8_combined",
+      "policy": "opportunity_value",
+      "scope": "2025",
+      "subset": "bonus",
+      "moves": 0,
+      "started_next3": 0,
+      "known_start_points": 0.0,
+      "unknown_starts": 0,
+      "skill_moves": 0,
+      "documented": 0,
+      "unresolved": 0
+    },
+    {
+      "format": "8_combined",
+      "policy": "recent_value",
+      "scope": "2021-24",
+      "subset": "all",
+      "moves": 140,
+      "started_next3": 140,
+      "known_start_points": 4675.36,
+      "unknown_starts": 21,
+      "skill_moves": 119,
+      "documented": 66,
+      "unresolved": 10
+    },
+    {
+      "format": "8_combined",
+      "policy": "recent_value",
+      "scope": "2021-24",
+      "subset": "bonus",
+      "moves": 0,
+      "started_next3": 0,
+      "known_start_points": 0.0,
+      "unknown_starts": 0,
+      "skill_moves": 0,
+      "documented": 0,
+      "unresolved": 0
+    },
+    {
+      "format": "8_combined",
+      "policy": "recent_value",
+      "scope": "2025",
+      "subset": "all",
+      "moves": 39,
+      "started_next3": 38,
+      "known_start_points": 1234.6000000000001,
+      "unknown_starts": 5,
+      "skill_moves": 33,
+      "documented": 13,
+      "unresolved": 9
+    },
+    {
+      "format": "8_combined",
+      "policy": "recent_value",
+      "scope": "2025",
+      "subset": "bonus",
+      "moves": 0,
+      "started_next3": 0,
+      "known_start_points": 0.0,
+      "unknown_starts": 0,
+      "skill_moves": 0,
+      "documented": 0,
+      "unresolved": 0
+    },
+    {
+      "format": "8_combined",
+      "policy": "role_watch",
+      "scope": "2021-24",
+      "subset": "all",
+      "moves": 181,
+      "started_next3": 172,
+      "known_start_points": 5476.34,
+      "unknown_starts": 33,
+      "skill_moves": 157,
+      "documented": 77,
+      "unresolved": 25
+    },
+    {
+      "format": "8_combined",
+      "policy": "role_watch",
+      "scope": "2021-24",
+      "subset": "bonus",
+      "moves": 15,
+      "started_next3": 15,
+      "known_start_points": 389.8,
+      "unknown_starts": 1,
+      "skill_moves": 15,
+      "documented": 9,
+      "unresolved": 1
+    },
+    {
+      "format": "8_combined",
+      "policy": "role_watch",
+      "scope": "2025",
+      "subset": "all",
+      "moves": 42,
+      "started_next3": 42,
+      "known_start_points": 1384.42,
+      "unknown_starts": 6,
+      "skill_moves": 38,
+      "documented": 20,
+      "unresolved": 8
+    },
+    {
+      "format": "8_combined",
+      "policy": "role_watch",
+      "scope": "2025",
+      "subset": "bonus",
+      "moves": 1,
+      "started_next3": 1,
+      "known_start_points": 8.5,
+      "unknown_starts": 1,
+      "skill_moves": 1,
+      "documented": 0,
+      "unresolved": 1
+    }
+  ]
+}
