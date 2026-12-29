@@ -1,6 +1,6 @@
 # FI-PRODUCT-003 — Player scouting, age, depth chart and opportunity ledger
 
-Status: historical display prototype; no new recommendations, no production deployment. User requirement: age and depth chart for every draft player and complete scouting profile.
+Status: historical display prototype; no new recommendations, no production deployment. [Cloud run 52437397821](https://github.com/Lenardjr/NFL-Edge-/actions/runs/52437397821) succeeded: archived-source replay and profile parity, five unit tests, scouting page and Draft Desk integration smoke tests. Artifact 18109902057. User requirement: age and depth chart for every draft player and complete scouting profile.
 
 **Preseason cutoff**: 2025-08-25 00:00 UTC, start of archived 12-team PPR ADP window. Latest strictly prior per-team depth snapshot: 2025-08-24 07:14:21 UTC for all 32 teams. Source: pinned baseline 49807230055 (artifact 17003184561), expanded 49856068945 (17027615967), backfield 50849960133 (17458334433). Verify source receipts, ADP identity/price reconciliation, and dated snapshot; changing post-cutoff depth names cannot change selected archive. No 2025 season scoring is read. Historical weekly statistics use W1–17 of 2022–24, documented records, not zero imputation. Full manifest with data SHA-256 in [manifest](../data/fi_player_scouting/manifest.json).
 
