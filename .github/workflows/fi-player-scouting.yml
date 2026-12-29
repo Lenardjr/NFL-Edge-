@@ -1,0 +1,102 @@
+name: FI player scouting and depth archive
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_player_scouting.py'
+      - 'player_scouting.py'
+      - 'pages/1_Draft_Desk.py'
+      - 'pages/4_Player_Scouting.py'
+      - 'data/fi_player_scouting/**'
+      - 'tests/test_player_scouting.py'
+      - '.github/workflows/fi-player-scouting.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  research:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6 streamlit==1.41.1
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17003184561
+          merge-multiple: true
+          path: fi_draft_research
+          run-id: 49807230055
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027615967
+          merge-multiple: true
+          path: fi_draft_expanded
+          run-id: 49856068945
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17458334433
+          merge-multiple: true
+          path: fi_draft_backfield_ci
+          run-id: 50849960133
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Reproduce dated profile and opportunity snapshot
+        run: |
+          python research/fi_player_scouting.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from player_scouting import load_scouting,FILES
+          from pandas import read_csv
+          import pandas as pd
+          committed=load_scouting()
+          actual=json.loads(Path("fi_player_scouting/summary.json").read_text())
+          expected=json.loads(Path("data/fi_player_scouting/manifest.json").read_text())
+          for k in expected:
+              if k!="file_sha256":assert actual[k]==expected[k],k
+          for k,n in FILES.items():
+              pd.testing.assert_frame_equal(committed[k],read_csv(Path("fi_player_scouting")/n,dtype={"pid":str,"profile_id":str}),check_exact=False,atol=1e-5,rtol=0)
+          print("SCOUTING_REPLAY_PARITY_PASS")
+          PY
+          python -m unittest discover -s tests -p 'test_player_scouting.py' -v
+      - name: Smoke test player detail and all-team chart
+        run: |
+          python - <<'PY'
+          from streamlit.testing.v1 import AppTest
+          a=AppTest.from_file("pages/4_Player_Scouting.py",default_timeout=60).run()
+          assert not a.exception and not a.error,(a.exception,a.error)
+          next(x for x in a.text_input if x.label=="Search name").set_value("Chuba Hubbard")
+          a.run()
+          assert not a.exception and not a.error,(a.exception,a.error)
+          assert any(x.label=="Age at cutoff" and x.value=="26" for x in a.metric)
+          assert any("Player" in t.value.columns and "Chuba Hubbard" in t.value["Player"].tolist() for t in a.dataframe)
+          next(x for x in a.selectbox if x.label=="NFL team").set_value("CAR")
+          next(x for x in a.selectbox if x.label=="Depth position").set_value("RB")
+          a.run()
+          assert not a.exception and not a.error,(a.exception,a.error)
+          print("SCOUTING_UI_PASS")
+          PY
+      - name: Smoke test draft comparison profile integration
+        run: |
+          python - <<'PY'
+          from streamlit.testing.v1 import AppTest
+          a=AppTest.from_file("pages/1_Draft_Desk.py",default_timeout=60).run()
+          assert not a.exception and not a.error,(a.exception,a.error)
+          next(x for x in a.button if x.label=="Mock to round 2").click()
+          a.run()
+          assert not a.exception and not a.error,(a.exception,a.error)
+          assert any(x.label.startswith("Full scouting profile:") for x in a.button)
+          print("DRAFT_PROFILE_UI_PASS")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-player-scouting
+          path: fi_player_scouting/
+          retention-days: 90
