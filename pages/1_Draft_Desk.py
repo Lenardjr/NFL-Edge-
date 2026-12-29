@@ -2,6 +2,7 @@
 import streamlit as st
 import pandas as pd
 import numpy as np
+from player_scouting import load_scouting, profile_for_draft, player_depth, team_depth, display_value as scout_value
 from draft_desk import Desk,FORMATS,FIELD_NAMES,DETAIL_FIELDS,load_board
 
 st.set_page_config(page_title="Draft Desk | NFL Edge",layout="wide",page_icon="🏈")
@@ -12,6 +13,8 @@ try:board=load_board()
 except Exception as exc:
     st.error(f"Cannot verify the archived board: {exc}")
     st.stop()
+
+st.caption("Open Player Scouting from the sidebar for the full historical player directory and team depth charts.")
 
 fmt_name=st.selectbox("League format",list(FORMATS))
 fmt=FORMATS[fmt_name]
@@ -123,3 +126,22 @@ detail_table=pd.DataFrame([{"Evidence":label,pa["name"]:detail(pa,key),pb["name"
 st.dataframe(detail_table,hide_index=True,use_container_width=True)
 st.caption("Prior opportunities = pass attempts + rush attempts + targets per recorded game; recorded weeks are not verified games played. Role/context and ridge are challenger forecasts. Offensive line, current injury status and other unsupported factors are not silently scored.")
 st.download_button("Export available decision board",show.to_csv(index=False),file_name="draft-board-2025.csv",mime="text/csv")
+
+with st.expander("Detailed age, career and depth-chart profiles",expanded=True):
+    try:
+        scouting=load_scouting()
+        for p in [pa,pb]:
+            profile=profile_for_draft(scouting,int(p.player_id))
+            st.markdown(f"**{p['name']}** · age {scout_value(profile.age)} · {scout_value(profile.team)} · rookie season {scout_value(profile.rookie_season)}")
+            st.caption(f"NFL draft round {scout_value(profile.draft_round)}, pick {scout_value(profile.draft_pick)} · {profile.depth_status} · {scout_value(profile.depth_as_of)}")
+            own=player_depth(scouting,profile.profile_id)
+            if own.empty:st.caption("No dated chart entry; do not infer the role.")
+            elif pd.notna(profile.team):
+                peers=team_depth(scouting,profile.team,p.position)
+                if not peers.empty:st.dataframe(peers[["pos_rank","pos_slot","player_name","age","adp"]].rename(columns={"pos_rank":"Depth rank","pos_slot":"Slot","player_name":"Player","age":"Age","adp":"ADP"}),hide_index=True,use_container_width=True)
+            if st.button(f"Full scouting profile: {p['name']}",key=f"scout_{p.player_id}"):
+                st.session_state["scout_profile"]=profile.profile_id
+                st.switch_page("pages/4_Player_Scouting.py")
+        st.caption("Age and dated chart are display-only; no change to recommendation scores. Snapshot 2025-08-24, not a current depth chart.")
+    except Exception as e:
+        st.error(f"Historical profile data unavailable: {e}")
