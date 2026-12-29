@@ -1,0 +1,81 @@
+name: FI edge historical breakout frontier
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_breakout_frontier.py'
+      - 'research/fi_breakout_frontier_diagnostics.py'
+      - 'data/fi_edge_research/fi-edge-001-local-receipt.json'
+      - '.github/workflows/fi-edge-breakout-frontier.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  research:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0 scikit-learn==1.8.0
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17003184561
+          merge-multiple: true
+          path: fi_draft_research
+          run-id: 49807230055
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027615967
+          merge-multiple: true
+          path: fi_draft_expanded
+          run-id: 49856068945
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027799441
+          merge-multiple: true
+          path: fi_draft_role
+          run-id: 49859236730
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Reproduce chronological research and coverage diagnostics
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          python research/fi_breakout_frontier.py
+          python research/fi_breakout_frontier_diagnostics.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          s=json.loads(Path("fi_breakout_frontier/summary.json").read_text())
+          d=json.loads(Path("fi_breakout_frontier/diagnostics.json").read_text())
+          local=json.loads(Path("data/fi_edge_research/fi-edge-001-local-receipt.json").read_text())
+          for key in ["experiment","status","seasons","evaluation","replication_year","windows","target","start","spike","primary_challenger","primary_reference","coverage","capacity","cooldown","mutation_pass"]:
+              assert s[key]==local[key],key
+          assert sum(q["size"] for q in s["coverage"])==11958
+          def compare(rows,expected,keys,counts,metrics):
+              lookup={tuple(q[k] for k in keys):q for q in rows}
+              for r in expected:
+                  q=lookup[tuple(r[k] for k in keys)]
+                  for k in counts:assert q[k]==r[k],(keys,k,q,r)
+                  for k in metrics:
+                      if q[k] is None:assert r[k] is None
+                      else:assert abs(q[k]-r[k])<0.0002,(keys,k,q[k],r[k])
+          compare(s["prob_metrics"],local["prob_metrics"],["cohort","scope","position","model","selection"],["n","hits","unresolved"],["brier","ap","logloss"])
+          compare(s["alert_metrics"],local["alert_metrics"],["cohort","scope","position","policy","mode"],["alerts","hits","strict_early","unresolved"],["hit_rate"])
+          compare(d["coverage_subgroups"],local["posthoc_no_adp"],["scope","coverage","method"],["n","hits","unresolved","shortlist_alerts","shortlist_hits","shortlist_strict_early"],["ap","brier","shortlist_hit_rate"])
+          compare(d["indicator_aggregate"],local["indicator_aggregate"],["scope","indicator"],["n","hits","unresolved"],["rate"])
+          print("EDGE_BREAKOUT_REPRODUCTION_PASS")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-edge-breakout-frontier
+          path: fi_breakout_frontier/
+          retention-days: 90
