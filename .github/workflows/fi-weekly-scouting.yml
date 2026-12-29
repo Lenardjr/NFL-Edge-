@@ -1,0 +1,106 @@
+name: FI weekly scouting claim-drop rehearsal
+on:
+  workflow_dispatch:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_weekly_scouting.py'
+      - 'weekly_scouting.py'
+      - 'pages/2_Weekly_Outlook.py'
+      - 'tests/test_weekly_scouting.py'
+      - 'data/fi_weekly_scouting/**'
+      - '.github/workflows/fi-weekly-scouting.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  research:
+    if: github.ref == 'refs/heads/fantasy-intelligence-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==2.2.6 scikit-learn==1.6.1 streamlit==1.41.1
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17003184561
+          merge-multiple: true
+          path: fi_draft_research
+          run-id: 49807230055
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027615967
+          merge-multiple: true
+          path: fi_draft_expanded
+          run-id: 49856068945
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027799441
+          merge-multiple: true
+          path: fi_draft_role
+          run-id: 49859236730
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17458334433
+          merge-multiple: true
+          path: fi_draft_backfield_ci
+          run-id: 50849960133
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 18021549865
+          merge-multiple: true
+          path: fi_weekly_board
+          run-id: 52228450016
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Rebuild historical snapshots and compare against pinned bundle
+        run: |
+          OPENBLAS_NUM_THREADS=1 python research/fi_weekly_scouting.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          import pandas as pd
+          from weekly_scouting import load_scouting, FILES
+          committed=load_scouting()
+          output=Path("fi_weekly_scouting")
+          s=json.loads((output/"summary.json").read_text())
+          for k,v in committed["summary"].items():
+              if k!="file_sha256":assert s[k]==v,k
+          for k,n in zip(["board2025","profiles","history","room","depth"],FILES):
+              pd.testing.assert_frame_equal(committed[k],pd.read_csv(output/n,dtype={"pid":str,"key":str},low_memory=False),check_exact=False,atol=2e-5,rtol=0)
+          print("WEEKLY_SCOUTING_PARITY_PASS")
+          PY
+          python -m unittest discover -s tests -p 'test_weekly_scouting.py' -v
+      - name: Smoke test free-agent comparison and solo dossier
+        run: |
+          python - <<'PY'
+          from streamlit.testing.v1 import AppTest
+          a=AppTest.from_file("pages/2_Weekly_Outlook.py",default_timeout=60).run()
+          assert not a.exception and not a.error,(a.exception,a.error)
+          next(x for x in a.selectbox if x.label=="Historical season").set_value(2025)
+          a.run()
+          assert not a.exception and not a.error,(a.exception,a.error)
+          next(x for x in a.multiselect if x.label=="Confirmed free agents").set_value(["00-0036555"])
+          a.run()
+          assert not a.exception and not a.error,(a.exception,a.error)
+          assert any("Depth rank" in t.value.columns and "Chuba Hubbard" in t.value["Player"].tolist() for t in a.dataframe)
+          next(x for x in a.multiselect if x.label=="Your roster").set_value(["00-0038597"])
+          a.run()
+          assert not a.exception and not a.error,(a.exception,a.error)
+          assert any(x.label=="Claim minus keep: baseline PPR" and x.value=="-9.6" for x in a.metric)
+          assert any("Evidence" in t.value.columns and "Position depth rank" in t.value["Evidence"].tolist() for t in a.dataframe)
+          assert any("player_name" in t.value.columns and "Rico Dowdle" in t.value["player_name"].tolist() for t in a.dataframe)
+          print("WEEKLY_SCOUTING_UI_PASS")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fi-weekly-scouting
+          path: fi_weekly_scouting/
+          retention-days: 90
