@@ -112,6 +112,23 @@ with d:
 with e:
     st.subheader("Claim / drop comparison")
     st.caption("Assess immediate lineup value and possible future opportunity separately. Choose one player on your roster and one explicitly confirmed free agent at the same position. Supplemental evidence is not a fitted waiver score.")
+    if free:
+        pool=q[q.pid.isin(free)].merge(profiles,on=["season","week","pid","position"],suffixes=("","_profile"),validate="one_to_one")
+        pool=pool.sort_values(["position","projection","name"],ascending=[True,False,True],na_position="last")
+        st.markdown("**Confirmed free-agent scouting board**")
+        columns={"name":"Player","position":"Pos","age":"Age","rank":"Pos rank","projection":"Baseline PPR","p90":"Research ceiling","chart_team":"Chart team","chart_rank":"Depth rank","chart_status":"Chart evidence","opp_prior2":"Recent opportunities / record","opp_change":"Opportunity change","records_prior2":"Recent records","week_12_opponent":"This week","week_13_opponent":"Next week","week_14_opponent":"Week after"}
+        st.dataframe(pool[list(columns)].rename(columns=columns).round(1),hide_index=True,use_container_width=True)
+        st.caption("No claim rank has been fitted to these new features. Sort and inspect the actual available pool; unknown values stay unknown.")
+        with st.expander("Inspect a free-agent profile without selecting a drop"):
+            fp=st.selectbox("Free agent to scout",free,format_func=labels.get,key=f"scout_free_{year}")
+            scout=profiles[profiles.pid.eq(fp)].iloc[0]
+            st.dataframe(pd.DataFrame({"Field":["Age at cutoff","Rookie season","Draft round","Draft pick","College","Height (in)","Weight (lb)","Chart team","Depth rank","Chart timestamp","Chart evidence","Recent two-week PPR per record","Prior 30+ point weeks","Prior 40+ point weeks"],"Value":["Unknown" if pd.isna(scout[k]) else str(scout[k]) for k in ["age","rookie_season","draft_round","draft_pick","college_name","height","weight","chart_team","chart_rank","chart_asof","chart_status","ppr_prior2","weekly30","weekly40"]]}),hide_index=True,use_container_width=True)
+            recent=scouting["history"]
+            recent=recent[recent.season.eq(year)&recent.pid.eq(fp)]
+            st.dataframe(recent[["record_week","team","ppr","attempts","carries","targets","opportunities"]],hide_index=True,use_container_width=True)
+            title,room=team_context(scouting,scout)
+            st.markdown("**"+title+"**")
+            st.dataframe(room,hide_index=True,use_container_width=True)
     if not own or not free:
         st.info("Mark your roster and confirmed free agents in Set league ownership.")
     else:
