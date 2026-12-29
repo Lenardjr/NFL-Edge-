@@ -1,0 +1,11 @@
+{
+  "archive_sha256": "57bae7d5f451a8d31702a2dfb620136ebf536c5a9d35a6f0ebac7082660b72cc",
+  "parts": [
+    "archive-00.b64",
+    "archive-01.b64",
+    "archive-02.b64",
+    "archive-03.b64",
+    "archive-04.b64",
+    "archive-05.b64"
+  ]
+}
