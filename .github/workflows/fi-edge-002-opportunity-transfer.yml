@@ -1,0 +1,73 @@
+name: FI Edge 002 opportunity transfer
+on:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_opportunity_transfer.py'
+      - 'research/fi_transfer_depth_audit.py'
+      - '.github/workflows/fi-edge-002-opportunity-transfer.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0 scikit-learn==1.8.0
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17003184561
+          path: fi_draft_research
+          run-id: 49807230055
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027615967
+          path: fi_draft_expanded
+          run-id: 49856068945
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 18110837588
+          path: fi_breakout_frontier
+          run-id: 52441619264
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17458334433
+          path: fi_draft_backfield_ci
+          run-id: 50849960133
+          github-token: ${{ github.token }}
+      - name: Reproduce transfer research and RB chart audit
+        run: |
+          python research/fi_opportunity_transfer.py
+          python research/fi_transfer_depth_audit.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path("fi_opportunity_transfer")
+          a=json.loads((p/"summary.json").read_text())
+          b=json.loads(Path("data/fi_edge_research/fi-edge-002-local-receipt.json").read_text())
+          assert a["rows"]==b["rows"] and a["evaluated"]==b["evaluated"] and a["mutation_pass"]
+          for k in ("alert_metrics","prob_metrics","events"):
+              rows=[q for q in a[k] if q["scope"] in ("2021-24","2025") and q.get("position","ALL")=="ALL" and q.get("selection","all")=="all"]
+              assert len(rows)==len(b[k])
+              for x,y in zip(rows,b[k]):
+                  for field,v in x.items():
+                      if isinstance(v,float): assert abs(v-y[field])<1e-6,(k,field,v,y[field])
+                      else: assert v==y[field],(k,field,v,y[field])
+          assert json.loads((p/"depth-audit.json").read_text())==b["depth_audit"]
+          print("LOCAL RECEIPT PARITY PASS")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fi-edge-opportunity-transfer
+          path: fi_opportunity_transfer/
+          retention-days: 90
