@@ -3,23 +3,29 @@ import streamlit as st
 import pandas as pd
 from weekly_board import load_board, annotated, alternatives, POSITIONS
 from waiver_hub import load_watchlist, free_watchlist
+from weekly_scouting import load_scouting, comparison, team_context
 
 st.set_page_config(page_title="Weekly Outlook | The Corporation",layout="wide",page_icon="🏈")
 st.title("The Corporation · Weekly Outlook")
-st.caption("Historical rehearsal · 2024 Week 12 · Full PPR")
+year=st.selectbox("Historical season",[2024,2025])
+st.caption(f"Historical rehearsal · {year} Week 12 · Full PPR")
 st.warning("Research preview, not a live player ranking. All estimates use information available before the archived week, but current roster/availability is not independently verified. Points and ranges are conditional on a recorded scoring performance, not an assurance of playing. No 2026 or 2027 recommendations.")
-try: raw=load_board()
+try:
+    scouting=load_scouting()
+    raw=load_board() if year==2024 else scouting["board2025"]
+    profiles=scouting["profiles"].query("season == @year").copy()
 except Exception as e:
     st.error(f"Unable to verify the historical snapshot: {e}");st.stop()
 st.caption(f"Archive decision cutoff: {raw.cutoff.iloc[0]} · QB, RB, WR and TE only · {len(raw)} known players")
+if year==2025:st.caption("2025 includes dated depth-chart evidence; weekly baseline and ranges still use prior recorded performance and last-team scheduling proxies. Chart-only players remain unranked.")
 labels={r.pid:f"{r.name} · {r.position} · {r.team if pd.notna(r.team) else 'team unverified'}" for r in raw.itertuples()}
 options=sorted(labels,key=lambda p:(labels[p].lower(),p))
 with st.expander("Set league ownership",expanded=True):
     st.caption("Mark the players in your roster, opponent's roster, and actual available pool for this rehearsal. Leaving someone unassigned does NOT mean they are available. No real league connection.")
-    c1,c2=st.columns(2);own=c1.multiselect("Your roster",options,format_func=labels.get)
-    opp=c2.multiselect("Opponent's roster",options,format_func=labels.get)
-    free=c1.multiselect("Confirmed free agents",options,format_func=labels.get)
-    other=c2.multiselect("Other rostered players",options,format_func=labels.get)
+    c1,c2=st.columns(2);own=c1.multiselect("Your roster",options,format_func=labels.get,key=f"own_{year}")
+    opp=c2.multiselect("Opponent's roster",options,format_func=labels.get,key=f"opp_{year}")
+    free=c1.multiselect("Confirmed free agents",options,format_func=labels.get,key=f"free_{year}")
+    other=c2.multiselect("Other rostered players",options,format_func=labels.get,key=f"other_{year}")
 try:q=annotated(raw,own,opp,free,other)
 except ValueError as e:
     st.error(str(e));st.stop()
@@ -29,7 +35,7 @@ c2.metric("Need status / history check",int(q.projection.isna().sum()))
 c3.metric("Confirmed free agents",len(free))
 c4.metric("Opponent players",len(opp))
 
-a,b,c,d=st.tabs(["NFL player board","My matchup","Start this week","Stash / monitor"])
+a,b,c,d,e=st.tabs(["NFL player board","My matchup","Start this week","Stash / monitor","Claim / drop comparison"])
 with a:
     st.subheader("League-wide weekly rankings")
     c1,c2,c3=st.columns([1,2,2])
@@ -77,7 +83,8 @@ with d:
     st.subheader("Future contributor watchlist")
     st.caption("Frozen role-based research ranking for lower-recent-output players: RB, WR and TE only. Separate from this week's projection. A candidate is not a prediction of a breakout or an automatic claim.")
     try:
-        watch=load_watchlist(raw)
+        watch=load_watchlist(raw) if year==2024 else None
+        if year==2025:st.info("No archived 2025 stash score is validated. Review prior workload, depth chart and future schedule in Claim / drop comparison instead.")
     except Exception as e:
         st.error(f"Unable to verify waiver snapshot: {e}")
         watch=None
@@ -101,3 +108,48 @@ with d:
                     for col in ["Role share","Share change"]:view[col]=view[col]*100
                     st.dataframe(view.round(1),hide_index=True,use_container_width=True)
             st.caption("Ranks are within the full covered position pool, not across positions or among only your free agents. Weighted role = 0.65 carries + 1.5 targets per calendar week from prior records; role change compares the last two weeks with the preceding two. Role share and change use percentages / percentage points; zero share change may reflect inadequate share history. Prior 2-week PPR is the recorded total divided by two calendar weeks, not a games-played average. Missing records, injuries, depth charts, team assignment and real future availability are not resolved. A current bye can be monitored but is not a start. No drop is suggested.")
+
+with e:
+    st.subheader("Claim / drop comparison")
+    st.caption("Assess immediate lineup value and possible future opportunity separately. Choose one player on your roster and one explicitly confirmed free agent at the same position. Supplemental evidence is not a fitted waiver score.")
+    if not own or not free:
+        st.info("Mark your roster and confirmed free agents in Set league ownership.")
+    else:
+        owned=st.selectbox("Rostered player to keep or replace",own,format_func=labels.get,key=f"keep_{year}")
+        arow=q[q.pid.eq(owned)].iloc[0]
+        eligible=[i for i in free if q.loc[q.pid.eq(i),"position"].iloc[0]==arow.position]
+        if not eligible:
+            st.info("No confirmed free agent at the same position. No move suggested.")
+        else:
+            candidate=st.selectbox("Free-agent candidate",eligible,format_func=labels.get,key=f"claim_{year}_{owned}")
+            result=comparison(q,profiles,owned,candidate)
+            st.info(result["verdict"])
+            def fmt(v):
+                if pd.isna(v):return "Unknown"
+                if isinstance(v,(int,float)):return f"{v:g}"
+                return str(v)
+            left=q[q.pid.eq(owned)].iloc[0];right=q[q.pid.eq(candidate)].iloc[0]
+            x=profiles[profiles.pid.eq(owned)].iloc[0];y=profiles[profiles.pid.eq(candidate)].iloc[0]
+            fields=[("Baseline PPR",left.projection,right.projection),("Research lower",left.p20,right.p20),("Research ceiling",left.p90,right.p90)]
+            for title,k in [("Age at cutoff","age"),("NFL rookie season","rookie_season"),("NFL draft round","draft_round"),("NFL overall pick","draft_pick"),("College","college_name"),("Last recorded team","last_team"),("Dated chart team","chart_team"),("Position depth rank","chart_rank"),("Chart timestamp (UTC)","chart_asof"),("Chart evidence","chart_status"),("Scoring records: last 2 weeks","records_prior2"),("Scoring records: previous 2 weeks","records_prev2"),("PPR per recorded game: last 2 weeks","ppr_prior2"),("PPR per recorded game: previous 2 weeks","ppr_prev2"),("Carries per recorded game","carries_prior2"),("Targets per recorded game","targets_prior2"),("Pass attempts per recorded game","attempts_prior2"),("Opportunities: prior 2-week mean","opp_prior2"),("Opportunities: preceding 2-week mean","opp_prev2"),("Opportunity change (4 records required)","opp_change"),("Prior recorded 30+ point weeks","weekly30"),("Prior recorded 40+ point weeks","weekly40"),("Schedule team","schedule_team"),("Week 12 opponent","week_12_opponent"),("Week 13 opponent","week_13_opponent"),("Week 14 opponent","week_14_opponent"),("Schedule evidence","schedule_evidence")]:
+                fields.append((title,x[k],y[k]))
+            st.dataframe(pd.DataFrame({"Evidence":[r[0] for r in fields],f"KEEP · {left['name']}":[fmt(r[1]) for r in fields],f"CLAIM · {right['name']}":[fmt(r[2]) for r in fields]}),hide_index=True,use_container_width=True)
+            st.caption("Opportunity = carries + targets + pass attempts per recorded game. Missing records are not zero; opportunity change is shown only when both two-week windows contain two records. Depth rank is a dated listing, not an injury or snap guarantee.")
+            if result["deltas"]["projection"] is not None:
+                st.metric("Claim minus keep: baseline PPR",f"{result['deltas']['projection']:+.1f}")
+            if not result["verified_chart_match"]:
+                st.warning("A dated matched depth chart is missing or unresolved. Treat any numerical gap as exploratory only.")
+            if year==2024 and watch is not None:
+                covered=watch[watch.pid.isin([owned,candidate])]
+                if not covered.empty:
+                    st.markdown("**Separate archived stash research**")
+                    st.dataframe(covered[["pid","watch_rank","games2"]].assign(Player=lambda v:v.pid.map(labels)).drop(columns="pid"),hide_index=True,use_container_width=True)
+            for nm,profile in [(left["name"],x),(right["name"],y)]:
+                with st.expander(f"{nm} · recent game history and positional competition"):
+                    hist=scouting["history"]
+                    hist=hist[hist.season.eq(year)&hist.pid.eq(profile.pid)]
+                    st.dataframe(hist[["record_week","team","ppr","attempts","carries","targets","opportunities"]],hide_index=True,use_container_width=True)
+                    title,room=team_context(scouting,profile)
+                    st.markdown("**"+title+"**")
+                    st.dataframe(room,hide_index=True,use_container_width=True)
+            st.caption("No automatic roster move, lineup lock, real ownership check, or promise of future outcomes. Same-position PPR comparison only; multi-position/league-specific roster optimization is not implemented.")
