@@ -1,0 +1,87 @@
+name: FI Edge 004 drop retention
+on:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_drop_retention.py'
+      - '.github/workflows/fi-edge-004-drop-retention.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0 scikit-learn==1.8.0
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+          artifact-ids: 17003184561
+          path: fi_draft_research
+          run-id: 49807230055
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+          artifact-ids: 17027615967
+          path: fi_draft_expanded
+          run-id: 49856068945
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+          artifact-ids: 17027799441
+          path: fi_draft_role
+          run-id: 49859236730
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+          artifact-ids: 18110837588
+          path: fi_breakout_frontier
+          run-id: 52441619264
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+          artifact-ids: 18113075549
+          path: fi_waiver_edge_replay
+          run-id: 52444067491
+          github-token: ${{ github.token }}
+      - name: Reproduce retention panel and fixed-policy replay
+        run: |
+          python research/fi_drop_retention.py
+          python - <<'PY'
+          import json, math
+          from pathlib import Path
+          a=json.loads(Path("fi_drop_retention/summary.json").read_text())
+          b=json.loads(Path("data/fi_edge_research/fi-edge-004-local-receipt.json").read_text())
+          def same(x,y,path=""):
+              if isinstance(x,dict):
+                  assert x.keys()==y.keys(),path
+                  for k in x:same(x[k],y[k],path+"/"+k)
+              elif isinstance(x,list):
+                  assert len(x)==len(y),path
+                  for i,(v,w) in enumerate(zip(x,y)):same(v,w,path+"/"+str(i))
+              elif isinstance(x,float):assert math.isclose(x,y,rel_tol=1e-7,abs_tol=1e-7),(path,x,y)
+              else:assert x==y,(path,x,y)
+          for k in ("panel_rows","scored_rows","training_fits","draft_scenarios","roster_weeks","paired_rows","claims_rows","pickup_rows","parity","skips","tests_pass","mutation_pass","rules"):
+              same(a[k],b[k],k)
+          for k in ("metrics","common","claims","pickups"):
+              rows=[x for x in a[k] if x["scope"] in ("2021-24","2025") and x.get("tier","recorded")=="recorded"]
+              same(rows,b[k],k)
+          same([x for x in a["model_metrics"] if x["pool"]=="all" and x["subset"]=="all"],b["model_metrics"],"model_metrics")
+          print("LOCAL RECEIPT PARITY PASS")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fi-edge-drop-retention
+          path: fi_drop_retention/
+          retention-days: 90
