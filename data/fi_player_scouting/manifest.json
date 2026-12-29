@@ -1,0 +1,37 @@
+{
+  "experiment": "FI-PRODUCT-003",
+  "cutoff": "2025-08-25 00:00:00+00:00",
+  "snapshot_min": "2025-08-24T07:14:21Z",
+  "snapshot_max": "2025-08-24T07:14:21Z",
+  "profiles": 2950,
+  "depth_entries": 3214,
+  "teams": 32,
+  "depth_identities": 2949,
+  "age_coverage": 2817,
+  "adp_profiles": 206,
+  "adp_age_coverage": 206,
+  "adp_depth_coverage": 205,
+  "adp_depth_link_recovered": 6,
+  "no_adp_depth_profiles": 2744,
+  "no_adp_skill_profiles": 695,
+  "conflict_profiles": 1,
+  "unknown_age_profiles": 133,
+  "historical_profile_seasons": 4405,
+  "room_rows": 128,
+  "past_only_mutation": "PASS",
+  "source_sha256": {
+    "master.csv": "00e85500723eed7ba9fe241d434be348945ca876a70256219fab71d1cb86b49b",
+    "adp_2025.json": "0f63b5c505d001ef437995cb2e6d144322c631827d0a3ac2c3dcd21e5e0a5fd6",
+    "depth_charts_2025.csv.gz": "5cbc4d088a05c1c7b047ebdd2bacb480c97aac5849d46fc631fa041d09dd8ef7",
+    "weekly_2022.csv": "4068dff8d58e2ec31e051165c8c97d5a434029eac9dc96944f17817a4d8c1b8f",
+    "weekly_2023.csv": "10b5a3be2c6c42baf43246b5ddfd65773b8015af6445dd11c68dde6e3142b0e6",
+    "weekly_2024.csv": "6c31b380a3bce9adada93cad353d92a0aa7b6e49d7b59d6fe5409f00abfef68f"
+  },
+  "file_sha256": {
+    "profiles-2025.csv": "0496ead992b301b8fd2129bc4e589012f056d7a083b26bb84f7ebb07177e09c0",
+    "depth-2025.csv": "3f9191ccbf0a1ab9c82c6c9d4ab1d722e915bcde59f029a8b66a965817ee1228",
+    "history-2022-24.csv": "490e2dce9cf39bc6a85f877b0f921b890af5bc81ba1a8149629cb7750869eb54",
+    "team-opportunity-2025.csv": "0fabbe59123670a32f66e8f8f836a8af09df88c5054519c82103164d860732db",
+    "opportunity-ledger-2025.csv": "c0852264f51e069856f9edb41ea54f91714e69117252531d9924acbe7bee5338"
+  }
+}
