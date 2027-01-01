@@ -1,0 +1,68 @@
+name: FI Scare 001 repeatable upside
+on:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_scare_level.py'
+      - '.github/workflows/fi-scare-001.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0 scikit-learn==1.8.0
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+          artifact-ids: 17003184561
+          path: fi_draft_research
+          run-id: 49807230055
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+          artifact-ids: 17027615967
+          path: fi_draft_expanded
+          run-id: 49856068945
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+          artifact-ids: 17247299929
+          path: fi_season_availability
+          run-id: 50343655444
+          github-token: ${{ github.token }}
+      - name: Replicate fixed-cutoff Scare Index
+        run: |
+          python research/fi_scare_level.py --capture
+          python - <<'PYCODE'
+          import json, math
+          from pathlib import Path
+          a=json.loads(Path("fi_scare_level/summary.json").read_text())
+          b=json.loads(Path("data/fi_edge_research/fi-scare-001-receipt.json").read_text())
+          def same(x,y):
+              if isinstance(x,dict):
+                  assert x.keys()==y.keys()
+                  for k in x:same(x[k],y[k])
+              elif isinstance(x,list):
+                  assert len(x)==len(y)
+                  for v,w in zip(x,y):same(v,w)
+              elif isinstance(x,float):assert math.isclose(x,y,rel_tol=1e-7,abs_tol=1e-7),(x,y)
+              else:assert x==y,(x,y)
+          same(a,b)
+          print("LOCAL RECEIPT PARITY PASS")
+          PYCODE
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fi-scare-index
+          path: fi_scare_level/
+          retention-days: 90
