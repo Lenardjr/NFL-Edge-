@@ -1,0 +1,30 @@
+{
+  "weekly_2026.csv": {
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
+    "started_at": "2027-01-01T23:35:54.032396+00:00",
+    "received_at": "2027-01-01T23:36:01.253076+00:00",
+    "sha256": "ad773df97fd5370704cadddb81ae1b593087259b95d8ef9c451439c35f91e3c8",
+    "bytes": 7428890
+  },
+  "roster_2026.csv": {
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/weekly_rosters/roster_weekly_2026.csv",
+    "started_at": "2027-01-01T23:35:54.033411+00:00",
+    "received_at": "2027-01-01T23:36:01.508406+00:00",
+    "sha256": "8d38cdfed208d5bb3ecf84ed57dba447e3d9d65fa8002a202d376457fa05aba1",
+    "bytes": 13953049
+  },
+  "snap_2026.csv": {
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.csv",
+    "started_at": "2027-01-01T23:35:54.034256+00:00",
+    "received_at": "2027-01-01T23:36:00.890572+00:00",
+    "sha256": "cac27551e091c3dce3a3504841969877643f735c5017ca17280f2ddda22cf0a6",
+    "bytes": 2029560
+  },
+  "schedule_current.csv": {
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+    "started_at": "2027-01-01T23:36:58.767106+00:00",
+    "received_at": "2027-01-01T23:37:04.837802+00:00",
+    "sha256": "11bde3b5ce3dfc96ff55e934331af0c4cea0b9cfeb9f52deff47c41564d7fc8c",
+    "bytes": 2197460
+  }
+}
