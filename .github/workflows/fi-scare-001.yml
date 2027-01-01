@@ -43,7 +43,7 @@ jobs:
           github-token: ${{ github.token }}
       - name: Replicate fixed-cutoff Scare Index
         run: |
-          python research/fi_scare_level.py --capture
+          python research/fi_scare_level.py --frozen-current
           python - <<'PYCODE'
           import json, math
           from pathlib import Path
