@@ -3,7 +3,7 @@ Fixed research heuristics (not tuned to current results). Rates conditional on
 known game participation; absent scoring records count only as undocumented,
 not as actual zero. All features use completed games before each cutoff.
 """
-import argparse, json, os, hashlib
+import argparse, json, os, hashlib, gzip, base64
 from pathlib import Path
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
@@ -17,6 +17,7 @@ THRESH={"QB":(25,30,40),"RB":(20,30,40),"WR":(20,30,40),"TE":(15,25,35)}
 TAIL_WEIGHTS=np.array([.30,.45,.25])
 PRIOR_N=6.; SCALE=.40; SCORE_MIN=60.; ELITE=80.; EMERGING=45.
 YEARS=range(2018,2027); CURRENT=2026
+PROJECTION_SHA={'snap_2026.csv': '2ad34d95b629d6f47b6dbfe507c0b7bf014be6da3ac4b5c18a62ab6855426b06', 'roster_2026.csv': 'c7a23d7d6f33a1383a7734fc6a43e9655d8978da01bd22e106e67ff15b15d7d5', 'weekly_2026.csv': '60edaac593744220f5ca2168e5252fe7c61647f238047a2ef360a2c250a23108', 'schedule_current.csv': 'a0e05eb8c43bace96eda8dcc0d706b8f48d9581d715d9ae2cf6033d1b624aef8'}
 REPAIR_SHA="92c280e543c4602e4b3934a30354330ca9a292ef2ba832f28190714dbc798b77"
 RULES=dict(thresholds=THRESH,tail_weights=TAIL_WEIGHTS.tolist(),prior_games=PRIOR_N,scale=SCALE,
   recent_current_game_weight=1.5,current_game_weight=1.,prior_season=.60,two_seasons=.35,older=.15,
@@ -36,17 +37,33 @@ def capture_current():
     with ThreadPoolExecutor(max_workers=4) as ex:manifest=dict(ex.map(get,expected.items()))
     (raw/"manifest.json").write_text(json.dumps(manifest,indent=2)+"\n")
 
-def read_week(y):
-    if y==CURRENT:return pd.read_csv("fi_scare_level/raw/weekly_2026.csv",low_memory=False)
+def restore_frozen_current():
+    raw=Path("fi_scare_level/raw_frozen");raw.mkdir(parents=True,exist_ok=True)
+    root=Path("data/fi_edge_research")
+    expected=json.loads((root/"fi-scare-001-source-manifest.json").read_text())
+    for name,rec in expected.items():
+        q=json.loads((root/f"fi-scare-001-frozen-{name}.json").read_text())
+        assert q["source_sha256"]==rec["sha256"] and q["name"]==name
+        data=gzip.decompress(base64.b64decode(q["data"],validate=True))
+        assert hashlib.sha256(data).hexdigest()==q["projection_sha256"]
+        assert q["projection_sha256"]==PROJECTION_SHA[name]
+        (raw/name).write_bytes(data)
+        z=pd.read_csv(raw/name,low_memory=False)
+        assert len(z)==q["projection_rows"] and list(z.columns)==q["columns"]
+        rec["projection_sha256"]=q["projection_sha256"]
+    (raw/"manifest.json").write_text(json.dumps(expected,indent=2)+"\n")
+    return raw
+
+def read_week(y,raw):
+    if y==CURRENT:return pd.read_csv(raw/"weekly_2026.csv",low_memory=False)
     root=Path("fi_draft_research") if y>=2021 else Path("fi_draft_expanded/raw_older")
     m=json.loads((root/"summary.json" if y>=2021 else root.parent/"summary.json").read_text())
     p=root/f"weekly_{y}.csv";assert c.digest(p)==m["receipts" if y>=2021 else "new_receipts"][p.name]["sha256"]
     return pd.read_csv(p,low_memory=False)
-def load():
-    raw=Path("fi_scare_level/raw")
+def load(raw=Path("fi_scare_level/raw")):
     m=json.loads((raw/"manifest.json").read_text())
     for n in ("weekly_2026.csv","snap_2026.csv","roster_2026.csv","schedule_current.csv"):
-        assert c.digest(raw/n)==m[n]["sha256"],n
+        assert c.digest(raw/n)==m[n].get("projection_sha256",m[n]["sha256"]),n
     base=Path("fi_draft_research");mf=json.loads((base/"summary.json").read_text())
     assert c.digest(base/"summary.json")=="ffef4703e3d056255edaada29a91a618f2954f75a5753d74567b514303247bdf"
     for name in ("master.csv","schedule.csv"):a.verify_file(base/name,mf)
@@ -83,7 +100,7 @@ def load():
         sn["team"]=sn.team.map(a.team);sn=sn[[ (g,t) in clubs for g,t in zip(sn.game_id,sn.team)]]
         sn=sn[~sn.duplicated(["week","gsis_id"],False)]
         sn=sn.rename(columns={"gsis_id":"pid","player":"snap_name","position":"snap_pos","team":"snap_team"})
-        w=read_week(y);w=w[w.season_type.eq("REG")&w.game_id.isin(expected.index)&w.player_id.notna()].copy()
+        w=read_week(y,raw);w=w[w.season_type.eq("REG")&w.game_id.isin(expected.index)&w.player_id.notna()].copy()
         assert not w.duplicated(["week","player_id"]).any() and np.isfinite(w.fantasy_points_ppr).all()
         w=w.rename(columns={"player_id":"pid","player_display_name":"name","position":"pos","fantasy_points_ppr":"ppr"})
         w["team"]=w.team.map(a.team);w=w[[ (g,t) in clubs for g,t in zip(w.game_id,w.team)]]
@@ -204,10 +221,12 @@ def validate(z,priors):
     return q,out
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument("--source",default=".");ap.add_argument("--output",default="fi_scare_level");ap.add_argument("--capture",action="store_true");args=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument("--source",default=".");ap.add_argument("--output",default="fi_scare_level");ap.add_argument("--capture",action="store_true");ap.add_argument("--frozen-current",action="store_true");args=ap.parse_args()
     src=Path(args.source).resolve();out=Path(args.output).resolve();out.mkdir(parents=True,exist_ok=True);os.chdir(src)
+    assert not (args.capture and args.frozen_current)
     if args.capture:capture_current()
-    z,sch,audits,sha=load();priors=baseline(z)
+    raw=restore_frozen_current() if args.frozen_current else Path("fi_scare_level/raw")
+    z,sch,audits,sha=load(raw);priors=baseline(z)
     cur=sch[sch.season.eq(CURRENT)];done=cur.groupby("week").home_score.apply(lambda s:s.notna().all())
     full=max(done[done].index);latest=int(cur[cur.home_score.notna()].week.max());assert full==16 and latest==17
     pre=player_board(z,CURRENT,full,priors);post=player_board(z,CURRENT,latest,priors,min_elig=False);post=post[post.pid.isin(pre.pid)].reset_index(drop=True)
