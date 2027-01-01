@@ -1,0 +1,408 @@
+{
+  "experiment": "FI-SCARE-001",
+  "status": "RESEARCH_HEURISTIC",
+  "rules": {
+    "thresholds": {
+      "QB": [
+        25,
+        30,
+        40
+      ],
+      "RB": [
+        20,
+        30,
+        40
+      ],
+      "WR": [
+        20,
+        30,
+        40
+      ],
+      "TE": [
+        15,
+        25,
+        35
+      ]
+    },
+    "tail_weights": [
+      0.3,
+      0.45,
+      0.25
+    ],
+    "prior_games": 6.0,
+    "scale": 0.4,
+    "recent_current_game_weight": 1.5,
+    "current_game_weight": 1.0,
+    "prior_season": 0.6,
+    "two_seasons": 0.35,
+    "older": 0.15,
+    "qualified_min_current_games": 6,
+    "qualified_recent_weeks": 4,
+    "repeat_gate": "current major >=4 OR career major >=6 in >=2 seasons AND >=2 major last two seasons",
+    "intensity_bands": {
+      "high": 60,
+      "elevated": 45,
+      "moderate": 30
+    },
+    "scare_class": "PROVEN if repeat gate, otherwise EMERGING if current major >=2, else OTHER",
+    "stack_thresholds": [
+      50,
+      60,
+      70
+    ],
+    "stack_scale": 0.4,
+    "stack_repeat_gate": "current joint60 >=3 OR career joint60 >=5 across >=2 seasons AND >=2 last two seasons"
+  },
+  "source_sha": {
+    "weekly_2026.csv": "ad773df97fd5370704cadddb81ae1b593087259b95d8ef9c451439c35f91e3c8",
+    "roster_2026.csv": "8d38cdfed208d5bb3ecf84ed57dba447e3d9d65fa8002a202d376457fa05aba1",
+    "snap_2026.csv": "cac27551e091c3dce3a3504841969877643f735c5017ca17280f2ddda22cf0a6",
+    "schedule_current.csv": "11bde3b5ce3dfc96ff55e934331af0c4cea0b9cfeb9f52deff47c41564d7fc8c"
+  },
+  "history": [
+    {
+      "season": 2018,
+      "played": 6289,
+      "scored": 5804,
+      "unknown": 485,
+      "snap_rows": 6243,
+      "mapped_snap": 6243
+    },
+    {
+      "season": 2019,
+      "played": 6298,
+      "scored": 5789,
+      "unknown": 509,
+      "snap_rows": 6237,
+      "mapped_snap": 6237
+    },
+    {
+      "season": 2020,
+      "played": 6554,
+      "scored": 5988,
+      "unknown": 566,
+      "snap_rows": 6439,
+      "mapped_snap": 6439
+    },
+    {
+      "season": 2021,
+      "played": 6966,
+      "scored": 6310,
+      "unknown": 656,
+      "snap_rows": 6913,
+      "mapped_snap": 6913
+    },
+    {
+      "season": 2022,
+      "played": 6864,
+      "scored": 6273,
+      "unknown": 591,
+      "snap_rows": 6817,
+      "mapped_snap": 6817
+    },
+    {
+      "season": 2023,
+      "played": 6891,
+      "scored": 6250,
+      "unknown": 641,
+      "snap_rows": 6851,
+      "mapped_snap": 6851
+    },
+    {
+      "season": 2024,
+      "played": 6915,
+      "scored": 6288,
+      "unknown": 627,
+      "snap_rows": 6867,
+      "mapped_snap": 6867
+    },
+    {
+      "season": 2025,
+      "played": 6903,
+      "scored": 6419,
+      "unknown": 484,
+      "snap_rows": 6802,
+      "mapped_snap": 6802
+    },
+    {
+      "season": 2026,
+      "played": 6196,
+      "scored": 5415,
+      "unknown": 781,
+      "snap_rows": 6098,
+      "mapped_snap": 6098
+    }
+  ],
+  "prior": {
+    "QB": [
+      0.13709677419354838,
+      0.054838709677419356,
+      0.005913978494623656
+    ],
+    "RB": [
+      0.08760597496972143,
+      0.020993136859103756,
+      0.0030278562777553493
+    ],
+    "WR": [
+      0.08082120582120582,
+      0.016112266112266113,
+      0.0031185031185031187
+    ],
+    "TE": [
+      0.061325847549125456,
+      0.009501187648456057,
+      0.0012956164975167351
+    ]
+  },
+  "full_week": 16,
+  "latest_week": 17,
+  "partial_game_count": 1,
+  "pre": {
+    "eligible": 417,
+    "tiers": {
+      "EMERGING": 11,
+      "OTHER": 388,
+      "PROVEN": 18
+    },
+    "scare_by_position": {
+      "QB": 5,
+      "RB": 6,
+      "TE": 2,
+      "WR": 5
+    }
+  },
+  "post": {
+    "eligible": 417,
+    "tiers": {
+      "EMERGING": 11,
+      "OTHER": 388,
+      "PROVEN": 18
+    },
+    "scare_by_position": {
+      "QB": 5,
+      "RB": 6,
+      "TE": 2,
+      "WR": 5
+    }
+  },
+  "stacks_pre": {
+    "eligible": 348,
+    "tiers": {
+      "EMERGING": 4,
+      "OTHER": 339,
+      "PROVEN": 5
+    },
+    "scare_by_position": null
+  },
+  "stacks_post": {
+    "eligible": 348,
+    "tiers": {
+      "EMERGING": 4,
+      "OTHER": 339,
+      "PROVEN": 5
+    },
+    "scare_by_position": null
+  },
+  "validation": [
+    {
+      "scope": "2021-24",
+      "pool": "all_eligible",
+      "tier": "scare",
+      "played": 432,
+      "known": 432,
+      "hits": 44,
+      "rate": 0.10185185185185185,
+      "conservative_rate": 0.10185185185185185,
+      "brier": 0.08910653845657128,
+      "season_rate_brier": 0.09652212712049045
+    },
+    {
+      "scope": "2021-24",
+      "pool": "all_eligible",
+      "tier": "emerging",
+      "played": 76,
+      "known": 76,
+      "hits": 7,
+      "rate": 0.09210526315789473,
+      "conservative_rate": 0.09210526315789473,
+      "brier": 0.08178195643775822,
+      "season_rate_brier": 0.10037877493320076
+    },
+    {
+      "scope": "2021-24",
+      "pool": "all_eligible",
+      "tier": "other",
+      "played": 8543,
+      "known": 8217,
+      "hits": 120,
+      "rate": 0.014603870025556773,
+      "conservative_rate": 0.01404658784970151,
+      "brier": 0.014078053985673336,
+      "season_rate_brier": 0.014802365670569893
+    },
+    {
+      "scope": "2021-24",
+      "pool": "all_eligible",
+      "tier": "all",
+      "played": 9051,
+      "known": 8725,
+      "hits": 171,
+      "rate": 0.019598853868194842,
+      "conservative_rate": 0.0188929400066291,
+      "brier": 0.018382673112067188,
+      "season_rate_brier": 0.019593969573186012
+    },
+    {
+      "scope": "2021-24",
+      "pool": "fantasy_relevant",
+      "tier": "scare",
+      "played": 432,
+      "known": 432,
+      "hits": 44,
+      "rate": 0.10185185185185185,
+      "conservative_rate": 0.10185185185185185,
+      "brier": 0.08910653845657128,
+      "season_rate_brier": 0.09652212712049045
+    },
+    {
+      "scope": "2021-24",
+      "pool": "fantasy_relevant",
+      "tier": "emerging",
+      "played": 76,
+      "known": 76,
+      "hits": 7,
+      "rate": 0.09210526315789473,
+      "conservative_rate": 0.09210526315789473,
+      "brier": 0.08178195643775822,
+      "season_rate_brier": 0.10037877493320076
+    },
+    {
+      "scope": "2021-24",
+      "pool": "fantasy_relevant",
+      "tier": "other",
+      "played": 2969,
+      "known": 2962,
+      "hits": 108,
+      "rate": 0.03646185010128292,
+      "conservative_rate": 0.036375884136072754,
+      "brier": 0.03494809135673042,
+      "season_rate_brier": 0.03692087974636621
+    },
+    {
+      "scope": "2021-24",
+      "pool": "fantasy_relevant",
+      "tier": "all",
+      "played": 3477,
+      "known": 3470,
+      "hits": 159,
+      "rate": 0.045821325648414984,
+      "conservative_rate": 0.0457290767903365,
+      "brier": 0.0427163400291481,
+      "season_rate_brier": 0.045730833319801684
+    },
+    {
+      "scope": "2025",
+      "pool": "all_eligible",
+      "tier": "scare",
+      "played": 82,
+      "known": 82,
+      "hits": 6,
+      "rate": 0.07317073170731707,
+      "conservative_rate": 0.07317073170731707,
+      "brier": 0.06638658609394715,
+      "season_rate_brier": 0.07842655236353763
+    },
+    {
+      "scope": "2025",
+      "pool": "all_eligible",
+      "tier": "emerging",
+      "played": 31,
+      "known": 31,
+      "hits": 2,
+      "rate": 0.06451612903225806,
+      "conservative_rate": 0.06451612903225806,
+      "brier": 0.059887253378255,
+      "season_rate_brier": 0.08024423939624328
+    },
+    {
+      "scope": "2025",
+      "pool": "all_eligible",
+      "tier": "other",
+      "played": 2193,
+      "known": 2132,
+      "hits": 38,
+      "rate": 0.017823639774859287,
+      "conservative_rate": 0.017327861377108983,
+      "brier": 0.01686083245174961,
+      "season_rate_brier": 0.017156590521154057
+    },
+    {
+      "scope": "2025",
+      "pool": "all_eligible",
+      "tier": "all",
+      "played": 2306,
+      "known": 2245,
+      "hits": 46,
+      "rate": 0.020489977728285078,
+      "conservative_rate": 0.0199479618386817,
+      "brier": 0.01926391968889075,
+      "season_rate_brier": 0.020265656884718968
+    },
+    {
+      "scope": "2025",
+      "pool": "fantasy_relevant",
+      "tier": "scare",
+      "played": 82,
+      "known": 82,
+      "hits": 6,
+      "rate": 0.07317073170731707,
+      "conservative_rate": 0.07317073170731707,
+      "brier": 0.06638658609394715,
+      "season_rate_brier": 0.07842655236353763
+    },
+    {
+      "scope": "2025",
+      "pool": "fantasy_relevant",
+      "tier": "emerging",
+      "played": 31,
+      "known": 31,
+      "hits": 2,
+      "rate": 0.06451612903225806,
+      "conservative_rate": 0.06451612903225806,
+      "brier": 0.059887253378255,
+      "season_rate_brier": 0.08024423939624328
+    },
+    {
+      "scope": "2025",
+      "pool": "fantasy_relevant",
+      "tier": "other",
+      "played": 798,
+      "known": 797,
+      "hits": 35,
+      "rate": 0.043914680050188205,
+      "conservative_rate": 0.043859649122807015,
+      "brier": 0.041255008535402496,
+      "season_rate_brier": 0.042057716124756624
+    },
+    {
+      "scope": "2025",
+      "pool": "fantasy_relevant",
+      "tier": "all",
+      "played": 911,
+      "known": 910,
+      "hits": 43,
+      "rate": 0.04725274725274725,
+      "conservative_rate": 0.04720087815587267,
+      "brier": 0.04415433705180809,
+      "season_rate_brier": 0.046635767545631486
+    }
+  ],
+  "mutation_pass": true,
+  "limits": [
+    "Conditional on documented participation, not unconditional availability or prediction of weekly ceiling.",
+    "History starts 2018. Missing scoring rows remain unknown; documented hit rates use known participation denominators and report upper bound.",
+    "Weights and cutoffs chosen before executing, not tuned or production validated; historical periods previously studied.",
+    "2026 week17 partial snapshot; primary league-wide comparison uses completed week16. Later current roster information not used as a forecast feature."
+  ]
+}
