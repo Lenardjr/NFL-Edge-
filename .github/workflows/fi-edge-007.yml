@@ -1,0 +1,77 @@
+name: FI edge 007 incremental scare research
+on:
+  push:
+    branches: [fantasy-intelligence-v2]
+    paths:
+      - 'research/fi_edge_scare_increment.py'
+      - '.github/workflows/fi-edge-007.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0 scikit-learn==1.8.0
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17003184561
+          merge-multiple: true
+          path: fi_draft_research
+          run-id: 49807230055
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027615967
+          merge-multiple: true
+          path: fi_draft_expanded
+          run-id: 49856068945
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 17027799441
+          merge-multiple: true
+          path: fi_draft_role
+          run-id: 49859236730
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 18431404892
+          merge-multiple: true
+          path: fi_scare_level
+          run-id: 53218505087
+          github-token: ${{ github.token }}
+      - name: Rebuild frozen frontier and test incremental signal
+        run: |
+          python research/fi_breakout_frontier.py
+          python research/fi_edge_scare_increment.py
+          python - <<'PY'
+          import json, math
+          from pathlib import Path
+          a=json.loads(Path("fi_edge_scare_increment/summary.json").read_text())
+          b=json.loads(Path("data/fi_edge_research/fi-edge-007-receipt.json").read_text())
+          def check(x,y):
+              if isinstance(x,dict):
+                  assert x.keys()==y.keys()
+                  for k in x:check(x[k],y[k])
+              elif isinstance(x,list):
+                  assert len(x)==len(y)
+                  for q,r in zip(x,y):check(q,r)
+              elif isinstance(x,float):assert math.isclose(x,y,abs_tol=1e-7,rel_tol=1e-7),(x,y)
+              else:assert x==y,(x,y)
+          check(a,b)
+          print("FI EDGE 007 RECEIPT PARITY PASS")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fi-edge-007-scare-increment
+          path: fi_edge_scare_increment/
+          retention-days: 90
