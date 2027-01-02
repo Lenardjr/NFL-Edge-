@@ -114,7 +114,28 @@
         "touchdown_scoring": 6.153846153846153,
         "other": -0.13333333333333414,
         "actual_ppg_difference": 14.000512820512819
-      }
+      },
+      "preseason_vacancy": {
+        "prior_room_total_carries": 363.0,
+        "prior_room_confirmed_departed_carries": 218.0,
+        "prior_room_unknown_carries": 0.0,
+        "prior_room_confirmed_departed_targets": 43.0,
+        "prior_room_confirmed_departed_carry_share": 0.6005509641873278
+      },
+      "dated_departures": [
+        {
+          "player_name": "Rico Dowdle",
+          "preseason_team": "PIT",
+          "prior_room_carries": 217,
+          "prior_room_targets": 43
+        },
+        {
+          "player_name": "DeeJay Dallas",
+          "preseason_team": "JAX",
+          "prior_room_carries": 1,
+          "prior_room_targets": 0
+        }
+      ]
     },
     {
       "pid": "00-0038597",
@@ -199,7 +220,15 @@
         "touchdown_scoring": -1.485714285714286,
         "other": -0.4190476190476199,
         "actual_ppg_difference": -2.44047619047619
-      }
+      },
+      "preseason_vacancy": {
+        "prior_room_total_carries": 285.0,
+        "prior_room_confirmed_departed_carries": 0.0,
+        "prior_room_unknown_carries": 0.0,
+        "prior_room_confirmed_departed_targets": 0.0,
+        "prior_room_confirmed_departed_carry_share": 0.0
+      },
+      "dated_departures": []
     },
     {
       "pid": "00-0039738",
@@ -284,7 +313,15 @@
         "touchdown_scoring": 1.2000000000000002,
         "other": 4.736951571734002e-16,
         "actual_ppg_difference": 6.366666666666668
-      }
+      },
+      "preseason_vacancy": {
+        "prior_room_total_carries": 368.0,
+        "prior_room_confirmed_departed_carries": 0.0,
+        "prior_room_unknown_carries": 0.0,
+        "prior_room_confirmed_departed_targets": 0.0,
+        "prior_room_confirmed_departed_carry_share": 0.0
+      },
+      "dated_departures": []
     }
   ],
   "hubbard_minus_brown_ppg": {
