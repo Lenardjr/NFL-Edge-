@@ -25,3 +25,6 @@ These are additive descriptions, not independent causal effects: touchdown and y
 
 ## Reproduction
 Run research/fi_edge_context_audit.py with --root pointing to the frozen archive containing fi_draft_research, fi_scare_level and fi_draft_backfield_ci. The script fails on source-hash mismatch, verifies date and game scope, writes separate preseason/outcomes/audit tables and the compact JSON receipt. The source prices are limited manually transcribed factual case observations (URLs in receipt), not a complete price archive. This turn validated locally; independent CI reproduction not yet run.
+
+## Preseason evidence discovered in the vacancy ledger
+A genuine pre-draft feature is visible in the Hubbard case: Rico Dowdle recorded 217 of Carolina's 363 RB carries in 2025 W1–16, and the Aug 29 2026 depth snapshot lists Dowdle in Pittsburgh, with Hubbard still first in Carolina. The matched different-club player is a documented source of approximately 59.8% departed RB carry volume, not a prediction that Hubbard receives every carry. Brown and Corum's teams provide comparison cases; an absence from the depth chart is treated as unknown, not departure. This is exactly the type of feature to test across *all* historical candidate and non-candidate teams before assigning a predictive weight. It is not proof that the model would have picked Hubbard over Brown.
