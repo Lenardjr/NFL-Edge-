@@ -93,6 +93,19 @@ def main(root):
  pre["age_at_cutoff"]=age.reindex(pre.index)
  pre=pre.join(b[2025].add_prefix("prior_"),how="left").join(c[2025].add_prefix("prior_team_context_"),on="preseason_team")
  # Explicitly separate predictors from outcome side, no current-year names/team/status backfilled.
+ # Historical teammate workloads matched only to dated, different-team entries.
+ # Missing from chart is unknown; never count it as confirmed departure.
+ room=q[2025][q[2025].position.eq("RB")].groupby(["team","player_id"],as_index=False).agg(prior_room_carries=("carries","sum"),prior_room_targets=("targets","sum"))
+ room=room.join(pre[["preseason_team","player_name"]],on="player_id")
+ room["confirmed_elsewhere"]=room.preseason_team.notna()&room.preseason_team.ne(room.team)
+ room["departed_carries"]=room.prior_room_carries.where(room.confirmed_elsewhere,0)
+ room["unknown_carries"]=room.prior_room_carries.where(room.preseason_team.isna(),0)
+ room["departed_targets"]=room.prior_room_targets.where(room.confirmed_elsewhere,0)
+ ledger=room.groupby("team").agg(prior_room_total_carries=("prior_room_carries","sum"),prior_room_confirmed_departed_carries=("departed_carries","sum"),
+   prior_room_unknown_carries=("unknown_carries","sum"),prior_room_confirmed_departed_targets=("departed_targets","sum"))
+ ledger["prior_room_confirmed_departed_carry_share"]=ledger.prior_room_confirmed_departed_carries/ledger.prior_room_total_carries
+ pre=pre.join(ledger,on="preseason_team")
+ room.to_csv(out/"preseason-vacancy-evidence.csv",index=False)
  pre.to_csv(out/"preseason.csv",index_label="pid")
  post=b[2026].join(c[2026].add_prefix("actual_team_context_"),on="team")
  post.to_csv(out/"outcomes.csv",index_label="pid")
@@ -105,7 +118,9 @@ def main(root):
   cases.append(dict(pid=pid,player=name,ppr_adp_display=adp,aggregate_overall_rank=other_rank,
     preseason_depth_rank=int(p.preseason_depth_rank),age_at_cutoff=round(p.age_at_cutoff,1),
     prior=a.to_dict(),actual=bv.to_dict(),prior_team_context=c[2025].loc[p.preseason_team].to_dict(),
-    actual_team_context=c[2026].loc[bv.team].to_dict(),ppg_change=decompose(a,bv)))
+    actual_team_context=c[2026].loc[bv.team].to_dict(),ppg_change=decompose(a,bv),
+    preseason_vacancy=ledger.loc[p.preseason_team].to_dict(),
+    dated_departures=room.loc[room.team.eq(p.preseason_team)&room.confirmed_elsewhere,["player_name","preseason_team","prior_room_carries","prior_room_targets"]].to_dict("records")))
  comparison=decompose(b[2026].loc["00-0038597"],b[2026].loc["00-0036555"])
  common=joined[joined.prior_records.ge(8)&joined.actual_records.ge(8)]
  summary=dict(experiment="FI-EDGE-010",mode="descriptive only; known-outcome cases, no 2026 validation claim",cutoff=str(CUTOFF),
